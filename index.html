@@ -49,5 +49,5 @@ const ref=groups.filter(g=>g.kind==="reference").flatMap(g=>g.entries), mcu=grou
 const summary=document.createElement("section");summary.className="summary";summary.innerHTML='<h2>Gesamtfortschritt</h2>'+bar("Referenzfilme",ref)+bar("Marvel Cinematic Universe",mcu)+bar("Alle Filme",all);root.appendChild(summary);
 root.querySelectorAll("input.check").forEach(el=>el.addEventListener("change",()=>{done[el.dataset.id]=el.checked;localStorage.setItem(KEY,JSON.stringify(done));render()}));
 }
-render();if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js"));
+render();if("serviceWorker" in navigator)window.addEventListener("load",async()=>{try{const reg=await navigator.serviceWorker.register("sw.js",{updateViaCache:"none"});await reg.update()}catch(e){console.warn("Service Worker update failed",e)}});
 </script></main></body></html>
