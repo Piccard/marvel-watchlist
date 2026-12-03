@@ -15,7 +15,7 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 </style></head>
 <body><header><h1>MARVEL WATCHLIST</h1><p>Deine filmische Reise durch das Marvel-Universum</p></header><main id="app"></main>
 <script>
-const KEY="marvel-watchlist-progress-v4";
+const KEY="marvel-watchlist-progress-v5";
 const groups=[
 {kind:"reference",name:"Phase 0 · 0.1 Blade-Trilogie",items:[["Blade"],["Blade II"],["Blade: Trinity"]]},
 {kind:"reference",name:"Phase 0 · 0.2 X-Men und Wolverine",items:[["X-Men"],["X2"],["X-Men: The Last Stand"],["X-Men Origins: Wolverine"],["X-Men: First Class"],["The Wolverine"],["X-Men: Days of Future Past"],["X-Men: Apocalypse"],["Logan"],["Dark Phoenix"],["The New Mutants"]]},
@@ -35,6 +35,7 @@ const groups=[
 {kind:"mcu",name:"MCU · Phase 2",items:[["Iron Man 3"],["Thor: The Dark World"],["The Return of the First Avenger"],["Guardians of the Galaxy"],["Avengers: Age of Ultron"],["Ant-Man"]]},
 {kind:"mcu",name:"MCU · Phase 3",items:[["The First Avenger: Civil War"],["Doctor Strange"],["Guardians of the Galaxy Vol. 2"],["Spider-Man: Homecoming"],["Thor: Tag der Entscheidung"],["Black Panther"],["Avengers: Infinity War"],["Ant-Man and the Wasp"],["Captain Marvel"],["Avengers: Endgame"],["Spider-Man: Far From Home"]]},
 {kind:"mcu",name:"MCU · Phase 4",items:[["Black Widow"],["Shang-Chi and the Legend of the Ten Rings"],["Eternals"],["Spider-Man: No Way Home"],["Doctor Strange in the Multiverse of Madness"],["Thor: Love and Thunder"],["Black Panther: Wakanda Forever"]]},
+{kind:"mcu",name:"MCU · Special Presentation",items:[["Werewolf by Night","Special Presentation"]]},
 {kind:"mcu",name:"MCU · Phase 5",items:[["Ant-Man and the Wasp: Quantumania"],["Guardians of the Galaxy Vol. 3"],["The Marvels"],["Deadpool & Wolverine"],["Captain America: Brave New World"],["Thunderbolts*"]]},
 {kind:"mcu",name:"MCU · Phase 6",items:[["The Fantastic Four: First Steps"],["Spider-Man: Brand New Day"],["Avengers: Doomsday"],["Avengers: Secret Wars"]]}
 ];
@@ -44,9 +45,13 @@ try{
  const current=localStorage.getItem(KEY);
  if(current!==null){done=JSON.parse(current)||{}}
  else{
+  const v4=localStorage.getItem("marvel-watchlist-progress-v4");
   const v3=localStorage.getItem("marvel-watchlist-progress-v3");
   const v2=localStorage.getItem("marvel-watchlist-progress-v2");
-  if(v3!==null){
+  if(v4!==null){
+   const oldDone=JSON.parse(v4)||{};
+   Object.entries(oldDone).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber>=75?oldNumber+1:oldNumber;done[String(newNumber).padStart(2,"0")]=true}});
+  }else if(v3!==null){
    const oldDone=JSON.parse(v3)||{};
    Object.entries(oldDone).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber<21?oldNumber:oldNumber<=40?oldNumber+1:oldNumber+4;done[String(newNumber).padStart(2,"0")]=true}});
   }else if(v2!==null){
@@ -57,6 +62,7 @@ try{
    const oldTitles=groups.flatMap(g=>g.items).filter(x=>!["Fantastic Four (2015)","Fantastic Four (1994)","Howard the Duck","Man-Thing","The Punisher (1989)","Morbius"].includes(x[0])).map(x=>x[0]);
    groups.forEach(g=>g.entries.forEach(e=>{const oldIndex=oldTitles.indexOf(e.title);if(oldIndex>=0&&legacy[String(oldIndex+1).padStart(2,"0")]){const oldNumber=oldIndex+1;const newNumber=oldNumber<21?oldNumber:oldNumber<=37?oldNumber+1:oldNumber<=40?oldNumber+2:oldNumber+4;done[e.id]=true}}));
   }
+  if(v4===null){const shifted={};Object.entries(done).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber>74?oldNumber+1:oldNumber;shifted[String(newNumber).padStart(2,"0")]=true}});done=shifted;}
   localStorage.setItem(KEY,JSON.stringify(done));
  }
 }catch(e){done={}}
