@@ -70,7 +70,7 @@ try{
    const oldTitles=groups.flatMap(g=>g.items).filter(x=>!["Fantastic Four (2015)","Fantastic Four (1994)","Howard the Duck","Man-Thing","The Punisher (1989)","Morbius"].includes(x[0])).map(x=>x[0]);
    groups.forEach(g=>g.entries.forEach(e=>{const oldIndex=oldTitles.indexOf(e.title);if(oldIndex>=0&&legacy[String(oldIndex+1).padStart(2,"0")]){const oldNumber=oldIndex+1;const newNumber=oldNumber<21?oldNumber:oldNumber<=37?oldNumber+1:oldNumber<=40?oldNumber+2:oldNumber+4;done[e.id]=true}}));
   }
-  if(v5===null&&v4===null){const shifted={};Object.entries(done).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber>74?oldNumber+1:oldNumber;shifted[String(newNumber).padStart(2,"0")]=true}});done=shifted;}
+  if(v6===null&&v5===null&&v4===null){const shifted={};Object.entries(done).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber>74?oldNumber+1:oldNumber;shifted[String(newNumber).padStart(2,"0")]=true}});done=shifted;}
   localStorage.setItem(KEY,JSON.stringify(done));
  }
 }catch(e){done={}}
