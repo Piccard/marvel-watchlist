@@ -15,14 +15,14 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 </style></head>
 <body><header><h1>MARVEL WATCHLIST</h1><p>Deine filmische Reise durch das Marvel-Universum</p></header><main id="app"></main>
 <script>
-const KEY="marvel-watchlist-progress-v3";
+const KEY="marvel-watchlist-progress-v4";
 const groups=[
 {kind:"reference",name:"Phase 0 · 0.1 Blade-Trilogie",items:[["Blade"],["Blade II"],["Blade: Trinity"]]},
 {kind:"reference",name:"Phase 0 · 0.2 X-Men und Wolverine",items:[["X-Men"],["X2"],["X-Men: The Last Stand"],["X-Men Origins: Wolverine"],["X-Men: First Class"],["The Wolverine"],["X-Men: Days of Future Past"],["X-Men: Apocalypse"],["Logan"],["Dark Phoenix"],["The New Mutants"]]},
 {kind:"reference",name:"Phase 0 · 0.3 Spider-Man: Tobey Maguire",items:[["Spider-Man"],["Spider-Man 2"],["Spider-Man 3"]]},
 {kind:"reference",name:"Phase 0 · 0.4 Daredevil und Elektra",items:[["Daredevil"],["Elektra"]]},
 {kind:"reference",name:"Phase 0 · 0.5 Hulk",items:[["Hulk (2003)","optional"]]},
-{kind:"reference",name:"Phase 0 · 0.6 The Punisher",items:[["The Punisher"],["Punisher: War Zone"]]},
+{kind:"reference",name:"Phase 0 · 0.6 The Punisher",items:[["The Punisher (1989)"],["The Punisher"],["Punisher: War Zone"]]},
 {kind:"reference",name:"Phase 0 · 0.7 Fantastic Four",items:[["Fantastic Four"],["Fantastic Four: Rise of the Silver Surfer"],["Fantastic Four (2015)"]]},
 {kind:"reference",name:"Phase 0 · 0.8 Ghost Rider",items:[["Ghost Rider"],["Ghost Rider: Spirit of Vengeance"]]},
 {kind:"reference",name:"Phase 0 · 0.9 Spider-Man: Andrew Garfield",items:[["The Amazing Spider-Man"],["The Amazing Spider-Man 2"]]},
@@ -30,6 +30,7 @@ const groups=[
 {kind:"reference",name:"Phase 0 · 0.11 Venom",items:[["Venom"],["Venom: Let There Be Carnage"],["Venom: The Last Dance"]]},
 {kind:"reference",name:"Phase 0 · 0.12 Spider-Verse",items:[["Spider-Man: Into the Spider-Verse"],["Spider-Man: Across the Spider-Verse"],["Spider-Man: Beyond the Spider-Verse","angekündigt"]]},
 {kind:"reference",name:"Phase 0 · 0.13 Sony’s Spider-Man Universe",items:[["Morbius"],["Madame Web"],["Kraven the Hunter"]]},
+{kind:"reference",name:"Phase 0 · 0.14 Weitere Marvel-Verfilmungen",items:[["Howard the Duck"],["Man-Thing"],["Fantastic Four (1994)","unveröffentlicht"]]},
 {kind:"mcu",name:"MCU · Phase 1",items:[["Iron Man"],["Der unglaubliche Hulk"],["Iron Man 2"],["Thor"],["Captain America: The First Avenger"],["Marvel’s The Avengers"]]},
 {kind:"mcu",name:"MCU · Phase 2",items:[["Iron Man 3"],["Thor: The Dark World"],["The Return of the First Avenger"],["Guardians of the Galaxy"],["Avengers: Age of Ultron"],["Ant-Man"]]},
 {kind:"mcu",name:"MCU · Phase 3",items:[["The First Avenger: Civil War"],["Doctor Strange"],["Guardians of the Galaxy Vol. 2"],["Spider-Man: Homecoming"],["Thor: Tag der Entscheidung"],["Black Panther"],["Avengers: Infinity War"],["Ant-Man and the Wasp"],["Captain Marvel"],["Avengers: Endgame"],["Spider-Man: Far From Home"]]},
@@ -43,14 +44,18 @@ try{
  const current=localStorage.getItem(KEY);
  if(current!==null){done=JSON.parse(current)||{}}
  else{
-  const previous=localStorage.getItem("marvel-watchlist-progress-v2");
-  if(previous!==null){
-   const oldDone=JSON.parse(previous)||{};
-   Object.entries(oldDone).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber>=38?oldNumber+1:oldNumber;done[String(newNumber).padStart(2,"0")]=true}});
+  const v3=localStorage.getItem("marvel-watchlist-progress-v3");
+  const v2=localStorage.getItem("marvel-watchlist-progress-v2");
+  if(v3!==null){
+   const oldDone=JSON.parse(v3)||{};
+   Object.entries(oldDone).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber<21?oldNumber:oldNumber<=40?oldNumber+1:oldNumber+4;done[String(newNumber).padStart(2,"0")]=true}});
+  }else if(v2!==null){
+   const oldDone=JSON.parse(v2)||{};
+   Object.entries(oldDone).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber<21?oldNumber:oldNumber<=37?oldNumber+1:oldNumber<=40?oldNumber+2:oldNumber+4;done[String(newNumber).padStart(2,"0")]=true}});
   }else{
    const legacy=JSON.parse(localStorage.getItem("marvel-watchlist-progress-v1")||"{}");
-   const oldTitles=groups.flatMap(g=>g.items).filter(x=>x[0]!=="Fantastic Four (2015)"&&x[0]!=="Morbius").map(x=>x[0]);
-   groups.forEach(g=>g.entries.forEach(e=>{const oldIndex=oldTitles.indexOf(e.title);if(oldIndex>=0&&legacy[String(oldIndex+1).padStart(2,"0")])done[e.id]=true}));
+   const oldTitles=groups.flatMap(g=>g.items).filter(x=>!["Fantastic Four (2015)","Fantastic Four (1994)","Howard the Duck","Man-Thing","The Punisher (1989)","Morbius"].includes(x[0])).map(x=>x[0]);
+   groups.forEach(g=>g.entries.forEach(e=>{const oldIndex=oldTitles.indexOf(e.title);if(oldIndex>=0&&legacy[String(oldIndex+1).padStart(2,"0")]){const oldNumber=oldIndex+1;const newNumber=oldNumber<21?oldNumber:oldNumber<=37?oldNumber+1:oldNumber<=40?oldNumber+2:oldNumber+4;done[e.id]=true}}));
   }
   localStorage.setItem(KEY,JSON.stringify(done));
  }
