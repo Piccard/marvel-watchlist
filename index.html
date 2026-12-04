@@ -15,22 +15,48 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 </style></head>
 <body><header><h1>MARVEL WATCHLIST</h1><p>Deine filmische Reise durch das Marvel-Universum</p></header><main id="app"></main>
 <script>
-const KEY="marvel-watchlist-progress-v7";
+const KEY="marvel-watchlist-progress-v8";
 const groups=[
+{kind:"classics",name:"Marvel Classics",items:[
+["Captain America (1944)","15-teiliges Filmserial"],
+["Spider-Man (1977)","TV-Film"],
+["The Incredible Hulk (1977)","TV-Pilotfilm"],
+["The Return of the Incredible Hulk (1977)","auch bekannt als A Death in the Family"],
+["Dr. Strange (1978)"],
+["Spider-Man Strikes Back (1978)"],
+["Spider-Man (Toei) (1978)","japanischer Kurzfilm"],
+["Captain America (1979)"],
+["Captain America II: Death Too Soon (1979)"],
+["Dracula: Sovereign of the Damned (1980)"],
+["Spider-Man: The Dragon's Challenge (1981)"],
+["The Monster of Frankenstein (1981)"],
+["Howard the Duck (1986)"],
+["The Incredible Hulk Returns (1988)"],
+["The Trial of the Incredible Hulk (1989)"],
+["Pryde of the X-Men (1989)","Animations-Pilotfilm"],
+["The Punisher (1989)"],
+["The Death of the Incredible Hulk (1990)"],
+["Captain America (1990)"],
+["Power Pack (1991)","TV-Pilotfilm"],
+["Solarman (1992)","Animations-Pilotfilm"],
+["Fantastic Four (1994)","unveröffentlicht"],
+["Generation X (1996)"],
+["Nick Fury: Agent of S.H.I.E.L.D. (1998)"]
+]},
 {kind:"reference",name:"Phase 0 · 0.1 Blade-Trilogie",items:[["Blade"],["Blade II"],["Blade: Trinity"]]},
 {kind:"reference",name:"Phase 0 · 0.2 X-Men und Wolverine",items:[["X-Men"],["X2"],["X-Men: The Last Stand"],["X-Men Origins: Wolverine"],["X-Men: First Class"],["The Wolverine"],["X-Men: Days of Future Past"],["X-Men: Apocalypse"],["Logan"],["Dark Phoenix"],["The New Mutants"]]},
 {kind:"reference",name:"Phase 0 · 0.3 Spider-Man: Tobey Maguire",items:[["Spider-Man"],["Spider-Man 2"],["Spider-Man 3"]]},
 {kind:"reference",name:"Phase 0 · 0.4 Daredevil und Elektra",items:[["Daredevil"],["Elektra"]]},
 {kind:"reference",name:"Phase 0 · 0.5 Hulk",items:[["Hulk (2003)","optional"]]},
-{kind:"reference",name:"Phase 0 · 0.6 The Punisher",items:[["The Punisher (1989)"],["The Punisher"],["Punisher: War Zone"]]},
-{kind:"reference",name:"Phase 0 · 0.7 Fantastic Four",items:[["Fantastic Four (1994)","unveröffentlicht"],["Fantastic Four"],["Fantastic Four: Rise of the Silver Surfer"],["Fantastic Four (2015)"]]},
+{kind:"reference",name:"Phase 0 · 0.6 The Punisher",items:[["The Punisher"],["Punisher: War Zone"]]},
+{kind:"reference",name:"Phase 0 · 0.7 Fantastic Four",items:[["Fantastic Four"],["Fantastic Four: Rise of the Silver Surfer"],["Fantastic Four (2015)"]]},
 {kind:"reference",name:"Phase 0 · 0.8 Ghost Rider",items:[["Ghost Rider"],["Ghost Rider: Spirit of Vengeance"]]},
 {kind:"reference",name:"Phase 0 · 0.9 Spider-Man: Andrew Garfield",items:[["The Amazing Spider-Man"],["The Amazing Spider-Man 2"]]},
 {kind:"reference",name:"Phase 0 · 0.10 Deadpool",items:[["Deadpool"],["Deadpool 2"]]},
 {kind:"reference",name:"Phase 0 · 0.11 Venom",items:[["Venom"],["Venom: Let There Be Carnage"],["Venom: The Last Dance"]]},
 {kind:"reference",name:"Phase 0 · 0.12 Spider-Verse",items:[["Spider-Man: Into the Spider-Verse"],["Spider-Man: Across the Spider-Verse"],["Spider-Man: Beyond the Spider-Verse","angekündigt"]]},
 {kind:"reference",name:"Phase 0 · 0.13 Sony’s Spider-Man Universe",items:[["Morbius"],["Madame Web"],["Kraven the Hunter"]]},
-{kind:"reference",name:"Phase 0 · 0.14 Weitere Marvel-Verfilmungen",items:[["Howard the Duck"],["Man-Thing"]]},
+{kind:"reference",name:"Phase 0 · 0.14 Weitere Marvel-Verfilmungen",items:[["Man-Thing"]]},
 {kind:"mcu",name:"MCU · Phase 1",items:[["Iron Man"],["Der unglaubliche Hulk"],["Iron Man 2"],["Thor"],["Captain America: The First Avenger"],["Marvel’s The Avengers"]]},
 {kind:"mcu",name:"MCU · Phase 2",items:[["Iron Man 3"],["Thor: The Dark World"],["The Return of the First Avenger"],["Guardians of the Galaxy"],["Avengers: Age of Ultron"],["Ant-Man"]]},
 {kind:"mcu",name:"MCU · Phase 3",items:[["The First Avenger: Civil War"],["Doctor Strange"],["Guardians of the Galaxy Vol. 2"],["Spider-Man: Homecoming"],["Thor: Tag der Entscheidung"],["Black Panther"],["Avengers: Infinity War"],["Ant-Man and the Wasp"],["Captain Marvel"],["Avengers: Endgame"],["Spider-Man: Far From Home"]]},
@@ -45,12 +71,16 @@ try{
  const current=localStorage.getItem(KEY);
  if(current!==null){done=JSON.parse(current)||{}}
  else{
+  const v7=localStorage.getItem("marvel-watchlist-progress-v7");
   const v6=localStorage.getItem("marvel-watchlist-progress-v6");
   const v5=localStorage.getItem("marvel-watchlist-progress-v5");
   const v4=localStorage.getItem("marvel-watchlist-progress-v4");
   const v3=localStorage.getItem("marvel-watchlist-progress-v3");
   const v2=localStorage.getItem("marvel-watchlist-progress-v2");
-  if(v6!==null){
+  if(v7!==null){
+   const oldDone=JSON.parse(v7)||{};
+   Object.entries(oldDone).forEach(([id,value])=>{const oldNumber=Number(id);if(value){let newNumber;if(oldNumber===21)newNumber=17;else if(oldNumber===24)newNumber=22;else if(oldNumber===43)newNumber=13;else if(oldNumber<=20)newNumber=oldNumber+24;else if(oldNumber<=23)newNumber=oldNumber+23;else if(oldNumber<=42)newNumber=oldNumber+22;else newNumber=oldNumber+21;done[String(newNumber).padStart(2,"0")]=true}});
+  }else if(v6!==null){
    const oldDone=JSON.parse(v6)||{};
    Object.entries(oldDone).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber===43?24:oldNumber>=24&&oldNumber<=42?oldNumber+1:oldNumber;done[String(newNumber).padStart(2,"0")]=true}});
   }else if(v5!==null){
@@ -70,7 +100,7 @@ try{
    const oldTitles=groups.flatMap(g=>g.items).filter(x=>!["Fantastic Four (2015)","Fantastic Four (1994)","Howard the Duck","Man-Thing","The Punisher (1989)","Morbius"].includes(x[0])).map(x=>x[0]);
    groups.forEach(g=>g.entries.forEach(e=>{const oldIndex=oldTitles.indexOf(e.title);if(oldIndex>=0&&legacy[String(oldIndex+1).padStart(2,"0")]){const oldNumber=oldIndex+1;const newNumber=oldNumber<21?oldNumber:oldNumber<=37?oldNumber+1:oldNumber<=40?oldNumber+2:oldNumber+4;done[e.id]=true}}));
   }
-  if(v6===null&&v5===null&&v4===null){const shifted={};Object.entries(done).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber>74?oldNumber+1:oldNumber;shifted[String(newNumber).padStart(2,"0")]=true}});done=shifted;}
+  if(v7===null&&v6===null&&v5===null&&v4===null){const shifted={};Object.entries(done).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber>74?oldNumber+1:oldNumber;shifted[String(newNumber).padStart(2,"0")]=true}});done=shifted;}
   localStorage.setItem(KEY,JSON.stringify(done));
  }
 }catch(e){done={}}
@@ -78,10 +108,10 @@ function progress(entries){let count=entries.filter(e=>done[e.id]).length;return
 function bar(label,entries){let [c,t,p]=progress(entries);return '<div class="sumrow"><div class="sumtop"><span>'+label+'</span><span>'+c+' / '+t+' · '+p+'%</span></div><div class="barline"><div class="bar" style="width:'+p+'%"></div></div></div>'}
 function render(){const root=document.getElementById("app");root.innerHTML="";
 groups.forEach((g,gi)=>{const sec=document.createElement("section");sec.className="block";const all=g.entries;let [c,t,p]=progress(all);
-sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src='posters/'+e.id+'.jpg?v=16','<img src="posters/'+e.id+'.jpg?v=16" alt="" onerror="this.remove()">')+'<span>'+e.id+' · '+e.title+'</span></div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><span class="num">'+e.id+'</span><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
+sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src='posters/'+e.id+'.jpg?v=17','<img src="posters/'+e.id+'.jpg?v=17" alt="" onerror="this.remove()">')+'<span>'+e.id+' · '+e.title+'</span></div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><span class="num">'+e.id+'</span><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
 root.appendChild(sec)});
-const ref=groups.filter(g=>g.kind==="reference").flatMap(g=>g.entries), mcu=groups.filter(g=>g.kind==="mcu").flatMap(g=>g.entries), all=groups.flatMap(g=>g.entries);
-const summary=document.createElement("section");summary.className="summary";summary.innerHTML='<h2>Gesamtfortschritt</h2>'+bar("Referenzfilme",ref)+bar("Marvel Cinematic Universe",mcu)+bar("Alle Filme",all);root.appendChild(summary);
+const classics=groups.filter(g=>g.kind==="classics").flatMap(g=>g.entries), ref=groups.filter(g=>g.kind==="reference").flatMap(g=>g.entries), mcu=groups.filter(g=>g.kind==="mcu").flatMap(g=>g.entries), all=groups.flatMap(g=>g.entries);
+const summary=document.createElement("section");summary.className="summary";summary.innerHTML='<h2>Gesamtfortschritt</h2>'+bar("Marvel Classics",classics)+bar("Referenzfilme",ref)+bar("Marvel Cinematic Universe",mcu)+bar("Alle Filme",all);root.appendChild(summary);
 root.querySelectorAll("input.check").forEach(el=>el.addEventListener("change",()=>{done[el.dataset.id]=el.checked;localStorage.setItem(KEY,JSON.stringify(done));render()}));
 }
 render();if("serviceWorker" in navigator)window.addEventListener("load",async()=>{try{const reg=await navigator.serviceWorker.register("sw.js",{updateViaCache:"none"});await reg.update()}catch(e){console.warn("Service Worker update failed",e)}});
