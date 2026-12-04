@@ -58,12 +58,12 @@ const groups=[
 {kind:"reference",name:"Sony’s Spider-Man Universe",items:[["Morbius"],["Madame Web"],["Kraven the Hunter"]]},
 {kind:"reference",name:"Weitere Marvel-Verfilmungen",items:[["Man-Thing"]]},
 {kind:"mcu",name:"MCU · Special Presentation",items:[["Werewolf by Night","Special Presentation"],["The Guardians of the Galaxy Holiday Special","Special Presentation"]]},
-{kind:"mcu",name:"MCU · Phase 1",items:[["Iron Man"],["Der unglaubliche Hulk"],["Iron Man 2"],["Thor"],["Captain America: The First Avenger"],["Marvel’s The Avengers"]]},
-{kind:"mcu",name:"MCU · Phase 2",items:[["Iron Man 3"],["Thor: The Dark World"],["The Return of the First Avenger"],["Guardians of the Galaxy"],["Avengers: Age of Ultron"],["Ant-Man"]]},
-{kind:"mcu",name:"MCU · Phase 3",items:[["The First Avenger: Civil War"],["Doctor Strange"],["Guardians of the Galaxy Vol. 2"],["Spider-Man: Homecoming"],["Thor: Tag der Entscheidung"],["Black Panther"],["Avengers: Infinity War"],["Ant-Man and the Wasp"],["Captain Marvel"],["Avengers: Endgame"],["Spider-Man: Far From Home"]]},
-{kind:"mcu",name:"MCU · Phase 4",items:[["Black Widow"],["Shang-Chi and the Legend of the Ten Rings"],["Eternals"],["Spider-Man: No Way Home"],["Doctor Strange in the Multiverse of Madness"],["Thor: Love and Thunder"],["Black Panther: Wakanda Forever"]]},
-{kind:"mcu",name:"MCU · Phase 5",items:[["Ant-Man and the Wasp: Quantumania"],["Guardians of the Galaxy Vol. 3"],["The Marvels"],["Deadpool & Wolverine"],["Captain America: Brave New World"],["Thunderbolts*"]]},
-{kind:"mcu",name:"MCU · Phase 6",items:[["The Fantastic Four: First Steps"],["Spider-Man: Brand New Day"],["Avengers: Doomsday"],["Avengers: Secret Wars"]]}
+{kind:"mcu",name:"MCU · Phase 1 – Infinity Saga",items:[["Iron Man"],["Der unglaubliche Hulk"],["Iron Man 2"],["Thor"],["Captain America: The First Avenger"],["Marvel’s The Avengers"]]},
+{kind:"mcu",name:"MCU · Phase 2 – Infinity Saga",items:[["Iron Man 3"],["Thor: The Dark World"],["The Return of the First Avenger"],["Guardians of the Galaxy"],["Avengers: Age of Ultron"],["Ant-Man"]]},
+{kind:"mcu",name:"MCU · Phase 3 – Infinity Saga",items:[["The First Avenger: Civil War"],["Doctor Strange"],["Guardians of the Galaxy Vol. 2"],["Spider-Man: Homecoming"],["Thor: Tag der Entscheidung"],["Black Panther"],["Avengers: Infinity War"],["Ant-Man and the Wasp"],["Captain Marvel"],["Avengers: Endgame"],["Spider-Man: Far From Home"]]},
+{kind:"mcu",name:"MCU · Phase 4 – Multiverse Saga",items:[["Black Widow"],["Shang-Chi and the Legend of the Ten Rings"],["Eternals"],["Spider-Man: No Way Home"],["Doctor Strange in the Multiverse of Madness"],["Thor: Love and Thunder"],["Black Panther: Wakanda Forever"]]},
+{kind:"mcu",name:"MCU · Phase 5 – Multiverse Saga",items:[["Ant-Man and the Wasp: Quantumania"],["Guardians of the Galaxy Vol. 3"],["The Marvels"],["Deadpool & Wolverine"],["Captain America: Brave New World"],["Thunderbolts*"]]},
+{kind:"mcu",name:"MCU · Phase 6 – Multiverse Saga",items:[["The Fantastic Four: First Steps"],["Spider-Man: Brand New Day"],["Avengers: Doomsday"],["Avengers: Secret Wars"]]}
 ];
 let done={};
 let n=1;groups.forEach(g=>{g.entries=g.items.map(x=>({id:String(n++).padStart(2,"0"),title:x[0],tag:x[1]||""}))});
@@ -113,8 +113,8 @@ try{
 let classicsCollapsed=true;
 let phase0Collapsed=true;
 const mcuCollapsed={
- "MCU · Phase 1":true,"MCU · Phase 2":true,"MCU · Phase 3":true,
- "MCU · Phase 4":true,"MCU · Phase 5":true,"MCU · Phase 6":true
+ "MCU · Phase 1 – Infinity Saga":true,"MCU · Phase 2 – Infinity Saga":true,"MCU · Phase 3 – Infinity Saga":true,
+ "MCU · Phase 4 – Multiverse Saga":true,"MCU · Phase 5 – Multiverse Saga":true,"MCU · Phase 6 – Multiverse Saga":true
 };
 function progress(entries){let count=entries.filter(e=>done[e.id]).length;return [count,entries.length,Math.round(count/entries.length*100)]}
 function bar(label,entries){let [c,t,p]=progress(entries);return '<div class="sumrow"><div class="sumtop"><span>'+label+'</span><span>'+c+' / '+t+' · '+p+'%</span></div><div class="barline"><div class="bar" style="width:'+p+'%"></div></div></div>'}
@@ -124,7 +124,7 @@ const phase0Groups=groups.filter(g=>g.kind==="reference"||g.name==="MCU · Speci
 const phase0Entries=phase0Groups.flatMap(g=>g.entries);
 const phase0=document.createElement("section");phase0.className="block phase0-block";
 const [p0c,p0t,p0p]=progress(phase0Entries);
-phase0.innerHTML='<h2>MCU · Phase 0 (Referenzfilme)</h2><div class="barline"><div class="bar" style="width:'+p0p+'%"></div></div><div class="stat">'+p0c+' von '+p0t+' Filmen gesehen · '+p0p+'%</div><div class="phase0-content"></div>';
+phase0.innerHTML='<h2>MCU · Phase 0 Referenzfilme</h2><div class="barline"><div class="bar" style="width:'+p0p+'%"></div></div><div class="stat">'+p0c+' von '+p0t+' Filmen gesehen · '+p0p+'%</div><div class="phase0-content"></div>';
 if(phase0Collapsed)phase0.classList.add("collapsed");
 const phase0Toggle=phase0.querySelector(".barline");
 phase0Toggle.setAttribute("role","button");phase0Toggle.setAttribute("tabindex","0");
@@ -146,7 +146,7 @@ const summary=document.createElement("section");summary.className="summary";summ
 root.querySelectorAll("input.check").forEach(el=>el.addEventListener("change",()=>{done[el.dataset.id]=el.checked;localStorage.setItem(KEY,JSON.stringify(done));render()}));
 }
 function buildGroupSection(g){
-const sec=document.createElement("section");const isMcuPhase=g.kind==="mcu"&&/^MCU · Phase [1-6]$/.test(g.name);
+const sec=document.createElement("section");const isMcuPhase=g.kind==="mcu"&&/^MCU · Phase [1-6] – (Infinity|Multiverse) Saga$/.test(g.name);
 sec.className="block"+(g.kind==="classics"?" classics-block":"")+(isMcuPhase?" mcu-block":"");
 const all=g.entries;let [c,t,p]=progress(all);
 sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src='posters/'+e.id+'.jpg?v=23','<img src="posters/'+e.id+'.jpg?v=23" alt="" onerror="this.remove()">')+'<span>'+e.id+' · '+e.title+'</span></div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><span class="num">'+e.id+'</span><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
