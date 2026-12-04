@@ -110,9 +110,12 @@ try{
   localStorage.setItem(KEY,JSON.stringify(done));
  }
 }catch(e){done={}}
-let classicsCollapsed=false;
-let phase0Collapsed=false;
-const mcuCollapsed={};
+let classicsCollapsed=true;
+let phase0Collapsed=true;
+const mcuCollapsed={
+ "MCU · Phase 1":true,"MCU · Phase 2":true,"MCU · Phase 3":true,
+ "MCU · Phase 4":true,"MCU · Phase 5":true,"MCU · Phase 6":true
+};
 function progress(entries){let count=entries.filter(e=>done[e.id]).length;return [count,entries.length,Math.round(count/entries.length*100)]}
 function bar(label,entries){let [c,t,p]=progress(entries);return '<div class="sumrow"><div class="sumtop"><span>'+label+'</span><span>'+c+' / '+t+' · '+p+'%</span></div><div class="barline"><div class="bar" style="width:'+p+'%"></div></div></div>'}
 function render(){
