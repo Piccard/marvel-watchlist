@@ -8,7 +8,7 @@
 :root{color-scheme:dark;--bg:#101114;--panel:#1a1c21;--muted:#a3a6ad;--green:#32d36b;--red:#b51f2b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f5f6;font:15px system-ui,-apple-system,Segoe UI,sans-serif}
 header{padding:24px 18px 14px;background:linear-gradient(145deg,#241116,#111216 65%)}h1{font-size:27px;margin:0 0 4px;letter-spacing:.04em}header p{margin:0;color:#b9bbc1}
-main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28px}.block h2{font-size:19px;margin:0 0 10px}.barline{height:9px;background:#303238;border-radius:20px;overflow:hidden;margin:8px 0}.classics-block .barline{cursor:pointer}.classics-block .barline:focus-visible{outline:2px solid var(--green);outline-offset:4px}.classics-block.collapsed .posters,.classics-block.collapsed .items{display:none}.bar{height:100%;width:0;background:linear-gradient(90deg,#159b46,#54ed83);border-radius:20px;transition:width .2s}.stat{color:var(--muted);font-size:12px;margin:0 0 10px}
+main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28px}.block h2{font-size:19px;margin:0 0 10px}.barline{height:9px;background:#303238;border-radius:20px;overflow:hidden;margin:8px 0}.classics-block .barline{cursor:pointer}.classics-block .barline:focus-visible{outline:2px solid var(--green);outline-offset:4px}.classics-block.collapsed .posters,.classics-block.collapsed .items{display:none}.phase0-block .barline{cursor:pointer}.phase0-block .barline:focus-visible{outline:2px solid var(--green);outline-offset:4px}.phase0-block.collapsed .phase0-content{display:none}.bar{height:100%;width:0;background:linear-gradient(90deg,#159b46,#54ed83);border-radius:20px;transition:width .2s}.stat{color:var(--muted);font-size:12px;margin:0 0 10px}
 .posters{display:flex;gap:10px;overflow-x:auto;padding:3px 1px 12px;scroll-snap-type:x mandatory}.poster{flex:0 0 112px;height:158px;border-radius:9px;background:linear-gradient(155deg,#3b1a20,#17191e 70%);border:1px solid #454047;display:flex;align-items:end;padding:9px;scroll-snap-align:start;position:relative;overflow:hidden}.poster:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 20%,#b52c3b66,transparent 65%)}.poster span{position:relative;font-size:11px;font-weight:700;line-height:1.15;text-shadow:0 1px 4px #000}.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .items{list-style:none;padding:0;margin:0;display:grid;gap:7px}.item{display:flex;align-items:center;gap:11px;background:var(--panel);border:1px solid #292b31;border-radius:10px;padding:10px 12px;min-height:48px}.num{font-variant-numeric:tabular-nums;color:#92959d;font-size:13px;width:22px;flex:none}.check{appearance:none;width:22px;height:22px;border:2px solid #737780;border-radius:50%;margin:0;flex:none;display:grid;place-items:center}.check:checked{background:var(--green);border-color:var(--green)}.check:checked:after{content:"✓";font-size:15px;color:#07140b;font-weight:900}.name{flex:1;line-height:1.25}.tag{font-size:10px;color:#d9b66d;border:1px solid #75613b;padding:2px 6px;border-radius:20px;margin-left:5px}
 .summary{background:#191b20;border:1px solid #303239;border-radius:14px;padding:16px;margin-top:30px}.summary h2{margin:0 0 14px}.sumrow{margin:12px 0}.sumtop{display:flex;justify-content:space-between;font-size:13px}.foot{color:#777b84;text-align:center;font-size:11px;margin:20px 0}
@@ -105,11 +105,40 @@ try{
  }
 }catch(e){done={}}
 let classicsCollapsed=false;
+let phase0Collapsed=false;
 function progress(entries){let count=entries.filter(e=>done[e.id]).length;return [count,entries.length,Math.round(count/entries.length*100)]}
 function bar(label,entries){let [c,t,p]=progress(entries);return '<div class="sumrow"><div class="sumtop"><span>'+label+'</span><span>'+c+' / '+t+' · '+p+'%</span></div><div class="barline"><div class="bar" style="width:'+p+'%"></div></div></div>'}
-function render(){const root=document.getElementById("app");root.innerHTML="";
-groups.forEach((g,gi)=>{const sec=document.createElement("section");sec.className="block"+(g.kind==="classics"?" classics-block":"");const all=g.entries;let [c,t,p]=progress(all);
-sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src='posters/'+e.id+'.jpg?v=19','<img src="posters/'+e.id+'.jpg?v=19" alt="" onerror="this.remove()">')+'<span>'+e.id+' · '+e.title+'</span></div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><span class="num">'+e.id+'</span><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
+function render(){
+const root=document.getElementById("app");root.innerHTML="";
+const referenceGroups=groups.filter(g=>g.kind==="reference");
+const phase0Entries=referenceGroups.flatMap(g=>g.entries);
+const phase0=document.createElement("section");phase0.className="block phase0-block";
+const [p0c,p0t,p0p]=progress(phase0Entries);
+phase0.innerHTML='<h2>Phase 0 (Referenzfilme)</h2><div class="barline"><div class="bar" style="width:'+p0p+'%"></div></div><div class="stat">'+p0c+' von '+p0t+' Filmen gesehen · '+p0p+'%</div><div class="phase0-content"></div>';
+if(phase0Collapsed)phase0.classList.add("collapsed");
+const phase0Toggle=phase0.querySelector(".barline");
+phase0Toggle.setAttribute("role","button");phase0Toggle.setAttribute("tabindex","0");
+phase0Toggle.setAttribute("aria-label","Phase 0 (Referenzfilme) ein- oder ausklappen");
+phase0Toggle.setAttribute("aria-expanded",String(!phase0Collapsed));
+const flipPhase0=()=>{phase0Collapsed=!phase0Collapsed;phase0.classList.toggle("collapsed",phase0Collapsed);phase0Toggle.setAttribute("aria-expanded",String(!phase0Collapsed))};
+phase0Toggle.addEventListener("click",flipPhase0);
+phase0Toggle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flipPhase0()}});
+const phase0Content=phase0.querySelector(".phase0-content");
+groups.forEach(g=>{
+if(g.kind==="reference")return;
+const sec=buildGroupSection(g);
+root.appendChild(sec);
+});
+referenceGroups.forEach(g=>phase0Content.appendChild(buildGroupSection(g)));
+root.insertBefore(phase0,root.children[1]||null);
+const classics=groups.filter(g=>g.kind==="classics").flatMap(g=>g.entries), ref=phase0Entries, mcu=groups.filter(g=>g.kind==="mcu").flatMap(g=>g.entries), all=groups.flatMap(g=>g.entries);
+const summary=document.createElement("section");summary.className="summary";summary.innerHTML='<h2>Gesamtfortschritt</h2>'+bar("Marvel Classics",classics)+bar("Referenzfilme",ref)+bar("Marvel Cinematic Universe",mcu)+bar("Alle Filme",all);root.appendChild(summary);
+root.querySelectorAll("input.check").forEach(el=>el.addEventListener("change",()=>{done[el.dataset.id]=el.checked;localStorage.setItem(KEY,JSON.stringify(done));render()}));
+}
+function buildGroupSection(g){
+const sec=document.createElement("section");sec.className="block"+(g.kind==="classics"?" classics-block":"");
+const all=g.entries;let [c,t,p]=progress(all);
+sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src='posters/'+e.id+'.jpg?v=20','<img src="posters/'+e.id+'.jpg?v=20" alt="" onerror="this.remove()">')+'<span>'+e.id+' · '+e.title+'</span></div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><span class="num">'+e.id+'</span><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
 if(g.kind==="classics"){
  if(classicsCollapsed)sec.classList.add("collapsed");
  const toggle=sec.querySelector(".barline");
@@ -119,11 +148,8 @@ if(g.kind==="classics"){
  const flip=()=>{classicsCollapsed=!classicsCollapsed;sec.classList.toggle("collapsed",classicsCollapsed);toggle.setAttribute("aria-expanded",String(!classicsCollapsed))};
  toggle.addEventListener("click",flip);
  toggle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
- }
- root.appendChild(sec)});
-const classics=groups.filter(g=>g.kind==="classics").flatMap(g=>g.entries), ref=groups.filter(g=>g.kind==="reference").flatMap(g=>g.entries), mcu=groups.filter(g=>g.kind==="mcu").flatMap(g=>g.entries), all=groups.flatMap(g=>g.entries);
-const summary=document.createElement("section");summary.className="summary";summary.innerHTML='<h2>Gesamtfortschritt</h2>'+bar("Marvel Classics",classics)+bar("Referenzfilme",ref)+bar("Marvel Cinematic Universe",mcu)+bar("Alle Filme",all);root.appendChild(summary);
-root.querySelectorAll("input.check").forEach(el=>el.addEventListener("change",()=>{done[el.dataset.id]=el.checked;localStorage.setItem(KEY,JSON.stringify(done));render()}));
+}
+return sec;
 }
 render();if("serviceWorker" in navigator)window.addEventListener("load",async()=>{try{const reg=await navigator.serviceWorker.register("sw.js",{updateViaCache:"none"});await reg.update()}catch(e){console.warn("Service Worker update failed",e)}});
 </script></main></body></html>
