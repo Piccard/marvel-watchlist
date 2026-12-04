@@ -15,7 +15,7 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 </style></head>
 <body><header><h1>MARVEL WATCHLIST</h1><p>Deine filmische Reise durch das Marvel-Universum</p></header><main id="app"></main>
 <script>
-const KEY="marvel-watchlist-progress-v8";
+const KEY="marvel-watchlist-progress-v9";
 const groups=[
 {kind:"classics",name:"Marvel Classics",items:[
 ["Captain America (1944)","15-teiliges Filmserial"],
@@ -57,11 +57,11 @@ const groups=[
 {kind:"reference",name:"Phase 0 · 0.12 Spider-Verse",items:[["Spider-Man: Into the Spider-Verse"],["Spider-Man: Across the Spider-Verse"],["Spider-Man: Beyond the Spider-Verse","angekündigt"]]},
 {kind:"reference",name:"Phase 0 · 0.13 Sony’s Spider-Man Universe",items:[["Morbius"],["Madame Web"],["Kraven the Hunter"]]},
 {kind:"reference",name:"Phase 0 · 0.14 Weitere Marvel-Verfilmungen",items:[["Man-Thing"]]},
+{kind:"mcu",name:"MCU · Special Presentation",items:[["Werewolf by Night","Special Presentation"],["The Guardians of the Galaxy Holiday Special","Special Presentation"]]},
 {kind:"mcu",name:"MCU · Phase 1",items:[["Iron Man"],["Der unglaubliche Hulk"],["Iron Man 2"],["Thor"],["Captain America: The First Avenger"],["Marvel’s The Avengers"]]},
 {kind:"mcu",name:"MCU · Phase 2",items:[["Iron Man 3"],["Thor: The Dark World"],["The Return of the First Avenger"],["Guardians of the Galaxy"],["Avengers: Age of Ultron"],["Ant-Man"]]},
 {kind:"mcu",name:"MCU · Phase 3",items:[["The First Avenger: Civil War"],["Doctor Strange"],["Guardians of the Galaxy Vol. 2"],["Spider-Man: Homecoming"],["Thor: Tag der Entscheidung"],["Black Panther"],["Avengers: Infinity War"],["Ant-Man and the Wasp"],["Captain Marvel"],["Avengers: Endgame"],["Spider-Man: Far From Home"]]},
 {kind:"mcu",name:"MCU · Phase 4",items:[["Black Widow"],["Shang-Chi and the Legend of the Ten Rings"],["Eternals"],["Spider-Man: No Way Home"],["Doctor Strange in the Multiverse of Madness"],["Thor: Love and Thunder"],["Black Panther: Wakanda Forever"]]},
-{kind:"mcu",name:"MCU · Special Presentation",items:[["Werewolf by Night","Special Presentation"],["The Guardians of the Galaxy Holiday Special","Special Presentation"]]},
 {kind:"mcu",name:"MCU · Phase 5",items:[["Ant-Man and the Wasp: Quantumania"],["Guardians of the Galaxy Vol. 3"],["The Marvels"],["Deadpool & Wolverine"],["Captain America: Brave New World"],["Thunderbolts*"]]},
 {kind:"mcu",name:"MCU · Phase 6",items:[["The Fantastic Four: First Steps"],["Spider-Man: Brand New Day"],["Avengers: Doomsday"],["Avengers: Secret Wars"]]}
 ];
@@ -71,13 +71,16 @@ try{
  const current=localStorage.getItem(KEY);
  if(current!==null){done=JSON.parse(current)||{}}
  else{
+  const v8=localStorage.getItem("marvel-watchlist-progress-v8");
   const v7=localStorage.getItem("marvel-watchlist-progress-v7");
   const v6=localStorage.getItem("marvel-watchlist-progress-v6");
   const v5=localStorage.getItem("marvel-watchlist-progress-v5");
   const v4=localStorage.getItem("marvel-watchlist-progress-v4");
   const v3=localStorage.getItem("marvel-watchlist-progress-v3");
   const v2=localStorage.getItem("marvel-watchlist-progress-v2");
-  if(v7!==null){
+  if(v8!==null){
+   done=JSON.parse(v8)||{};
+  }else if(v7!==null){
    const oldDone=JSON.parse(v7)||{};
    Object.entries(oldDone).forEach(([id,value])=>{const oldNumber=Number(id);if(value){let newNumber;if(oldNumber===21)newNumber=17;else if(oldNumber===24)newNumber=22;else if(oldNumber===43)newNumber=13;else if(oldNumber<=20)newNumber=oldNumber+24;else if(oldNumber<=23)newNumber=oldNumber+23;else if(oldNumber<=42)newNumber=oldNumber+22;else newNumber=oldNumber+21;done[String(newNumber).padStart(2,"0")]=true}});
   }else if(v6!==null){
@@ -100,7 +103,10 @@ try{
    const oldTitles=groups.flatMap(g=>g.items).filter(x=>!["Fantastic Four (2015)","Fantastic Four (1994)","Howard the Duck","Man-Thing","The Punisher (1989)","Morbius"].includes(x[0])).map(x=>x[0]);
    groups.forEach(g=>g.entries.forEach(e=>{const oldIndex=oldTitles.indexOf(e.title);if(oldIndex>=0&&legacy[String(oldIndex+1).padStart(2,"0")]){const oldNumber=oldIndex+1;const newNumber=oldNumber<21?oldNumber:oldNumber<=37?oldNumber+1:oldNumber<=40?oldNumber+2:oldNumber+4;done[e.id]=true}}));
   }
-  if(v7===null&&v6===null&&v5===null&&v4===null){const shifted={};Object.entries(done).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber>74?oldNumber+1:oldNumber;shifted[String(newNumber).padStart(2,"0")]=true}});done=shifted;}
+  if(v8===null&&v7===null&&v6===null&&v5===null&&v4===null){const shifted={};Object.entries(done).forEach(([id,value])=>{const oldNumber=Number(id);if(value){const newNumber=oldNumber>74?oldNumber+1:oldNumber;shifted[String(newNumber).padStart(2,"0")]=true}});done=shifted;}
+  const reindexed={};
+  Object.entries(done).forEach(([id,value])=>{if(value){let number=Number(id);if(number>=66&&number<=95)number+=2;else if(number===96||number===97)number-=30;reindexed[String(number).padStart(2,"0")]=true}});
+  done=reindexed;
   localStorage.setItem(KEY,JSON.stringify(done));
  }
 }catch(e){done={}}
@@ -138,7 +144,7 @@ root.querySelectorAll("input.check").forEach(el=>el.addEventListener("change",()
 function buildGroupSection(g){
 const sec=document.createElement("section");sec.className="block"+(g.kind==="classics"?" classics-block":"");
 const all=g.entries;let [c,t,p]=progress(all);
-sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src='posters/'+e.id+'.jpg?v=21','<img src="posters/'+e.id+'.jpg?v=21" alt="" onerror="this.remove()">')+'<span>'+e.id+' · '+e.title+'</span></div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><span class="num">'+e.id+'</span><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
+sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src='posters/'+e.id+'.jpg?v=22','<img src="posters/'+e.id+'.jpg?v=22" alt="" onerror="this.remove()">')+'<span>'+e.id+' · '+e.title+'</span></div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><span class="num">'+e.id+'</span><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
 if(g.kind==="classics"){
  if(classicsCollapsed)sec.classList.add("collapsed");
  const toggle=sec.querySelector(".barline");
