@@ -124,7 +124,7 @@ const phase0Groups=groups.filter(g=>g.kind==="reference"||g.name==="MCU · Speci
 const phase0Entries=phase0Groups.flatMap(g=>g.entries);
 const phase0=document.createElement("section");phase0.className="block phase0-block";
 const [p0c,p0t,p0p]=progress(phase0Entries);
-phase0.innerHTML='<h2>MCU • Phase 0 (Referenzfilme)</h2><div class="barline"><div class="bar" style="width:'+p0p+'%"></div></div><div class="stat">'+p0c+' von '+p0t+' Filmen gesehen · '+p0p+'%</div><div class="phase0-content"></div>';
+phase0.innerHTML='<h2>MCU · Phase 0 (Referenzfilme)</h2><div class="barline"><div class="bar" style="width:'+p0p+'%"></div></div><div class="stat">'+p0c+' von '+p0t+' Filmen gesehen · '+p0p+'%</div><div class="phase0-content"></div>';
 if(phase0Collapsed)phase0.classList.add("collapsed");
 const phase0Toggle=phase0.querySelector(".barline");
 phase0Toggle.setAttribute("role","button");phase0Toggle.setAttribute("tabindex","0");
