@@ -593,3 +593,5 @@ await fs.writeFile("posters/SOURCES.csv", csv);
 console.log(`FERTIG: ${added} Bilder lokal gespeichert; ${skipped} Einträge ohne passendes Bild bzw. bereits versorgt; ${failed} Fehler.`);
 
 // Retry run requested: re-check currently unresolved series and season artwork sources.
+
+// Final validation pass: keep season-specific artwork mappings synchronized with the master list.
