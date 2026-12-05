@@ -3,7 +3,7 @@
   "scope": "Pilotfilme, die in der Serienübersicht geführt werden und nicht zusätzlich unter Marvel Classics erscheinen.",
   "entries": [
     {
-      "id": "series-amazing-spider-man-1977",
+      "id": "series-the-amazing-spider-man-1977",
       "title": "The Amazing Spider-Man",
       "year": 1977,
       "format": "Live-Action-Serie",
@@ -16,7 +16,7 @@
       "legacyProgressId": "02"
     },
     {
-      "id": "series-incredible-hulk-1977",
+      "id": "series-the-incredible-hulk-1977",
       "title": "The Incredible Hulk",
       "year": 1977,
       "format": "Live-Action-Serie",
@@ -78,7 +78,7 @@
       "legacyProgressId": "23"
     },
     {
-      "id": "series-nick-fury-agent-of-shield-1998",
+      "id": "series-nick-fury-agent-of-s-h-i-e-l-d-1998",
       "title": "Nick Fury: Agent of S.H.I.E.L.D.",
       "year": 1998,
       "format": "Live-Action-Serie – Pilot",
