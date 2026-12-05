@@ -1697,6 +1697,18 @@
       "area": "Weitere Marvel-Serien"
     },
     {
+      "id": "series-meet-spidey-and-his-amazing-friends-2021",
+      "title": "Meet Spidey and His Amazing Friends",
+      "year": 2021,
+      "format": "Animated short series",
+      "seasons": 2,
+      "episodes": 17,
+      "notes": "17 Einführungskurzfolgen: 11 in 2021 und 6 in 2022; getrennt von der Hauptserie Spidey and His Amazing Friends.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
       "id": "series-spidey-and-his-amazing-friends-2021",
       "title": "Spidey and His Amazing Friends",
       "year": 2021,
@@ -1910,6 +1922,18 @@
       "notes": "15 Webepisoden; Marvel HQ."
     },
     {
+      "id": "series-marvel-lucha-libre-edition-the-origin-of-the-mask-2023",
+      "title": "Marvel Lucha Libre Edition: The Origin of the Mask",
+      "year": 2023,
+      "format": "Documentary mockumentary series",
+      "seasons": 1,
+      "episodes": 5,
+      "notes": "Fünfteilige spanischsprachige Disney+ Originalserie über ein Wrestling-Turnier mit Marvel-inspirierten Figuren; Premiere in Lateinamerika 2023.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
       "id": "series-moon-girl-and-devil-dinosaur-2023",
       "title": "Moon Girl and Devil Dinosaur",
       "year": 2023,
@@ -2115,6 +2139,18 @@
       "area": "MCU-Serien"
     },
     {
+      "id": "series-lego-marvel-avengers-strange-tails-2025",
+      "title": "LEGO Marvel Avengers: Strange Tails",
+      "year": 2025,
+      "format": "Animated LEGO series",
+      "seasons": 1,
+      "episodes": 2,
+      "notes": "Zweiteilige animierte Disney+ Miniserie, veröffentlicht am 14. November 2025.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
       "id": "series-marvel-super-heroes-vs-villains-2025",
       "title": "Marvel Super Heroes vs. Villains",
       "year": 2025,
@@ -2293,7 +2329,7 @@
     "counts": {
       "pre2010": 45,
       "decade2010": 95,
-      "decade2020": 65
+      "decade2020": 68
     },
     "openItems": [
       "Avengers: Click!: verify whether it is a standalone episodic series or an interactive/promo format; no reliable episode list found.",
