@@ -32,7 +32,8 @@
       "seasons": 1,
       "episodes": 65,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-the-marvel-super-heroes-1966.jpg"
     },
     {
       "id": "series-fantastic-four-1967",
@@ -251,7 +252,8 @@
       "seasons": 5,
       "episodes": 76,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-x-men-the-animated-series-1992.jpg"
     },
     {
       "id": "series-fantastic-four-1994",
@@ -283,7 +285,8 @@
       "seasons": 5,
       "episodes": 65,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-spider-man-the-animated-series-1994.jpg"
     },
     {
       "id": "series-ultraforce-1994",
