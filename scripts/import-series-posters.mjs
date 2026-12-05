@@ -181,7 +181,7 @@ try {
 } catch {}
 const sourceRows = [];
 const replacedPosterIds = new Set();
-const isPlaceholder = entry => entry.posterStatus === "placeholder" || /-placeholder\\.svg$/i.test(entry.poster || "");
+const isPlaceholder = entry => entry.posterStatus === "placeholder" || /-placeholder\.svg$/i.test(entry.poster || "");
 let added = 0;
 let skipped = 0;
 let failed = 0;
