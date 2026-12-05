@@ -2069,7 +2069,15 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-spidey-and-his-amazing-friends-2021.jpg"
+      "poster": "posters/series-spidey-and-his-amazing-friends-2021.jpg",
+      "seasonPosters": [
+        null,
+        "posters/series-spidey-and-his-amazing-friends-2021-season-2.jpg",
+        "posters/series-spidey-and-his-amazing-friends-2021-season-3.jpg",
+        "posters/series-spidey-and-his-amazing-friends-2021-season-4.webp",
+        "posters/series-spidey-and-his-amazing-friends-2021-season-5.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-the-daily-bugle-no-way-home-2021",
