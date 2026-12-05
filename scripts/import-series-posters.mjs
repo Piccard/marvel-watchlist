@@ -391,7 +391,7 @@ for (const entry of data.entries) {
     console.log(`FAIL ${entry.title} (${entry.year}): ${error.message}`);
     failed++;
   }
-  await sleep(120);
+  await sleep(1100);
 }
 
 
