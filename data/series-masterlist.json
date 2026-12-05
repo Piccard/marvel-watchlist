@@ -1702,8 +1702,8 @@
       "year": 2021,
       "format": "Animation",
       "seasons": 5,
-      "episodes": null,
-      "notes": "Fünf Staffeln; Segment- und Episodenzählungen unterscheiden sich. Bis 2026 fortlaufend; finale reguläre Episodenzahl noch offen.",
+      "episodes": 114,
+      "notes": "Fünf Staffeln bis Dezember 2026: 25 + 29 + 30 + 19 + 11 reguläre 24-Minuten-Pakete = 114. Diese enthalten 228 einzelne Kurzsegmente. Specials separat; Halloween-Team-Up (2026) als Special, nicht als reguläre Episode.",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien"
@@ -1871,7 +1871,7 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Webformat/Interaktivitätsprojekt; Serienstatus und Umfang noch nicht gesichert."
+      "notes": "Marvel HQ-Webprojekt unter diesem Titel auffindbar, aber keine belastbare Episodenliste oder klare Abgrenzung von interaktiven Clips gefunden. Als offener Eintrag erhalten; nicht in die verifizierte Episodensumme einrechnen."
     },
     {
       "id": "series-avengers-stunt-squad-2023",
@@ -2119,11 +2119,11 @@
       "year": 2025,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": null,
+      "episodes": 12,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Bracket-Webformat; mehrere Episoden und zusätzliche Kurzduelle/Compilations. Exakte Zählweise noch nicht gesichert."
+      "notes": "12 reguläre Webepisoden über zwei Staffeln; zusätzlich zwei eigenständige Specials (A Merry Marvel Christmas Carol; Avengers Assemble: Loki's Revenge!), nicht in der Episodenzahl enthalten."
     },
     {
       "id": "series-marvel-zombies-2025",
@@ -2148,7 +2148,7 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Arbeitszählung: 37 reguläre Episoden bzw. 74 kürzere Segmente bis Ende November 2026. Zusätzlich zehn Einführungsshorts 2025; Crossover-Special separat prüfen."
+      "notes": "DisneyNOW führt 37 reguläre 24-Minuten-Episoden; darin 74 kürzere Story-Segmente. Zusätzlich zehn Einführungsshorts 2025, separat behandeln; Crossover-Special nicht in 37 eingerechnet."
     },
     {
       "id": "series-meet-the-fantastic-four-2025",
@@ -2270,10 +2270,8 @@
       "decade2020": 63
     },
     "openItems": [
-      "Spidey and His Amazing Friends: episode-vs-segment counting through the current fifth season.",
-      "Marvel Super Heroes vs. Villains and Avengers: Click!: verify exact episode boundaries and series status.",
-      "Marvel's 2020s digital archive: identify any remaining web shorts and promotional formats worth tracking.",
-      "Meet Iron Man and His Awesome Friends: keep 37 full episodes / 74 segments distinct; verify crossover special treatment.",
+      "Avengers: Click!: verify whether it is a standalone episodic series or an interactive/promo format; no reliable episode list found.",
+      "Marvel's 2020s digital archive: identify remaining short-form formats that merit their own entries, distinguishing ongoing channel clips from series.",
       "Add the missing poster for The Punisher: One Last Kill.",
       "Create or assign poster files for the remaining series.",
       "Build and integrate the series view with independent progress storage after the content dataset is closed."
