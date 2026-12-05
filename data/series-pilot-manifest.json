@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "scope": "Pilotfilme, die in der Serienübersicht geführt werden und nicht zusätzlich unter Marvel Classics erscheinen.",
+  "entries": [
+    {
+      "id": "series-amazing-spider-man-1977",
+      "title": "The Amazing Spider-Man",
+      "year": 1977,
+      "format": "Live-Action-Serie",
+      "seasons": 1,
+      "episodes": 12,
+      "pilotFilm": true,
+      "pilotFilmTitle": "Spider-Man (1977)",
+      "pilotPoster": "posters/film-spider-man-1977.jpg"
+    },
+    {
+      "id": "series-incredible-hulk-1977",
+      "title": "The Incredible Hulk",
+      "year": 1977,
+      "format": "Live-Action-Serie",
+      "seasons": 5,
+      "episodes": 80,
+      "pilotFilm": true,
+      "pilotFilmTitle": "The Incredible Hulk (1977)",
+      "pilotPoster": "posters/film-the-incredible-hulk-1977.jpg"
+    },
+    {
+      "id": "series-solarman-1988",
+      "title": "Solarman",
+      "year": 1988,
+      "format": "Animationsserie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/film-solarman-1992.jpg",
+      "notes": "Produziert 1988; VHS-Veröffentlichung 1989; TV-Ausstrahlung 1992."
+    },
+    {
+      "id": "series-pryde-of-the-x-men-1989",
+      "title": "Pryde of the X-Men",
+      "year": 1989,
+      "format": "Animationsserie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/film-pryde-of-the-x-men-1989.jpg"
+    },
+    {
+      "id": "series-power-pack-1991",
+      "title": "Power Pack",
+      "year": 1991,
+      "format": "Live-Action-Serie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/film-power-pack-1991.jpg"
+    },
+    {
+      "id": "series-generation-x-1996",
+      "title": "Generation X",
+      "year": 1996,
+      "format": "Live-Action-Serie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/film-generation-x-1996.jpg"
+    },
+    {
+      "id": "series-nick-fury-agent-of-shield-1998",
+      "title": "Nick Fury: Agent of S.H.I.E.L.D.",
+      "year": 1998,
+      "format": "Live-Action-Serie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/film-nick-fury-agent-of-s-h-i-e-l-d-1998.jpg"
+    }
+  ]
+}
