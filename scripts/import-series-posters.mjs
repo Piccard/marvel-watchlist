@@ -100,6 +100,72 @@ const curated = [
     source: "FilmAffinity series poster",
     rights: "Copyright/licence not confirmed; source retained for review"
   }
+  {
+    title: "Luke Cage", year: 2016,
+    url: "https://image.tmdb.org/t/p/original/27femnfLFMx9vxwJM7AjEvIRkto.jpg",
+    source: "TMDB – Luke Cage Season 1 poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Agent Carter", year: 2015,
+    url: "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/5e/ea4c201c429514aaefc23fa0c25909c8_original.jpg?t=1638278701",
+    source: "Flicks – Agent Carter Season 1 poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Iron Fist", year: 2017,
+    url: "https://image.tmdb.org/t/p/original/5xGmyQgjsn4YqXF6gfOToAPMYyS.jpg",
+    source: "TMDB – Iron Fist Season 1 poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Cloak & Dagger", year: 2017,
+    url: "https://image.tmdb.org/t/p/original/nluzawv8wEo0AeECpnLo3wO2YLZ.jpg",
+    source: "TMDB – Cloak & Dagger Season 1 poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Inhumans", year: 2017,
+    url: "https://image.tmdb.org/t/p/original/kNapy5cWK88KnNJSmtFUP5XgVaW.jpg",
+    source: "TMDB – Inhumans series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Runaways", year: 2017,
+    url: "https://image.tmdb.org/t/p/original/hMsaGkDyCM3Y3EWcdYK5Uu8qEok.jpg",
+    source: "TMDB – Runaways Season 1 poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "The Defenders", year: 2017,
+    url: "https://static.eris.tv/eris-images/images/original/appmodelsshow_2093_292020.webp",
+    source: "Eris – Marvel's The Defenders official series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Hit-Monkey", year: 2021,
+    url: "https://cdn.marvel.com/content/2x/hitmonkey_s2_keyart_8100x12000_v4_pre_large_res.jpeg",
+    source: "Marvel.com official Hit-Monkey Season 2 key art",
+    rights: "Official promotional artwork; usage terms still require review"
+  },
+  {
+    title: "Hulk and the Agents of S.M.A.S.H.", year: 2013,
+    url: "https://images.justwatch.com/poster/126480322/s718/season-1.jpg",
+    source: "JustWatch – Hulk and the Agents of S.M.A.S.H. Season 1 poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Avengers Assemble", year: 2013,
+    url: "https://image.tmdb.org/t/p/original/3hDR6u7vy0UgFp64KwzWCj73TKm.jpg",
+    source: "TMDB – Avengers Assemble Season 1 poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Marvel Rising: Secret Warriors", year: 2018,
+    url: "https://cdn.marvel.com/content/2x/marvel_-_2018_nycc_-_marvel_rising_poster_for_autograph_signing.webp",
+    source: "Marvel.com official Marvel Rising: Secret Warriors poster",
+    rights: "Official promotional artwork; usage terms still require review"
+  }
 ];
 
 
@@ -114,6 +180,8 @@ try {
   priorSourceRows.push(...priorCsv.trim().split(/\r?\n/).slice(1).filter(Boolean));
 } catch {}
 const sourceRows = [];
+const replacedPosterIds = new Set();
+const isPlaceholder = entry => entry.posterStatus === "placeholder" || /-placeholder\\.svg$/i.test(entry.poster || "");
 let added = 0;
 let skipped = 0;
 let failed = 0;
@@ -131,6 +199,48 @@ const seasonCurated = [
   { id: "series-loki-2021", files: [
     "https://image.tmdb.org/t/p/original/27pIhwQb2fxQoPIGcrXv4rAbzQi.jpg",
     "https://image.tmdb.org/t/p/original/jzyWWon3D521R9zo6vyvKMp7NyT.jpg"
+  ] }
+  { id: "series-luke-cage-2016", files: [
+    "https://image.tmdb.org/t/p/original/27femnfLFMx9vxwJM7AjEvIRkto.jpg",
+    "https://image.tmdb.org/t/p/original/oDOv1pW3YNqPRrGvVv8QDi5e75v.jpg"
+  ] },
+  { id: "series-jessica-jones-2015", files: [
+    "https://image.tmdb.org/t/p/original/4epKGUghC96OVihUyc4QMToWATQ.jpg",
+    "https://images.justwatch.com/poster/311317565/s718/season-2.jpg",
+    "https://images.justwatch.com/poster/292377656/s718/season-3.jpg"
+  ] },
+  { id: "series-iron-fist-2017", files: [
+    "https://image.tmdb.org/t/p/original/5xGmyQgjsn4YqXF6gfOToAPMYyS.jpg",
+    "https://images.justwatch.com/poster/80687750/s718/temporada-2.jpg"
+  ] },
+  { id: "series-the-punisher-2017", files: [
+    "https://image.tmdb.org/t/p/original/gTn3seWzhr7D6dZcDGPXHhATuhF.jpg",
+    "https://image.tmdb.org/t/p/original/wrhoO3eXjibUyRrf11vcHsiB8P9.jpg"
+  ] },
+  { id: "series-agent-carter-2015", files: [
+    "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/5e/ea4c201c429514aaefc23fa0c25909c8_original.jpg?t=1638278701",
+    "https://image.tmdb.org/t/p/original/h3yPRRiWZk6HrFD2oo3xqpLt6bc.jpg"
+  ] },
+  { id: "series-cloak-dagger-2017", files: [
+    "https://image.tmdb.org/t/p/original/nluzawv8wEo0AeECpnLo3wO2YLZ.jpg",
+    "https://cdn.marvel.com/content/2x/ff_cd_s2_keyart_72_ig_2hspe.jpg"
+  ] },
+  { id: "series-runaways-2017", files: [
+    "https://image.tmdb.org/t/p/original/hMsaGkDyCM3Y3EWcdYK5Uu8qEok.jpg",
+    "https://image.tmdb.org/t/p/original/3u6tWnkDa0wIDgCHqzQbEH4ERQU.jpg",
+    "https://artworks.thetvdb.com/banners/series/332027/seasons/official/3/posters/5ee12af9cadfb.jpg"
+  ] },
+  { id: "series-hit-monkey-2021", files: [
+    "https://images.justwatch.com/poster/306652871/s718/temporada-1.jpg",
+    "https://cdn.marvel.com/content/2x/hitmonkey_s2_keyart_8100x12000_v4_pre_large_res.jpeg"
+  ] },
+  { id: "series-hulk-and-the-agents-of-s-m-a-s-h-2013", files: [
+    "https://images.justwatch.com/poster/126480322/s718/season-1.jpg",
+    "https://images.justwatch.com/poster/108517929/s718/season-2.jpg"
+  ] },
+  { id: "series-avengers-assemble-2013", files: [
+    "https://image.tmdb.org/t/p/original/3hDR6u7vy0UgFp64KwzWCj73TKm.jpg",
+    "https://image.tmdb.org/t/p/original/5xXLD7bR8RpXYAxlo9eIfC6VHSo.jpg"
   ] }
 ];
 async function saveSeasonImage(entry, seasonNo, imageSource) {
@@ -163,7 +273,7 @@ for (const mapping of seasonCurated) {
 }
 
 async function saveImage(entry, url, source, rights) {
-  const response = await fetch(url, { headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
+  const response = await fetch(url, { redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const type = (response.headers.get("content-type") || "").split(";")[0].toLowerCase();
   if (!type.startsWith("image/")) throw new Error(`Kein Bildinhalt (${type || "unbekannt"})`);
@@ -174,12 +284,15 @@ async function saveImage(entry, url, source, rights) {
   await fs.writeFile(path.join(posterDir, filename), bytes);
   entry.poster = `posters/${filename}`;
   delete entry.pilotPoster;
-  sourceRows.push({ id: entry.id, title: entry.title, year: entry.year, file: entry.poster, source, source_url: url, rights });
+  if (source.startsWith("Wikipedia article image:")) entry.posterStatus = "unverified";
+  else delete entry.posterStatus;
+  replacedPosterIds.add(entry.id);
+  sourceRows.push({ id: entry.id, title: entry.title, year: entry.year, file: entry.poster, source, source_url: response.url || url, rights });
   added++;
 }
 
 for (const item of curated) {
-  const entry = data.entries.find(e => e.title === item.title && e.year === item.year && !e.poster && !e.pilotPoster);
+  const entry = data.entries.find(e => e.title === item.title && e.year === item.year && (!e.poster || isPlaceholder(e)) && !e.pilotPoster);
   if (!entry) continue;
   try {
     await saveImage(entry, item.url, item.source, item.rights);
@@ -190,7 +303,7 @@ for (const item of curated) {
 }
 
 for (const entry of data.entries) {
-  if (entry.poster || entry.pilotPoster) { skipped++; continue; }
+  if ((entry.poster && !isPlaceholder(entry)) || entry.pilotPoster) { skipped++; continue; }
   try {
     const query = `"${entry.title}" ${entry.year} Marvel television series`;
     const wikiUrl = "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrnamespace=0&gsrlimit=6&prop=pageimages%7Cextracts&piprop=original&exintro=1&explaintext=1&exsentences=2&format=json&origin=*&gsrsearch=" + encodeURIComponent(query);
@@ -243,7 +356,7 @@ await fs.writeFile(dataPath, JSON.stringify(data, null, 2) + "\n");
 const csvEscape = value => '"' + String(value ?? "").replaceAll('"', '""') + '"';
 const csv = [
   ["id","title","year","file","source","source_url","rights_note"].map(csvEscape).join(","),
-  ...priorSourceRows,
+  ...priorSourceRows.filter(line => { const id = line.match(/^"([^"]+)"/)?.[1]; return !(replacedPosterIds.has(id) && line.includes("automatisch erzeugter Platzhalter")); }),
   ...sourceRows.map(row => [row.id,row.title,row.year,row.file,row.source,row.source_url,row.rights].map(csvEscape).join(","))
 ].join("\n") + "\n";
 await fs.writeFile("posters/SOURCES.csv", csv);
