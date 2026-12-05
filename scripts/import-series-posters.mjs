@@ -416,3 +416,5 @@ const csv = [
 ].join("\n") + "\n";
 await fs.writeFile("posters/SOURCES.csv", csv);
 console.log(`FERTIG: ${added} Bilder lokal gespeichert; ${skipped} Einträge ohne passendes Bild bzw. bereits versorgt; ${failed} Fehler.`);
+
+// Retry run requested: re-check currently unresolved series and season artwork sources.
