@@ -354,7 +354,11 @@ const seasonCurated = [
   { id: "series-runaways-2017", files: [
     "https://image.tmdb.org/t/p/original/hMsaGkDyCM3Y3EWcdYK5Uu8qEok.jpg",
     "https://image.tmdb.org/t/p/original/3u6tWnkDa0wIDgCHqzQbEH4ERQU.jpg",
-    "https://artworks.thetvdb.com/banners/series/332027/seasons/official/3/posters/5ee12af9cadfb.jpg"
+    "https://cdn.marvel.com/content/2x/runaways-s3-social-dr-1080x1920_1.jpg"
+  ] },
+  { id: "series-moon-girl-and-devil-dinosaur-2023", files: [
+    "https://static.tvmaze.com/uploads/images/original_untouched/425/1064112.jpg",
+    "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/a3/ef31aff925971ec17971dc89ceba8d66_original.jpg?t=1708510886"
   ] },
   { id: "series-hit-monkey-2021", files: [
     "https://images.justwatch.com/poster/306652871/s718/temporada-1.jpg",
@@ -391,8 +395,8 @@ async function saveSeasonImage(entry, seasonNo, imageSource, sourceLabel = null,
 }
 for (const mapping of seasonCurated) {
   const entry = data.entries.find(e => e.id === mapping.id);
-  if (!entry || !Array.isArray(entry.seasonBreakdown)) continue;
-  for (let i = 0; i < Math.min(mapping.files.length, entry.seasonBreakdown.length); i++) {
+  if (!entry || !Number.isInteger(entry.seasons)) continue;
+  for (let i = 0; i < Math.min(mapping.files.length, entry.seasons); i++) {
     if (entry.seasonPosters?.[i]) continue;
     try { await saveSeasonImage(entry, i + 1, mapping.files[i]); }
     catch (error) { console.log(`SEASON FAIL ${entry.title} S${i+1}: ${error.message}`); }
