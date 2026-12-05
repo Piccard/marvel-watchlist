@@ -80,7 +80,8 @@
       "legacyProgressId": "02",
       "pilotPoster": "posters/series-the-amazing-spider-man-1977.jpg",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-the-amazing-spider-man-1977.jpg"
     },
     {
       "id": "series-the-incredible-hulk-1977",
@@ -94,7 +95,8 @@
       "legacyProgressId": "03",
       "pilotPoster": "posters/series-the-incredible-hulk-1977.jpg",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-the-incredible-hulk-1977.jpg"
     },
     {
       "id": "series-spider-man-toei-1978",
@@ -508,7 +510,12 @@
       "episodes": 52,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-iron-man-armored-adventures-2009.jpg"
+      "poster": "posters/series-iron-man-armored-adventures-2009.jpg",
+      "seasonPosters": [
+        "posters/series-iron-man-armored-adventures-2009-season-1.jpg",
+        "posters/series-iron-man-armored-adventures-2009-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-marvel-super-heroes-what-the-2009",
@@ -599,7 +606,12 @@
       "episodes": 52,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-the-avengers-earth-s-mightiest-heroes-2010.jpg"
+      "poster": "posters/series-the-avengers-earth-s-mightiest-heroes-2010.jpg",
+      "seasonPosters": [
+        "posters/series-the-avengers-earth-s-mightiest-heroes-2010-season-1.jpg",
+        "posters/series-the-avengers-earth-s-mightiest-heroes-2010-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-marvel-anime-blade-2011",
@@ -759,8 +771,7 @@
       "episodes": 127,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-avengers-assemble-2013-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-avengers-assemble-2013.jpg"
     },
     {
       "id": "series-hulk-and-the-agents-of-s-m-a-s-h-2013",
@@ -771,8 +782,7 @@
       "episodes": 52,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-hulk-and-the-agents-of-s-m-a-s-h-2013-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-hulk-and-the-agents-of-s-m-a-s-h-2013.jpg"
     },
     {
       "id": "series-inhumans-2013",
@@ -905,8 +915,12 @@
         8,
         10
       ],
-      "poster": "posters/series-agent-carter-2015-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-agent-carter-2015.jpg",
+      "seasonPosters": [
+        "posters/series-agent-carter-2015-season-1.jpg",
+        "posters/series-agent-carter-2015-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-double-agent-2015",
@@ -952,7 +966,13 @@
         13,
         13
       ],
-      "poster": "posters/series-jessica-jones-2015.jpg"
+      "poster": "posters/series-jessica-jones-2015.jpg",
+      "seasonPosters": [
+        "posters/series-jessica-jones-2015-season-1.jpg",
+        "posters/series-jessica-jones-2015-season-2.jpg",
+        "posters/series-jessica-jones-2015-season-3.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-marvel-101-2015",
@@ -976,7 +996,13 @@
       "episodes": 77,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-marvel-s-guardians-of-the-galaxy-2015.jpg"
+      "poster": "posters/series-marvel-s-guardians-of-the-galaxy-2015.jpg",
+      "seasonPosters": [
+        "posters/series-marvel-s-guardians-of-the-galaxy-2015-season-1.jpg",
+        "posters/series-marvel-s-guardians-of-the-galaxy-2015-season-2.jpg",
+        "posters/series-marvel-s-guardians-of-the-galaxy-2015-season-3.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-powers-2015",
@@ -988,7 +1014,12 @@
       "provenance": "Icon Comics",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-powers-2015.jpg"
+      "poster": "posters/series-powers-2015.jpg",
+      "seasonPosters": [
+        "posters/series-powers-2015-season-1.jpg",
+        "posters/series-powers-2015-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-whih-newsfront-2015",
@@ -1114,8 +1145,12 @@
         13,
         13
       ],
-      "poster": "posters/series-luke-cage-2016-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-luke-cage-2016.jpg",
+      "seasonPosters": [
+        "posters/series-luke-cage-2016-season-1.jpg",
+        "posters/series-luke-cage-2016-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-marvel-becoming-2016",
@@ -1291,8 +1326,12 @@
         10,
         10
       ],
-      "poster": "posters/series-cloak-dagger-2017-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-cloak-dagger-2017.jpg",
+      "seasonPosters": [
+        "posters/series-cloak-dagger-2017-season-1.jpg",
+        "posters/series-cloak-dagger-2017-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-cosplay-in-a-cab-2017",
@@ -1329,8 +1368,7 @@
       "canon": "Ungeklärt",
       "continuityStatus": "Ungeklärt",
       "area": "MCU-Serien",
-      "poster": "posters/series-inhumans-2017-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-inhumans-2017.jpg"
     },
     {
       "id": "series-iron-fist-2017",
@@ -1346,8 +1384,12 @@
         13,
         10
       ],
-      "poster": "posters/series-iron-fist-2017-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-iron-fist-2017.jpg",
+      "seasonPosters": [
+        "posters/series-iron-fist-2017-season-1.jpg",
+        "posters/series-iron-fist-2017-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-marvel-future-avengers-2017",
@@ -1393,7 +1435,13 @@
       "episodes": 58,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-marvel-s-spider-man-2017.jpg"
+      "poster": "posters/series-marvel-s-spider-man-2017.jpg",
+      "seasonPosters": [
+        "posters/series-marvel-s-spider-man-2017-season-1.jpg",
+        "posters/series-marvel-s-spider-man-2017-season-2.jpg",
+        "posters/series-marvel-s-spider-man-2017-season-3.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-marvel-s-spider-man-origin-shorts-2017",
@@ -1435,8 +1483,12 @@
         13,
         10
       ],
-      "poster": "posters/series-runaways-2017-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-runaways-2017.jpg",
+      "seasonPosters": [
+        "posters/series-runaways-2017-season-1.jpg",
+        "posters/series-runaways-2017-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-the-defenders-2017",
@@ -1451,8 +1503,7 @@
       "seasonBreakdown": [
         8
       ],
-      "poster": "posters/series-the-defenders-2017-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-the-defenders-2017.webp"
     },
     {
       "id": "series-the-gifted-2017",
@@ -1464,7 +1515,12 @@
       "canon": "Marvel-Multiversum",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-the-gifted-2017.jpg"
+      "poster": "posters/series-the-gifted-2017.jpg",
+      "seasonPosters": [
+        "posters/series-the-gifted-2017-season-1.jpg",
+        "posters/series-the-gifted-2017-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-the-punisher-2017",
@@ -1481,7 +1537,12 @@
         13
       ],
       "poster": "posters/series-the-punisher-2017-placeholder.svg",
-      "posterStatus": "placeholder"
+      "posterStatus": "placeholder",
+      "seasonPosters": [
+        "posters/series-the-punisher-2017-season-1.jpg",
+        "posters/series-the-punisher-2017-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-big-hero-6-the-shorts-2018",
@@ -1578,8 +1639,7 @@
       "notes": "Eigenständiger Film, nicht als Episodenserie gezählt.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-marvel-rising-secret-warriors-2018-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-marvel-rising-secret-warriors-2018.webp"
     },
     {
       "id": "series-marvel-rising-ultimate-comics-2018",
@@ -1926,8 +1986,7 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-hit-monkey-2021-placeholder.svg",
-      "posterStatus": "placeholder"
+      "poster": "posters/series-hit-monkey-2021.jpg"
     },
     {
       "id": "series-loki-2021",
@@ -2085,7 +2144,13 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "MCU-Serien",
-      "poster": "posters/series-what-if-2021.jpg"
+      "poster": "posters/series-what-if-2021.jpg",
+      "seasonPosters": [
+        "posters/series-what-if-2021-season-1.jpg",
+        "posters/series-what-if-2021-season-2.jpg",
+        "posters/series-what-if-2021-season-3.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-baymax-2022",
@@ -2112,7 +2177,12 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-i-am-groot-2022.jpg"
+      "poster": "posters/series-i-am-groot-2022.jpg",
+      "seasonPosters": [
+        "posters/series-i-am-groot-2022-season-1.jpg",
+        "posters/series-i-am-groot-2022-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-marvel-s-midnight-suns-prequel-shorts-2022",
@@ -2296,7 +2366,11 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-moon-girl-and-devil-dinosaur-2023.jpg"
+      "poster": "posters/series-moon-girl-and-devil-dinosaur-2023.jpg",
+      "seasonPosters": [
+        "posters/series-moon-girl-and-devil-dinosaur-2023-season-1.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-mpower-2023",
@@ -2468,7 +2542,12 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-x-men-97-2024.jpg"
+      "poster": "posters/series-x-men-97-2024.jpg",
+      "seasonPosters": [
+        "posters/series-x-men-97-2024-season-1.jpg",
+        "posters/series-x-men-97-2024-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-daredevil-born-again-2025",
@@ -2482,7 +2561,12 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
       "area": "MCU-Serien",
-      "poster": "posters/series-daredevil-born-again-2025.jpg"
+      "poster": "posters/series-daredevil-born-again-2025.jpg",
+      "seasonPosters": [
+        "posters/series-daredevil-born-again-2025-season-1.jpg",
+        "posters/series-daredevil-born-again-2025-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-eyes-of-wakanda-2025",
