@@ -36,7 +36,11 @@ const normalize = value => String(value ?? "")
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const priorSourceRows = [];
-try {\n  const priorCsv = await fs.readFile("posters/SOURCES.csv", "utf8");\n  priorSourceRows.push(...priorCsv.trim().split(/\\r?\\n/).slice(1).filter(Boolean));\n} catch {}\nconst sourceRows = [];\nlet added = 0;
+try {
+  const priorCsv = await fs.readFile("posters/SOURCES.csv", "utf8");
+  priorSourceRows.push(...priorCsv.trim().split(/\r?\n/).slice(1).filter(Boolean));
+} catch {}
+const sourceRows = [];\nlet added = 0;
 let skipped = 0;
 let failed = 0;
 
