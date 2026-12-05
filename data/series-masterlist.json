@@ -1505,12 +1505,13 @@
       "id": "series-chibi-tiny-tales-2020",
       "title": "Chibi Tiny Tales",
       "year": 2020,
-      "format": "Animated shorts",
+      "format": "Disney-Anthologie – Marvel-Crossover-Kurzfolgen",
       "seasons": null,
-      "episodes": null,
+      "episodes": 6,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Nicht als eigenständige Marvel-Serie zählen: sechs Folgen mit Moon Girl und Devil Dinosaur sind Marvel-Gastauftritte innerhalb einer Disney-weiten Anthologie."
     },
     {
       "id": "series-helstrom-2020",
@@ -1552,10 +1553,11 @@
       "year": 2020,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": null,
+      "episodes": 17,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "17 Kurzepisoden; Werbe-Kurzserie zur Hasbro-Figurenreihe."
     },
     {
       "id": "series-marvel-s-616-2020",
@@ -1574,10 +1576,21 @@
       "year": 2020,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": null,
+      "episodes": 9,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Neun Charakter-Kurzepisoden zur Maximum-Venom-Kampagne."
+    },
+    {
+      "id": "series-avengers-mech-strike-2021",
+      "title": "Avengers: Mech Strike",
+      "year": 2021,
+      "format": "Motion comic / animated shorts",
+      "seasons": 3,
+      "episodes": 68,
+      "notes": "Gesamtformat 2021–2023 mit mehreren Segmentreihen; Mech Files (5) ist nur ein Unterabschnitt.",
+      "verification": "2020er-Arbeitsbestand"
     },
     {
       "id": "series-deadpool-and-korg-react-2021",
@@ -1676,7 +1689,7 @@
       "format": "Animation",
       "seasons": 5,
       "episodes": null,
-      "notes": "Fortlaufende Serie; Episodenzahl noch abschließend abgleichen.",
+      "notes": "Fünf Staffeln; Episodenzählung noch nicht abschließend harmonisiert (Segment- und Episoden-Zählweisen weichen voneinander ab).",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien"
@@ -1884,7 +1897,7 @@
       "format": "Animation",
       "seasons": 2,
       "episodes": 40,
-      "notes": "Zusätzlich neun Specials.",
+      "notes": "40 reguläre Episoden und neun Specials; acht Moon Girl's Lab-Musik-Kurzepisoden (2024) separat aufgeführt.",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien"
@@ -1956,7 +1969,18 @@
       "episodes": 5,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Fünfteiliger Unterabschnitt von Marvel Super Heroes Assemble; nicht zusätzlich zum Gesamtwert zählen."
+    },
+    {
+      "id": "series-hot-wheels-marvel-racerverse-2024",
+      "title": "Hot Wheels: Marvel RacerVerse",
+      "year": 2024,
+      "format": "Licensed animated web shorts",
+      "seasons": null,
+      "episodes": 3,
+      "notes": "Drei animierte Kurzepisoden, produziert im Rahmen der Hot Wheels RacerVerse-Markenkooperation.",
+      "verification": "2020er-Arbeitsbestand"
     },
     {
       "id": "series-marvel-presents-the-world-s-greatest-book-club-with-paul-scheer-2024",
@@ -1975,10 +1999,31 @@
       "year": 2024,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": 6,
+      "episodes": 9,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Neun Teile insgesamt in zwei Segmenten; Groot Suits Up as the Avengers! ist darin enthalten und wird nicht zusätzlich gezählt."
+    },
+    {
+      "id": "series-moon-girl-s-lab-2024",
+      "title": "Moon Girl's Lab",
+      "year": 2024,
+      "format": "Animated music shorts",
+      "seasons": null,
+      "episodes": 8,
+      "notes": "Acht Musik-Kurzepisoden, 2024; Spin-off-Kurzformat zu Moon Girl and Devil Dinosaur.",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
+      "id": "series-play-doh-marvel-doh-ified-action-2024",
+      "title": "Play-Doh Marvel: DOH-ified Action",
+      "year": 2024,
+      "format": "Licensed stop-motion / CGI shorts",
+      "seasons": null,
+      "episodes": 8,
+      "notes": "Hasbro bestätigte acht narrative Episoden; Start 4. Oktober 2024.",
+      "verification": "2020er-Arbeitsbestand"
     },
     {
       "id": "series-x-men-97-2024",
@@ -2024,7 +2069,7 @@
       "year": 2025,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": null,
+      "episodes": 6,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien"
@@ -2047,10 +2092,11 @@
       "year": 2025,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": 12,
+      "episodes": null,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Marvel HQ-Webformat; Episodenzahl noch nicht verlässlich abgegrenzt."
     },
     {
       "id": "series-marvel-zombies-2025",
@@ -2071,10 +2117,11 @@
       "year": 2025,
       "format": "Animation",
       "seasons": null,
-      "episodes": 37,
+      "episodes": null,
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Disney Junior-Serie; laufende Veröffentlichungen und Specials separat prüfen. 37 war ein vorläufiger Listenwert, nicht als gesichert übernehmen."
     },
     {
       "id": "series-meet-the-fantastic-four-2025",
@@ -2082,7 +2129,7 @@
       "year": 2025,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": null,
+      "episodes": 10,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien"
@@ -2131,7 +2178,8 @@
       "episodes": 6,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Sechs Episoden; von Wild Comet Media für Marvel HQ produziert, auf Disney+."
     },
     {
       "id": "series-spider-noir-2026",
@@ -2203,7 +2251,7 @@
     "counts": {
       "pre2010": 45,
       "decade2010": 94,
-      "decade2020": 60
+      "decade2020": 64
     },
     "openItems": [
       "Continue checking 2020s episode counts and short-form boundaries.",
