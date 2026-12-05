@@ -22,6 +22,11 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-area>h2{font-size:20px;margin:0 0 12px}
 .series-card{background:var(--panel);border:1px solid #303238;border-radius:15px;margin:10px 0;overflow:visible}
 .series-card-head{display:flex;gap:12px;align-items:center;padding:12px}
+.series-card.is-overlay{position:fixed;inset:12px auto 12px 50%;transform:translateX(-50%);width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:0;overflow-y:auto;overscroll-behavior:contain;z-index:1000;box-shadow:0 0 0 100vmax rgba(0,0,0,.82),0 18px 60px rgba(0,0,0,.55)}
+.series-card.is-overlay .series-card-head{position:sticky;top:0;z-index:10;background:var(--panel);cursor:pointer;border-bottom:1px solid #383b43}
+.series-card-head[role="button"]{cursor:pointer}
+.series-card-head[role="button"]:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+body.series-overlay-open{overflow:hidden}
 .series-art{width:68px;height:92px;flex:0 0 68px;border-radius:8px;background:linear-gradient(145deg,#46212c,#20232b);display:flex;align-items:center;justify-content:center;color:#e9cbd1;font-size:25px;font-weight:700;letter-spacing:.04em;position:relative;overflow:hidden}.series-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .series-main{min-width:0;flex:1}
 .series-title{font-size:15px;font-weight:700;line-height:1.3}
@@ -708,6 +713,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  const filmTab=document.getElementById("films-tab"),seriesTab=document.getElementById("series-tab");
  const filmView=document.getElementById("app"),seriesView=document.getElementById("series-view");
  let seriesDone={},seriesData=null,shortData=null,activeView="films";
+  let activeSeriesOverlay=null;
  const areaCollapsed={"MCU-Serien":true,"Weitere Marvel-Serien":true,"MCU · One-Shots und Kurzfilme":true};
  const groupCollapsed={};
  try{seriesDone=JSON.parse(localStorage.getItem(SERIES_KEY)||"{}")||{}}catch(e){seriesDone={}}
@@ -782,7 +788,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
    seasonPosters='<div class="series-season-poster">'+art+'<span>Details</span></div>';
    seasonRows='<div class="series-empty"><label><input class="series-check" type="checkbox" data-single="'+esc(e.id)+'" '+(isDone(e.id)?"checked":"")+' > Eintrag vollständig markieren</label><div>Für diesen Eintrag ist keine belastbare Folgenzahl hinterlegt.</div></div>';
   }
-  return '<article class="series-card" data-series-card="'+esc(e.id)+'"><div class="series-card-head"><div class="series-title">'+esc(e.title)+'</div>'+barHtml(p)+'<div class="series-meta">'+esc(meta)+'</div><div class="series-meta">'+p.complete+' / '+p.total+' '+(hasEpisodes?"Folgen":"Eintrag")+" erledigt</div></div>"+(note?'<p class="series-note">'+esc(note)+'</p>':"")+'<div class="series-season-posters">'+seasonPosters+'</div><div class="series-season-list">'+seasonRows+'</div>'+(hasEpisodes?'<div class="series-count-note">'+(validBreakdown(e)?"Staffel- und Folgenzahlen sind hinterlegt; Episodentitel werden nicht ergänzt.":"Mangels verifizierter Staffelzuordnung fortlaufend nummeriert; keine Episodentitel ergänzt.")+'</div>':"")+'</article>';
+  return '<article class="series-card" data-series-card="'+esc(e.id)+'"><div class="series-card-head" role="button" tabindex="0" aria-expanded="'+(activeSeriesOverlay===e.id)+'" aria-label="'+esc(e.title)+' öffnen oder schließen" data-series-open="'+esc(e.id)+'"><div class="series-title">'+esc(e.title)+'</div>'+barHtml(p)+'<div class="series-meta">'+esc(meta)+'</div><div class="series-meta">'+p.complete+' / '+p.total+' '+(hasEpisodes?"Folgen":"Eintrag")+" erledigt</div></div>"+(note?'<p class="series-note">'+esc(note)+'</p>':"")+'<div class="series-season-posters">'+seasonPosters+'</div><div class="series-season-list">'+seasonRows+'</div>'+(hasEpisodes?'<div class="series-count-note">'+(validBreakdown(e)?"Staffel- und Folgenzahlen sind hinterlegt; Episodentitel werden nicht ergänzt.":"Mangels verifizierter Staffelzuordnung fortlaufend nummeriert; keine Episodentitel ergänzt.")+'</div>':"")+'</article>';
  }
  function summaryHtml(title,rows){
   return '<section class="series-summary"><h3>'+esc(title)+'</h3>'+rows.map(r=>{const p=entryProgress(r.entries);return '<div class="series-summary-row"><div class="series-summary-top"><span>'+esc(r.name)+'</span><span>'+p.complete+' / '+p.total+' · '+percent(p)+'%</span></div>'+barHtml(p)+'</div>'}).join("")+'</section>';
@@ -818,6 +824,9 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   const oneShotEntries=shortData?shortData.entries.map(e=>({id:e.id})):[];
   out+=summaryHtml("Gesamtfortschritt",[{name:"MCU-Serien",entries:entries.filter(e=>e.area==="MCU-Serien")},{name:"Weitere Marvel-Serien",entries:entries.filter(e=>e.area==="Weitere Marvel-Serien")},{name:"One-Shots",entries:oneShotEntries}]);
   seriesView.innerHTML=out;
+  seriesView.querySelectorAll("[data-series-card]").forEach(card=>{const open=card.dataset.seriesCard===activeSeriesOverlay;if(open)card.classList.add("is-overlay");const head=card.querySelector("[data-series-open]");if(head)head.setAttribute("aria-expanded",String(open))});
+  document.body.classList.toggle("series-overlay-open",!!activeSeriesOverlay);
+  seriesView.querySelectorAll("[data-series-open]").forEach(head=>{const toggle=()=>{const id=head.dataset.seriesOpen;activeSeriesOverlay=activeSeriesOverlay===id?null:id;seriesView.querySelectorAll("[data-series-card]").forEach(card=>{const open=card.dataset.seriesCard===activeSeriesOverlay;card.classList.toggle("is-overlay",open);const h=card.querySelector("[data-series-open]");if(h)h.setAttribute("aria-expanded",String(open))});document.body.classList.toggle("series-overlay-open",!!activeSeriesOverlay)};head.addEventListener("click",toggle);head.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()}})});
   expanded.forEach(id=>{const panel=document.getElementById(id);if(panel){panel.hidden=false;const btn=seriesView.querySelector('[aria-controls="'+CSS.escape(id)+'"]');if(btn)btn.setAttribute("aria-expanded","true")}});
   seriesView.querySelectorAll("[data-area-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.areaToggle;areaCollapsed[key]=!areaCollapsed[key];render()}));
   seriesView.querySelectorAll("[data-group-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.groupToggle;groupCollapsed[key]=!groupCollapsed[key];render()}));
