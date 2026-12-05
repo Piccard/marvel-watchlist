@@ -12,20 +12,6 @@
       "poster": "posters/film-captain-america-1944.jpg"
     },
     {
-      "legacyId": "02",
-      "id": "film-spider-man-1977",
-      "title": "Spider-Man (1977)",
-      "group": "Marvel Classics",
-      "poster": "posters/film-spider-man-1977.jpg"
-    },
-    {
-      "legacyId": "03",
-      "id": "film-the-incredible-hulk-1977",
-      "title": "The Incredible Hulk (1977)",
-      "group": "Marvel Classics",
-      "poster": "posters/film-the-incredible-hulk-1977.jpg"
-    },
-    {
       "legacyId": "04",
       "id": "film-the-return-of-the-incredible-hulk-1977",
       "title": "The Return of the Incredible Hulk (1977)",
@@ -110,13 +96,6 @@
       "poster": "posters/film-the-trial-of-the-incredible-hulk-1989.jpg"
     },
     {
-      "legacyId": "16",
-      "id": "film-pryde-of-the-x-men-1989",
-      "title": "Pryde of the X-Men (1989)",
-      "group": "Marvel Classics",
-      "poster": "posters/film-pryde-of-the-x-men-1989.jpg"
-    },
-    {
       "legacyId": "17",
       "id": "film-the-punisher-1989",
       "title": "The Punisher (1989)",
@@ -138,39 +117,11 @@
       "poster": "posters/film-captain-america-1990.jpg"
     },
     {
-      "legacyId": "20",
-      "id": "film-power-pack-1991",
-      "title": "Power Pack (1991)",
-      "group": "Marvel Classics",
-      "poster": "posters/film-power-pack-1991.jpg"
-    },
-    {
-      "legacyId": "21",
-      "id": "film-solarman-1992",
-      "title": "Solarman (1992)",
-      "group": "Marvel Classics",
-      "poster": "posters/film-solarman-1992.jpg"
-    },
-    {
       "legacyId": "22",
       "id": "film-fantastic-four-1994",
       "title": "Fantastic Four (1994)",
       "group": "Marvel Classics",
       "poster": "posters/film-fantastic-four-1994.jpg"
-    },
-    {
-      "legacyId": "23",
-      "id": "film-generation-x-1996",
-      "title": "Generation X (1996)",
-      "group": "Marvel Classics",
-      "poster": "posters/film-generation-x-1996.jpg"
-    },
-    {
-      "legacyId": "24",
-      "id": "film-nick-fury-agent-of-s-h-i-e-l-d-1998",
-      "title": "Nick Fury: Agent of S.H.I.E.L.D. (1998)",
-      "group": "Marvel Classics",
-      "poster": "posters/film-nick-fury-agent-of-s-h-i-e-l-d-1998.jpg"
     },
     {
       "legacyId": "25",
