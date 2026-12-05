@@ -673,11 +673,11 @@ if(g.kind==="classics"){
  if(classicsCollapsed)sec.classList.add("collapsed");
  const toggle=sec.querySelector(".barline");
  const heading=sec.querySelector("h2");heading.style.cursor="pointer";heading.setAttribute("role","button");heading.setAttribute("tabindex","0");
- heading.addEventListener("click",flip);heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
  toggle.setAttribute("role","button");toggle.setAttribute("tabindex","0");
  toggle.setAttribute("aria-label","Marvel Classics ein- oder ausklappen");
  toggle.setAttribute("aria-expanded",String(!classicsCollapsed));
  const flip=()=>{classicsCollapsed=!classicsCollapsed;sec.classList.toggle("collapsed",classicsCollapsed);toggle.setAttribute("aria-expanded",String(!classicsCollapsed))};
+ heading.addEventListener("click",flip);heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
  toggle.addEventListener("click",flip);
  toggle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
 }
@@ -685,12 +685,12 @@ if(isMcuPhase){
  if(mcuCollapsed[g.name])sec.classList.add("collapsed");
  const toggle=sec.querySelector(".barline");
  const heading=sec.querySelector("h2");heading.style.cursor="pointer";heading.setAttribute("role","button");heading.setAttribute("tabindex","0");
- heading.addEventListener("click",flip);heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
  toggle.setAttribute("role","button");
  toggle.setAttribute("tabindex","0");
  toggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");
  toggle.setAttribute("aria-expanded",String(!mcuCollapsed[g.name]));
  const flip=()=>{mcuCollapsed[g.name]=!mcuCollapsed[g.name];sec.classList.toggle("collapsed",mcuCollapsed[g.name]);toggle.setAttribute("aria-expanded",String(!mcuCollapsed[g.name]))};
+ heading.addEventListener("click",flip);heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
  toggle.addEventListener("click",flip);
  toggle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
 }
