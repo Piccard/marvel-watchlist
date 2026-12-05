@@ -414,7 +414,12 @@
       "episodes": 52,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-x-men-evolution-2000.jpg"
+      "poster": "posters/series-x-men-evolution-2000.jpg",
+      "seasonPosters": [
+        null,
+        "posters/series-x-men-evolution-2000-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-mutant-x-2001",
@@ -482,7 +487,12 @@
       "episodes": 26,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-the-spectacular-spider-man-2008.jpg"
+      "poster": "posters/series-the-spectacular-spider-man-2008.jpg",
+      "seasonPosters": [
+        null,
+        "posters/series-the-spectacular-spider-man-2008-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-astonishing-x-men-gifted-2009",
@@ -703,7 +713,14 @@
       "episodes": 104,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-ultimate-spider-man-2012.jpg"
+      "poster": "posters/series-ultimate-spider-man-2012.jpg",
+      "seasonPosters": [
+        "posters/series-ultimate-spider-man-2012-season-1.jpg",
+        "posters/series-ultimate-spider-man-2012-season-2.jpg",
+        "posters/series-ultimate-spider-man-2012-season-3.jpg",
+        "posters/series-ultimate-spider-man-2012-season-4.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-2013",
@@ -759,7 +776,10 @@
       "poster": "posters/series-avengers-assemble-2013.jpg",
       "seasonPosters": [
         "posters/series-avengers-assemble-2013-season-1.jpg",
-        "posters/series-avengers-assemble-2013-season-2.jpg"
+        "posters/series-avengers-assemble-2013-season-2.jpg",
+        "posters/series-avengers-assemble-2013-season-3.jpg",
+        "posters/series-avengers-assemble-2013-season-4.jpg",
+        "posters/series-avengers-assemble-2013-season-5.jpg"
       ],
       "seasonPosterStatus": "verified-by-source"
     },
@@ -937,7 +957,13 @@
         13,
         13
       ],
-      "poster": "posters/series-daredevil-2015.jpg"
+      "poster": "posters/series-daredevil-2015.jpg",
+      "seasonPosters": [
+        "posters/series-daredevil-2015-season-1.jpg",
+        "posters/series-daredevil-2015-season-2.jpg",
+        "posters/series-daredevil-2015-season-3.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-jessica-jones-2015",
@@ -1108,7 +1134,13 @@
       "canon": "Marvel-Multiversum",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-legion-2016.jpg"
+      "poster": "posters/series-legion-2016.jpg",
+      "seasonPosters": [
+        "posters/series-legion-2016-season-1.jpg",
+        "posters/series-legion-2016-season-2.jpg",
+        "posters/series-legion-2016-season-3.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-luke-cage-2016",
@@ -1278,7 +1310,13 @@
       "notes": "Zusätzlich 24 Kurzepisoden 2018–2019; gesondert als Kurzformate vermerkt. Disney-Adaption auf Grundlage der Marvel-Comicvorlage; eigenständiges Big-Hero-6-Universum.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-big-hero-6-the-series-2017.jpg"
+      "poster": "posters/series-big-hero-6-the-series-2017.jpg",
+      "seasonPosters": [
+        null,
+        "posters/series-big-hero-6-the-series-2017-season-2.jpg",
+        "posters/series-big-hero-6-the-series-2017-season-3.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-cloak-dagger-2017",
@@ -1366,7 +1404,12 @@
       "episodes": 39,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-marvel-future-avengers-2017.jpg"
+      "poster": "posters/series-marvel-future-avengers-2017.jpg",
+      "seasonPosters": [
+        null,
+        "posters/series-marvel-future-avengers-2017-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-marvel-super-hero-adventures-2017",
