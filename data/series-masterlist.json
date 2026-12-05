@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "language": "de",
   "title": "Marvel-Serien Master-Datenbasis – Arbeitsstand",
-  "status": "Konsolidierter Arbeitsstand: 1966–2019 freigegebene Abschnitte zusammengeführt; 2020–2029 bleibt vorläufig und wird noch abgeglichen.",
+  "status": "Konsolidierter Arbeitsstand: 1966-2019 freigegebene Abschnitte zusammengefuehrt; 2020-2029 vorlaeufig und nicht final freigegeben.",
   "rules": {
     "mainAreas": [
       "MCU-Serien",
@@ -1187,6 +1187,15 @@
       "notes": "2019: sechs reguläre Kurzvideos; zwei Promo-Uploads nicht mitgezählt."
     },
     {
+      "id": "series-chibi-tiny-tales-2020",
+      "title": "Chibi Tiny Tales",
+      "year": 2020,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
       "id": "series-helstrom-2020",
       "title": "Helstrom",
       "year": 2020,
@@ -1195,6 +1204,78 @@
       "episodes": 10,
       "canon": "Ungeklärt",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+    },
+    {
+      "id": "series-lego-marvel-avengers-climate-conundrum-2020",
+      "title": "LEGO Marvel Avengers: Climate Conundrum",
+      "year": 2020,
+      "format": "LEGO animation",
+      "seasons": null,
+      "episodes": 4,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-marvel-battleworld-2020",
+      "title": "Marvel Battleworld",
+      "year": 2020,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 12,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-marvel-bend-and-flex-2020",
+      "title": "Marvel Bend and Flex",
+      "year": 2020,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-marvel-funko-shorts-2020",
+      "title": "Marvel Funko Shorts",
+      "year": 2020,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-marvel-s-616-2020",
+      "title": "Marvel's 616",
+      "year": 2020,
+      "format": "Documentary series",
+      "seasons": 1,
+      "episodes": 8,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-marvel-s-hero-project-2020",
+      "title": "Marvel's Hero Project",
+      "year": 2020,
+      "format": "Documentary series",
+      "seasons": 1,
+      "episodes": 20,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-venom-files-2020",
+      "title": "Venom Files",
+      "year": 2020,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-deadpool-and-korg-react-2021",
+      "title": "Deadpool and Korg React",
+      "year": 2021,
+      "format": "Promotional short",
+      "seasons": null,
+      "episodes": 1,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
       "id": "series-hawkeye-2021",
@@ -1235,6 +1316,24 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
     },
     {
+      "id": "series-marvel-realm-of-champions-realm-on-the-march-2021",
+      "title": "Marvel Realm of Champions: Realm on the March",
+      "year": 2021,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-marvel-studios-assembled-2021",
+      "title": "Marvel Studios: Assembled",
+      "year": 2021,
+      "format": "Documentary companion",
+      "seasons": null,
+      "episodes": 23,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
       "id": "series-marvel-studios-legends-2021",
       "title": "Marvel Studios: Legends",
       "year": 2021,
@@ -1252,6 +1351,15 @@
       "episodes": null,
       "notes": "Fortlaufende Serie; Episodenzahl noch abschließend abgleichen.",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+    },
+    {
+      "id": "series-the-daily-bugle-no-way-home-2021",
+      "title": "The Daily Bugle - No Way Home",
+      "year": 2021,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 13,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
       "id": "series-the-falcon-and-the-winter-soldier-2021",
@@ -1304,6 +1412,15 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
     },
     {
+      "id": "series-marvel-s-midnight-suns-prequel-shorts-2022",
+      "title": "Marvel's Midnight Suns: Prequel Shorts",
+      "year": 2022,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 5,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
       "id": "series-moon-knight-2022",
       "title": "Moon Knight",
       "year": 2022,
@@ -1334,6 +1451,51 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
     },
     {
+      "id": "series-the-daily-bugle-morbius-2022",
+      "title": "The Daily Bugle - Morbius",
+      "year": 2022,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 4,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-the-daily-bugle-no-way-home-part-2-2022",
+      "title": "The Daily Bugle - No Way Home Part 2",
+      "year": 2022,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 6,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-the-untold-tales-of-the-eternals-2022",
+      "title": "The Untold Tales of the Eternals",
+      "year": 2022,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-avengers-click-2023",
+      "title": "Avengers: Click!",
+      "year": 2023,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-avengers-stunt-squad-2023",
+      "title": "Avengers: Stunt Squad",
+      "year": 2023,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
       "id": "series-it-s-jeff-the-avengers-2023",
       "title": "It’s Jeff & the Avengers",
       "year": 2023,
@@ -1341,6 +1503,15 @@
       "seasons": null,
       "episodes": 10,
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+    },
+    {
+      "id": "series-kang-vs-the-avengers-2023",
+      "title": "Kang vs. The Avengers",
+      "year": 2023,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
       "id": "series-moon-girl-and-devil-dinosaur-2023",
@@ -1353,6 +1524,15 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
     },
     {
+      "id": "series-mpower-2023",
+      "title": "MPower",
+      "year": 2023,
+      "format": "Documentary series",
+      "seasons": 1,
+      "episodes": 4,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
       "id": "series-secret-invasion-2023",
       "title": "Secret Invasion",
       "year": 2023,
@@ -1361,6 +1541,15 @@
       "episodes": 6,
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+    },
+    {
+      "id": "series-voices-rising-the-music-of-wakanda-forever-2023",
+      "title": "Voices Rising: The Music of Wakanda Forever",
+      "year": 2023,
+      "format": "Documentary series",
+      "seasons": 1,
+      "episodes": 3,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
       "id": "series-agatha-all-along-2024",
@@ -1381,6 +1570,33 @@
       "episodes": 5,
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+    },
+    {
+      "id": "series-groot-suits-up-as-the-avengers-2024",
+      "title": "Groot Suits Up as the Avengers!",
+      "year": 2024,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 5,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-marvel-presents-the-world-s-greatest-book-club-with-paul-scheer-2024",
+      "title": "Marvel Presents: The World's Greatest Book Club with Paul Scheer",
+      "year": 2024,
+      "format": "Digital talk series",
+      "seasons": null,
+      "episodes": 7,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-marvel-super-heroes-assemble-2024",
+      "title": "Marvel Super Heroes Assemble",
+      "year": 2024,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
       "id": "series-x-men-97-2024",
@@ -1415,6 +1631,15 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
     },
     {
+      "id": "series-holiday-heroes-2025",
+      "title": "Holiday Heroes",
+      "year": 2025,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
       "id": "series-ironheart-2025",
       "title": "Ironheart",
       "year": 2025,
@@ -1423,6 +1648,15 @@
       "episodes": 6,
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+    },
+    {
+      "id": "series-marvel-super-heroes-vs-villains-2025",
+      "title": "Marvel Super Heroes vs. Villains",
+      "year": 2025,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 12,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
       "id": "series-marvel-zombies-2025",
@@ -1444,6 +1678,24 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
     },
     {
+      "id": "series-meet-the-fantastic-four-2025",
+      "title": "Meet the Fantastic Four",
+      "year": 2025,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-today-in-marvel-history-2025",
+      "title": "Today in Marvel History",
+      "year": 2025,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 10,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
       "id": "series-your-friendly-neighborhood-spider-man-2025",
       "title": "Your Friendly Neighborhood Spider-Man",
       "year": 2025,
@@ -1454,6 +1706,33 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
     },
     {
+      "id": "series-daredevil-born-again-staffel-2-2026",
+      "title": "Daredevil: Born Again - Staffel 2",
+      "year": 2026,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 8,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-fantastic-four-adventures-with-h-e-r-b-i-e-2026",
+      "title": "Fantastic Four: Adventures with H.E.R.B.I.E.",
+      "year": 2026,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 5,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-jeff-his-super-hero-friends-2026",
+      "title": "Jeff & His Super Hero Friends",
+      "year": 2026,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
       "id": "series-spider-noir-2026",
       "title": "Spider-Noir",
       "year": 2026,
@@ -1462,6 +1741,24 @@
       "episodes": 8,
       "canon": "Marvel-Multiversum",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+    },
+    {
+      "id": "series-spidey-and-the-avengers-halloween-team-up-2026",
+      "title": "Spidey and the Avengers: Halloween Team-Up!",
+      "year": 2026,
+      "format": "Animated special",
+      "seasons": null,
+      "episodes": 1,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-the-punisher-one-last-kill-2026",
+      "title": "The Punisher: One Last Kill",
+      "year": 2026,
+      "format": "MCU Special Presentation",
+      "seasons": null,
+      "episodes": 1,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
       "id": "series-visionquest-2026",
@@ -1482,6 +1779,33 @@
       "episodes": 8,
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+    },
+    {
+      "id": "series-x-men-97-staffel-2-2026",
+      "title": "X-Men '97 - Staffel 2",
+      "year": 2026,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 9,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-marvel-zombies-angekuendigte-fortsetzungen-2027",
+      "title": "Marvel Zombies - angekuendigte Fortsetzungen",
+      "year": 2027,
+      "format": "Animation",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+    },
+    {
+      "id": "series-your-friendly-neighborhood-spider-man-staffel-2-2027",
+      "title": "Your Friendly Neighborhood Spider-Man - Staffel 2",
+      "year": 2027,
+      "format": "Animation",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     }
   ]
 }
