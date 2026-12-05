@@ -1,0 +1,44 @@
+name: Import local Marvel series posters
+
+on:
+  push:
+    branches:
+      - batch/series-poster-assets
+
+permissions:
+  contents: write
+
+concurrency:
+  group: series-poster-import
+  cancel-in-progress: false
+
+jobs:
+  import-posters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out working branch
+        uses: actions/checkout@v4
+        with:
+          ref: batch/series-poster-assets
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Download matching series artwork and update master list
+        run: node scripts/import-series-posters.mjs
+
+      - name: Commit local image assets and source register
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/series-masterlist.json posters/ scripts/import-series-posters.mjs
+          if git diff --cached --quiet; then
+            echo "No matching image assets were found."
+          else
+            git commit -m "Add locally stored Marvel series artwork"
+            git push origin HEAD:batch/series-poster-assets
+          fi
