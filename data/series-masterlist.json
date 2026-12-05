@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": 1,
+  "language": "de",
+  "title": "Marvel-Serien Master-Datenbasis – Arbeitsstand",
+  "status": "Arbeitsdatenbasis; noch kein vollständiger Release- oder Episodenabgleich für alle Einträge.",
+  "rules": {
+    "mainAreas": [
+      "MCU-Serien",
+      "Weitere Marvel-Serien"
+    ],
+    "canonValues": [
+      "MCU-Kanon",
+      "Marvel-Multiversum",
+      "Ungeklärt"
+    ],
+    "pilotFilms": "Serienpiloten gehören zur Serienkarte und werden nicht zusätzlich als Film geführt.",
+    "numbering": "Keine sichtbare Nummerierung."
+  },
+  "entries": [
+    {
+      "id": "series-the-marvel-super-heroes",
+      "title": "The Marvel Super Heroes",
+      "year": 1966,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 65
+    },
+    {
+      "id": "series-fantastic-four",
+      "title": "Fantastic Four",
+      "year": 1967,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 20
+    },
+    {
+      "id": "series-spider-man",
+      "title": "Spider-Man",
+      "year": 1967,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 52
+    },
+    {
+      "id": "series-spidey-super-stories",
+      "title": "Spidey Super Stories",
+      "year": 1974,
+      "format": "Short-form segments",
+      "seasons": null,
+      "episodes": 29
+    },
+    {
+      "id": "series-the-amazing-spider-man",
+      "title": "The Amazing Spider-Man",
+      "year": 1977,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 12,
+      "pilotFilm": true
+    },
+    {
+      "id": "series-the-incredible-hulk",
+      "title": "The Incredible Hulk",
+      "year": 1977,
+      "format": "Live action",
+      "seasons": 5,
+      "episodes": 80,
+      "pilotFilm": true
+    },
+    {
+      "id": "series-the-new-fantastic-four",
+      "title": "The New Fantastic Four",
+      "year": 1978,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13
+    },
+    {
+      "id": "series-spider-man-toei",
+      "title": "Spider-Man (Toei)",
+      "year": 1978,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 41
+    },
+    {
+      "id": "series-battle-fever-j",
+      "title": "Battle Fever J",
+      "year": 1979,
+      "format": "Tokusatsu / Marvel-Toei collaboration",
+      "seasons": 1,
+      "episodes": 52,
+      "notes": "Lief bis Januar 1980."
+    },
+    {
+      "id": "series-fred-and-barney-meet-the-thing",
+      "title": "Fred and Barney Meet the Thing",
+      "year": 1979,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13
+    },
+    {
+      "id": "series-spider-woman",
+      "title": "Spider-Woman",
+      "year": 1979,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 16
+    },
+    {
+      "id": "series-denshi-sentai-denjiman",
+      "title": "Denshi Sentai Denjiman",
+      "year": 1980,
+      "format": "Tokusatsu / Marvel-Toei collaboration",
+      "seasons": 1,
+      "episodes": 51
+    },
+    {
+      "id": "series-spider-man",
+      "title": "Spider-Man",
+      "year": 1981,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 26
+    },
+    {
+      "id": "series-spider-man-and-his-amazing-friends",
+      "title": "Spider-Man and His Amazing Friends",
+      "year": 1981,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 24
+    },
+    {
+      "id": "series-taiyo-sentai-sun-vulcan",
+      "title": "Taiyo Sentai Sun Vulcan",
+      "year": 1981,
+      "format": "Tokusatsu / Marvel-Toei collaboration",
+      "seasons": 1,
+      "episodes": 50
+    },
+    {
+      "id": "series-the-incredible-hulk",
+      "title": "The Incredible Hulk",
+      "year": 1982,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13
+    },
+    {
+      "id": "series-solarman",
+      "title": "Solarman",
+      "year": 1988,
+      "format": "Animated pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "notes": "Produziert 1988; VHS 1989; TV-Ausstrahlung 1992."
+    },
+    {
+      "id": "series-pryde-of-the-x-men",
+      "title": "Pryde of the X-Men",
+      "year": 1989,
+      "format": "Animated pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true
+    },
+    {
+      "id": "series-x-men-the-animated-series",
+      "title": "X-Men: The Animated Series",
+      "year": 1992,
+      "format": "Animation",
+      "seasons": 5,
+      "episodes": 76
+    },
+    {
+      "id": "series-iron-man",
+      "title": "Iron Man",
+      "year": 1994,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 26
+    },
+    {
+      "id": "series-fantastic-four",
+      "title": "Fantastic Four",
+      "year": 1994,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 26
+    },
+    {
+      "id": "series-spider-man-the-animated-series",
+      "title": "Spider-Man: The Animated Series",
+      "year": 1994,
+      "format": "Animation",
+      "seasons": 5,
+      "episodes": 65
+    },
+    {
+      "id": "series-ultraforce",
+      "title": "Ultraforce",
+      "year": 1994,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13,
+      "provenance": "Malibu Comics / Ultraverse"
+    },
+    {
+      "id": "series-the-incredible-hulk",
+      "title": "The Incredible Hulk",
+      "year": 1996,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 21
+    },
+    {
+      "id": "series-generation-x",
+      "title": "Generation X",
+      "year": 1996,
+      "format": "Live-action pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true
+    },
+    {
+      "id": "series-night-man",
+      "title": "Night Man",
+      "year": 1997,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 44,
+      "provenance": "Malibu Comics / Ultraverse",
+      "notes": "Zweiteiliger Pilot in Episodenzahl enthalten."
+    },
+    {
+      "id": "series-men-in-black-the-series",
+      "title": "Men in Black: The Series",
+      "year": 1997,
+      "format": "Animation",
+      "seasons": 4,
+      "episodes": 53,
+      "provenance": "Aircel / Malibu Comics"
+    },
+    {
+      "id": "series-silver-surfer",
+      "title": "Silver Surfer",
+      "year": 1998,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13
+    },
+    {
+      "id": "series-nick-fury-agent-of-s-h-i-e-l-d",
+      "title": "Nick Fury: Agent of S.H.I.E.L.D.",
+      "year": 1998,
+      "format": "Live-action pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true
+    },
+    {
+      "id": "series-spider-man-unlimited",
+      "title": "Spider-Man Unlimited",
+      "year": 1999,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13
+    },
+    {
+      "id": "series-the-avengers-united-they-stand",
+      "title": "The Avengers: United They Stand",
+      "year": 1999,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13
+    },
+    {
+      "id": "series-power-pack",
+      "title": "Power Pack",
+      "year": 1991,
+      "format": "Live-action pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true
+    },
+    {
+      "id": "series-x-men-evolution",
+      "title": "X-Men: Evolution",
+      "year": 2000,
+      "format": "Animation",
+      "seasons": 4,
+      "episodes": 52
+    },
+    {
+      "id": "series-mutant-x",
+      "title": "Mutant X",
+      "year": 2001,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 66,
+      "notes": "Marvel-lizenziert und co-produziert; keine direkte Comicadaption."
+    },
+    {
+      "id": "series-spider-man-the-new-animated-series",
+      "title": "Spider-Man: The New Animated Series",
+      "year": 2003,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13
+    },
+    {
+      "id": "series-fantastic-four-world-s-greatest-heroes",
+      "title": "Fantastic Four: World’s Greatest Heroes",
+      "year": 2006,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 26
+    },
+    {
+      "id": "series-blade-the-series",
+      "title": "Blade: The Series",
+      "year": 2006,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 13,
+      "notes": "13 ausgestrahlte Teile; Pilot teils als Doppelfolge gezählt."
+    },
+    {
+      "id": "series-marvel-adventures-animated-web-shorts",
+      "title": "Marvel Adventures Animated Web Shorts",
+      "year": 2008,
+      "format": "CGI-Webshorts",
+      "seasons": null,
+      "episodes": 3
+    },
+    {
+      "id": "series-the-spectacular-spider-man",
+      "title": "The Spectacular Spider-Man",
+      "year": 2008,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 26
+    },
+    {
+      "id": "series-wolverine-and-the-x-men",
+      "title": "Wolverine and the X-Men",
+      "year": 2009,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 26
+    },
+    {
+      "id": "series-iron-man-armored-adventures",
+      "title": "Iron Man: Armored Adventures",
+      "year": 2009,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 52
+    },
+    {
+      "id": "series-the-super-hero-squad-show",
+      "title": "The Super Hero Squad Show",
+      "year": 2009,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 52
+    },
+    {
+      "id": "series-astonishing-x-men-gifted",
+      "title": "Astonishing X-Men: Gifted",
+      "year": 2009,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-spider-woman-agent-of-s-w-o-r-d",
+      "title": "Spider-Woman: Agent of S.W.O.R.D.",
+      "year": 2009,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 5
+    },
+    {
+      "id": "series-marvel-super-heroes-what-the",
+      "title": "Marvel Super Heroes: What The--?!",
+      "year": 2009,
+      "format": "Web animation",
+      "seasons": null,
+      "episodes": 55,
+      "notes": "Start 2009; Fortsetzung bis 2017, nicht erneut als eigene Serie zählen."
+    },
+    {
+      "id": "series-marvel-anime-iron-man",
+      "title": "Marvel Anime: Iron Man",
+      "year": 2010,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 12
+    },
+    {
+      "id": "series-iron-man-extremis",
+      "title": "Iron Man: Extremis",
+      "year": 2010,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-black-panther",
+      "title": "Black Panther",
+      "year": 2010,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "notes": "Sechs Originalteile; manche Veröffentlichungen in zwölf Segmente unterteilt."
+    },
+    {
+      "id": "series-the-avengers-earth-s-mightiest-heroes",
+      "title": "The Avengers: Earth’s Mightiest Heroes",
+      "year": 2010,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 52
+    },
+    {
+      "id": "series-marvel-anime-wolverine",
+      "title": "Marvel Anime: Wolverine",
+      "year": 2011,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 12
+    },
+    {
+      "id": "series-marvel-anime-x-men",
+      "title": "Marvel Anime: X-Men",
+      "year": 2011,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 12
+    },
+    {
+      "id": "series-marvel-anime-blade",
+      "title": "Marvel Anime: Blade",
+      "year": 2011,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 12
+    },
+    {
+      "id": "series-thor-loki-blood-brothers",
+      "title": "Thor & Loki: Blood Brothers",
+      "year": 2011,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 4
+    },
+    {
+      "id": "series-astonishing-x-men-dangerous",
+      "title": "Astonishing X-Men: Dangerous",
+      "year": 2012,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-astonishing-x-men-torn",
+      "title": "Astonishing X-Men: Torn",
+      "year": 2012,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-astonishing-x-men-unstoppable",
+      "title": "Astonishing X-Men: Unstoppable",
+      "year": 2012,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 7
+    },
+    {
+      "id": "series-the-fury-files",
+      "title": "The Fury Files",
+      "year": 2012,
+      "format": "Animated shorts",
+      "seasons": 2,
+      "episodes": 21
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d",
+      "title": "Agents of S.H.I.E.L.D.",
+      "year": 2013,
+      "format": "Live action",
+      "seasons": 7,
+      "episodes": 136,
+      "canon": "Ungeklärt"
+    },
+    {
+      "id": "series-marvel-disk-wars-the-avengers",
+      "title": "Marvel Disk Wars: The Avengers",
+      "year": 2013,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 51
+    },
+    {
+      "id": "series-hulk-and-the-agents-of-s-m-a-s-h",
+      "title": "Hulk and the Agents of S.M.A.S.H.",
+      "year": 2013,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 52
+    },
+    {
+      "id": "series-inhumans",
+      "title": "Inhumans",
+      "year": 2013,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 12
+    },
+    {
+      "id": "series-wolverine-origin",
+      "title": "Wolverine: Origin",
+      "year": 2013,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-ultimate-wolverine-vs-hulk",
+      "title": "Ultimate Wolverine vs. Hulk",
+      "year": 2013,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-wolverine-versus-sabretooth",
+      "title": "Wolverine Versus Sabretooth",
+      "year": 2014,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-wolverine-weapon-x-tomorrow-dies-today",
+      "title": "Wolverine: Weapon X – Tomorrow Dies Today",
+      "year": 2014,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-eternals",
+      "title": "Eternals",
+      "year": 2014,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 10
+    },
+    {
+      "id": "series-agent-carter",
+      "title": "Agent Carter",
+      "year": 2015,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 18,
+      "canon": "Ungeklärt"
+    },
+    {
+      "id": "series-daredevil",
+      "title": "Daredevil",
+      "year": 2015,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 39,
+      "canon": "MCU-Kanon"
+    },
+    {
+      "id": "series-jessica-jones",
+      "title": "Jessica Jones",
+      "year": 2015,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 39,
+      "canon": "MCU-Kanon"
+    },
+    {
+      "id": "series-powers",
+      "title": "Powers",
+      "year": 2015,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 20,
+      "provenance": "Icon Comics"
+    },
+    {
+      "id": "series-marvel-s-guardians-of-the-galaxy",
+      "title": "Marvel’s Guardians of the Galaxy",
+      "year": 2015,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 77
+    },
+    {
+      "id": "series-marvel-super-hero-adventures",
+      "title": "Marvel Super Hero Adventures",
+      "year": 2015,
+      "format": "Short-form animation",
+      "seasons": 4,
+      "episodes": 56,
+      "notes": "40 reguläre Episoden und 16 Specials; 2010er-Anteil: 30 reguläre Episoden und 15 Specials."
+    },
+    {
+      "id": "series-luke-cage",
+      "title": "Luke Cage",
+      "year": 2016,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 26,
+      "canon": "MCU-Kanon"
+    },
+    {
+      "id": "series-iron-fist",
+      "title": "Iron Fist",
+      "year": 2016,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 23,
+      "canon": "MCU-Kanon"
+    },
+    {
+      "id": "series-the-defenders",
+      "title": "The Defenders",
+      "year": 2016,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 8,
+      "canon": "MCU-Kanon"
+    },
+    {
+      "id": "series-legion",
+      "title": "Legion",
+      "year": 2016,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 27,
+      "canon": "Marvel-Multiversum"
+    },
+    {
+      "id": "series-marvel-becoming",
+      "title": "Marvel Becoming",
+      "year": 2016,
+      "format": "Digital / Cosplay",
+      "seasons": null,
+      "episodes": 65,
+      "notes": "Offizielles Archiv führt aktuell 71 Inhalte insgesamt; 65 für 2016–2019."
+    },
+    {
+      "id": "series-marvel-top-10",
+      "title": "Marvel Top 10",
+      "year": 2016,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 90
+    },
+    {
+      "id": "series-marvel-quickdraw",
+      "title": "Marvel Quickdraw",
+      "year": 2016,
+      "format": "Digital art series",
+      "seasons": null,
+      "episodes": 72
+    },
+    {
+      "id": "series-marvel-minute",
+      "title": "Marvel Minute",
+      "year": 2016,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 156
+    },
+    {
+      "id": "series-earth-s-mightiest-show",
+      "title": "Earth’s Mightiest Show",
+      "year": 2016,
+      "format": "Digital talk / variety",
+      "seasons": null,
+      "episodes": 309
+    },
+    {
+      "id": "series-ask-marvel",
+      "title": "Ask Marvel",
+      "year": 2016,
+      "format": "Digital Q&A",
+      "seasons": null,
+      "episodes": 50
+    },
+    {
+      "id": "series-thwip-the-big-marvel-show",
+      "title": "THWIP! The Big Marvel Show",
+      "year": 2016,
+      "format": "Digital talk / variety",
+      "seasons": null,
+      "episodes": 81,
+      "notes": "Episodenzahl aus Produktionscredits; vorläufiger Quellenhinweis."
+    },
+    {
+      "id": "series-marvel-gaming-let-s-play",
+      "title": "Marvel Gaming: Let’s Play",
+      "year": 2016,
+      "format": "Digital gaming",
+      "seasons": null,
+      "episodes": 57
+    },
+    {
+      "id": "series-marvel-live",
+      "title": "Marvel Live",
+      "year": 2016,
+      "format": "Livestream / event coverage",
+      "seasons": null,
+      "episodes": 661
+    },
+    {
+      "id": "series-marvel-tl-dr",
+      "title": "Marvel TL;DR",
+      "year": 2016,
+      "format": "Digital animation",
+      "seasons": null,
+      "episodes": 35,
+      "notes": "TheTVDB lists 37; two unassigned entries excluded."
+    },
+    {
+      "id": "series-inhumans",
+      "title": "Inhumans",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 8,
+      "canon": "Ungeklärt"
+    },
+    {
+      "id": "series-runaways",
+      "title": "Runaways",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 33,
+      "canon": "Ungeklärt"
+    },
+    {
+      "id": "series-cloak-dagger",
+      "title": "Cloak & Dagger",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 20,
+      "canon": "Ungeklärt"
+    },
+    {
+      "id": "series-the-gifted",
+      "title": "The Gifted",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 29,
+      "canon": "Marvel-Multiversum"
+    },
+    {
+      "id": "series-marvel-future-avengers",
+      "title": "Marvel Future Avengers",
+      "year": 2017,
+      "format": "Anime",
+      "seasons": 2,
+      "episodes": 39
+    },
+    {
+      "id": "series-ultimate-spider-man",
+      "title": "Ultimate Spider-Man",
+      "year": 2017,
+      "format": "Animation",
+      "seasons": 4,
+      "episodes": 104
+    },
+    {
+      "id": "series-avengers-assemble",
+      "title": "Avengers Assemble",
+      "year": 2017,
+      "format": "Animation",
+      "seasons": 5,
+      "episodes": 127
+    },
+    {
+      "id": "series-marvel-s-spider-man",
+      "title": "Marvel’s Spider-Man",
+      "year": 2017,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 58
+    },
+    {
+      "id": "series-rocket-groot",
+      "title": "Rocket & Groot",
+      "year": 2017,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 12
+    },
+    {
+      "id": "series-ant-man",
+      "title": "Ant-Man",
+      "year": 2017,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-marvel-rising-initiation",
+      "title": "Marvel Rising: Initiation",
+      "year": 2017,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "canon": "Marvel-Multiversum"
+    },
+    {
+      "id": "series-marvel-funko-shorts",
+      "title": "Marvel Funko Shorts",
+      "year": 2017,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 16,
+      "notes": "16 reguläre Shorts 2016–2018; zwei Promo-Trailer 2019 nicht mitgezählt."
+    },
+    {
+      "id": "series-cosplay-in-a-cab",
+      "title": "Cosplay in a Cab",
+      "year": 2017,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 5
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-slingshot",
+      "title": "Agents of S.H.I.E.L.D.: Slingshot",
+      "year": 2017,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 6
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-academy",
+      "title": "Agents of S.H.I.E.L.D.: Academy",
+      "year": 2017,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 5
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-double-agent",
+      "title": "Agents of S.H.I.E.L.D.: Double Agent",
+      "year": 2017,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 5
+    },
+    {
+      "id": "series-whih-newsfront",
+      "title": "WHIH Newsfront",
+      "year": 2017,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 10
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-declassified",
+      "title": "Agents of S.H.I.E.L.D.: Declassified",
+      "year": 2017,
+      "format": "Web companion",
+      "seasons": null,
+      "episodes": 23
+    },
+    {
+      "id": "series-marvel-super-hero-adventures",
+      "title": "Marvel Super Hero Adventures",
+      "year": 2017,
+      "format": "Short-form animation",
+      "seasons": null,
+      "episodes": 45,
+      "notes": "2010er-Anteil 30 reguläre Episoden + 15 Specials; in Haupteintrag nicht doppelt zählen."
+    },
+    {
+      "id": "series-marvel-rising-young-storytellers",
+      "title": "Marvel Rising: Young Storytellers",
+      "year": 2018,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 7,
+      "canon": "Marvel-Multiversum"
+    },
+    {
+      "id": "series-marvel-rising-ultimate-comics",
+      "title": "Marvel Rising: Ultimate Comics",
+      "year": 2018,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "canon": "Marvel-Multiversum"
+    },
+    {
+      "id": "series-marvel-make-me-a-hero",
+      "title": "Marvel Make Me A Hero",
+      "year": 2018,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 86
+    },
+    {
+      "id": "series-eat-the-universe",
+      "title": "Eat the Universe",
+      "year": 2018,
+      "format": "Digital cooking",
+      "seasons": null,
+      "episodes": 51
+    },
+    {
+      "id": "series-marvel-by-the-numbers",
+      "title": "Marvel By The Numbers",
+      "year": 2018,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 7
+    },
+    {
+      "id": "series-marvel-video-comics-ultimate-comics",
+      "title": "Marvel Video Comics / Ultimate Comics",
+      "year": 2018,
+      "format": "Motion comics / digital comics",
+      "seasons": null,
+      "episodes": 12,
+      "notes": "Vier Video-Comics 2016 und acht War of the Realms / Absolute Carnage Teile 2019 zusammengefasst."
+    },
+    {
+      "id": "series-marvel-s-playback",
+      "title": "Marvel’s Playback",
+      "year": 2018,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 3
+    },
+    {
+      "id": "series-forging-marvel-s-s-h-i-e-l-d",
+      "title": "Forging Marvel’s S.H.I.E.L.D.",
+      "year": 2018,
+      "format": "Behind-the-scenes web series",
+      "seasons": null,
+      "episodes": 5
+    },
+    {
+      "id": "series-kamala-khanfidential",
+      "title": "Kamala Khanfidential",
+      "year": 2018,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 3
+    },
+    {
+      "id": "series-spider-geddon",
+      "title": "Spider-Geddon",
+      "year": 2018,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 3
+    },
+    {
+      "id": "series-marvel-s-hero-project",
+      "title": "Marvel’s Hero Project",
+      "year": 2019,
+      "format": "Documentary series",
+      "seasons": 1,
+      "episodes": 20,
+      "notes": "2019–2020; Arbeitsaufteilung 8 Episoden 2019 und 12 in 2020."
+    },
+    {
+      "id": "series-marvel-101",
+      "title": "Marvel 101",
+      "year": 2019,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 253,
+      "notes": "Sekundärquellenzählung 2015–2019; nicht vollständig primär verifiziert."
+    },
+    {
+      "id": "series-marvel-studios-assembling-a-universe",
+      "title": "Marvel Studios: Assembling a Universe",
+      "year": 2019,
+      "format": "Documentary special",
+      "seasons": null,
+      "episodes": 1
+    },
+    {
+      "id": "series-marvel-75-years-from-pulp-to-pop",
+      "title": "Marvel 75 Years: From Pulp to Pop!",
+      "year": 2019,
+      "format": "Documentary special",
+      "seasons": null,
+      "episodes": 1
+    },
+    {
+      "id": "series-marvel-super-hero-adventures",
+      "title": "Marvel Super Hero Adventures",
+      "year": 2019,
+      "format": "Short-form animation",
+      "seasons": null,
+      "episodes": 45,
+      "notes": "2010er-Anteil; 30 reguläre Episoden und 15 Specials, siehe Haupteintrag."
+    }
+  ]
+}
