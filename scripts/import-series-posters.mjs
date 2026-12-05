@@ -99,7 +99,7 @@ const curated = [
     url: "https://pics.filmaffinity.com/The_Punisher_TV_Series-657264989-large.jpg",
     source: "FilmAffinity series poster",
     rights: "Copyright/licence not confirmed; source retained for review"
-  }
+  },
   {
     title: "Luke Cage", year: 2016,
     url: "https://image.tmdb.org/t/p/original/27femnfLFMx9vxwJM7AjEvIRkto.jpg",
