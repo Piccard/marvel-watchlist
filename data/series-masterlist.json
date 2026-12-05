@@ -416,8 +416,10 @@
       "area": "Weitere Marvel-Serien",
       "poster": "posters/series-x-men-evolution-2000.jpg",
       "seasonPosters": [
-        null,
-        "posters/series-x-men-evolution-2000-season-2.jpg"
+        "posters/series-x-men-evolution-2000-season-1.jpg",
+        "posters/series-x-men-evolution-2000-season-2.jpg",
+        "posters/series-x-men-evolution-2000-season-3.jpg",
+        "posters/series-x-men-evolution-2000-season-4.jpg"
       ],
       "seasonPosterStatus": "verified-by-source"
     },
