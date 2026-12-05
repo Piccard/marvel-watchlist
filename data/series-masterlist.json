@@ -1891,10 +1891,11 @@
       "year": 2023,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": 10,
+      "episodes": 9,
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Neun Webepisoden (2023–2024); Marvel HQ."
     },
     {
       "id": "series-kang-vs-the-avengers-2023",
@@ -1988,7 +1989,7 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Fuenfteiliger Unterabschnitt der neun Folgen von Marvel Super Heroes Assemble; nicht zusaetzlich zaehlen.",
+      "notes": "Fünf eigenständige Kurzepisoden; nicht in Marvel Super Heroes Assemble enthalten.",
       "countedSeparately": false,
       "parentTitle": "Marvel Super Heroes Assemble"
     },
@@ -2021,11 +2022,11 @@
       "year": 2024,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": 9,
+      "episodes": 6,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Neun Teile insgesamt in zwei Segmenten; Groot Suits Up as the Avengers! ist darin enthalten.",
+      "notes": "Sechs Episoden; eigenständige Reihe. Groot Suits Up as the Avengers! ist ein separates fünfteiliges Kurzformat.",
       "countedSeparately": true
     },
     {
@@ -2123,7 +2124,7 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "12 reguläre Webepisoden über zwei Staffeln; zusätzlich zwei eigenständige Specials (A Merry Marvel Christmas Carol; Avengers Assemble: Loki's Revenge!), nicht in der Episodenzahl enthalten."
+      "notes": "12 reguläre Webepisoden; zusätzlich zwei Specials (A Merry Marvel Christmas Carol; Avengers Assemble: Loki's Revenge!), getrennt zählen."
     },
     {
       "id": "series-marvel-zombies-2025",
@@ -2180,10 +2181,11 @@
       "year": 2026,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": 5,
+      "episodes": 4,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Vier Episoden laut Serienübersicht; frühere Fünferzählung nicht bestätigt."
     },
     {
       "id": "series-jeff-his-super-hero-friends-2026",
@@ -2196,6 +2198,30 @@
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
       "notes": "Sechs Episoden; von Wild Comet Media für Marvel HQ produziert, auf Disney+."
+    },
+    {
+      "id": "series-marvel-challengers-2026",
+      "title": "Marvel Challengers",
+      "year": 2026,
+      "format": "Marvel HQ interactive short-form challenge videos",
+      "seasons": null,
+      "episodes": null,
+      "notes": "Interaktive Challenge-/Spielclips auf Marvel HQ; eigenständige fortlaufende Reihe, aber keine verlässliche Episodenzählung.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
+      "id": "series-marvel-podcast-superpower-hour-2026",
+      "title": "Marvel Podcast: Superpower Hour",
+      "year": 2026,
+      "format": "Marvel HQ short-form interview/podcast clips",
+      "seasons": null,
+      "episodes": null,
+      "notes": "Regelmäßiges Kurzformat auf Marvel HQ; keine vollständige, nummerierte Episodenliste. Einzelclips nicht ohne gesicherte Playlist zählen.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
     },
     {
       "id": "series-spider-noir-2026",
@@ -2267,11 +2293,11 @@
     "counts": {
       "pre2010": 45,
       "decade2010": 95,
-      "decade2020": 63
+      "decade2020": 65
     },
     "openItems": [
       "Avengers: Click!: verify whether it is a standalone episodic series or an interactive/promo format; no reliable episode list found.",
-      "Marvel's 2020s digital archive: identify remaining short-form formats that merit their own entries, distinguishing ongoing channel clips from series.",
+      "Marvel HQ 2026 short formats (Superpower Hour and Marvel Challengers): exact episode/video totals remain open; retained as distinct formats without fabricated counts.",
       "Add the missing poster for The Punisher: One Last Kill.",
       "Create or assign poster files for the remaining series.",
       "Build and integrate the series view with independent progress storage after the content dataset is closed."
