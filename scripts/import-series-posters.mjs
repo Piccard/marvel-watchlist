@@ -247,7 +247,7 @@ async function saveSeasonImage(entry, seasonNo, imageSource, sourceLabel = null,
   let url = imageSource.startsWith("http")
     ? imageSource
     : "https://marvelcinematicuniverse.fandom.com/wiki/Special:FilePath/" + encodeURIComponent(imageSource);
-  const response = await fetch(url, { redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
+  const response = await fetch(url, { signal: AbortSignal.timeout(15000), redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const type = (response.headers.get("content-type") || "").split(";")[0].toLowerCase();
   if (!type.startsWith("image/")) throw new Error(`Kein Bildinhalt (${type || "unbekannt"})`);
@@ -267,6 +267,7 @@ for (const mapping of seasonCurated) {
   const entry = data.entries.find(e => e.id === mapping.id);
   if (!entry || !Array.isArray(entry.seasonBreakdown)) continue;
   for (let i = 0; i < Math.min(mapping.files.length, entry.seasonBreakdown.length); i++) {
+    if (entry.seasonPosters?.[i]) continue;
     try { await saveSeasonImage(entry, i + 1, mapping.files[i]); }
     catch (error) { console.log(`SEASON FAIL ${entry.title} S${i+1}: ${error.message}`); }
   }
