@@ -56,7 +56,10 @@
       "format": "Live action",
       "seasons": 1,
       "episodes": 12,
-      "pilotFilm": true
+      "pilotFilm": true,
+      "legacyFilmId": "film-spider-man-1977",
+      "legacyProgressId": "02",
+      "pilotPoster": "posters/series-the-amazing-spider-man-1977.jpg"
     },
     {
       "id": "series-the-incredible-hulk-1977",
@@ -65,7 +68,10 @@
       "format": "Live action",
       "seasons": 5,
       "episodes": 80,
-      "pilotFilm": true
+      "pilotFilm": true,
+      "legacyFilmId": "film-the-incredible-hulk-1977",
+      "legacyProgressId": "03",
+      "pilotPoster": "posters/series-the-incredible-hulk-1977.jpg"
     },
     {
       "id": "series-spider-man-toei-1978",
@@ -156,7 +162,10 @@
       "seasons": 0,
       "episodes": 1,
       "pilotFilm": true,
-      "notes": "Produziert 1988; VHS 1989; TV-Ausstrahlung 1992."
+      "notes": "Produziert 1988; VHS 1989; TV-Ausstrahlung 1992.",
+      "legacyFilmId": "film-solarman-1992",
+      "legacyProgressId": "21",
+      "pilotPoster": "posters/series-solarman-1988.jpg"
     },
     {
       "id": "series-pryde-of-the-x-men-1989",
@@ -165,7 +174,10 @@
       "format": "Animated pilot",
       "seasons": 0,
       "episodes": 1,
-      "pilotFilm": true
+      "pilotFilm": true,
+      "legacyFilmId": "film-pryde-of-the-x-men-1989",
+      "legacyProgressId": "16",
+      "pilotPoster": "posters/series-pryde-of-the-x-men-1989.jpg"
     },
     {
       "id": "series-power-pack-1991",
@@ -174,7 +186,10 @@
       "format": "Live-action pilot",
       "seasons": 0,
       "episodes": 1,
-      "pilotFilm": true
+      "pilotFilm": true,
+      "legacyFilmId": "film-power-pack-1991",
+      "legacyProgressId": "20",
+      "pilotPoster": "posters/series-power-pack-1991.jpg"
     },
     {
       "id": "series-x-men-the-animated-series-1992",
@@ -224,7 +239,10 @@
       "format": "Live-action pilot",
       "seasons": 0,
       "episodes": 1,
-      "pilotFilm": true
+      "pilotFilm": true,
+      "legacyFilmId": "film-generation-x-1996",
+      "legacyProgressId": "23",
+      "pilotPoster": "posters/series-generation-x-1996.jpg"
     },
     {
       "id": "series-the-incredible-hulk-1996",
@@ -260,7 +278,10 @@
       "format": "Live-action pilot",
       "seasons": 0,
       "episodes": 1,
-      "pilotFilm": true
+      "pilotFilm": true,
+      "legacyFilmId": "film-nick-fury-agent-of-s-h-i-e-l-d-1998",
+      "legacyProgressId": "24",
+      "pilotPoster": "posters/series-nick-fury-agent-of-shield-1998.jpg"
     },
     {
       "id": "series-silver-surfer-1998",
@@ -359,14 +380,6 @@
       "format": "Animation",
       "seasons": 2,
       "episodes": 52
-    },
-    {
-      "id": "series-marvel-adventures-animated-web-shorts-2009",
-      "title": "Marvel Adventures Animated Web Shorts",
-      "year": 2009,
-      "format": "CGI-Webshorts",
-      "seasons": null,
-      "episodes": 3
     },
     {
       "id": "series-marvel-super-heroes-what-the-2009",
