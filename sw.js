@@ -1,5 +1,5 @@
-const CACHE="marvel-watchlist-v30";
-const ASSETS=["./","./index.html","./manifest.webmanifest","./icon.svg","./icon.png"];
+const CACHE="marvel-watchlist-v39";
+const ASSETS=["./","./index.html","./manifest.webmanifest","./icon.svg","./icon.png","./data/series-masterlist.json","./data/mcu-one-shots-and-shorts.json"];
 self.addEventListener("install",event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(ASSETS);await self.skipWaiting()})()));
 self.addEventListener("activate",event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)));await self.clients.claim()})()));
 self.addEventListener("fetch",event=>{if(event.request.method!=="GET")return;const url=new URL(event.request.url);const isPage=event.request.mode==="navigate"||url.pathname.endsWith("/index.html")||url.pathname.endsWith("/");

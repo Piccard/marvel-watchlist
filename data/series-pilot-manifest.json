@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scope": "Pilotfilme, die in der Serienübersicht geführt werden und nicht zusätzlich unter Marvel Classics erscheinen.",
+  "entries": [
+    {
+      "id": "series-the-amazing-spider-man-1977",
+      "title": "The Amazing Spider-Man",
+      "year": 1977,
+      "format": "Live-Action-Serie",
+      "seasons": 1,
+      "episodes": 12,
+      "pilotFilm": true,
+      "pilotFilmTitle": "Spider-Man (1977)",
+      "pilotPoster": "posters/series-the-amazing-spider-man-1977.jpg",
+      "legacyFilmId": "film-spider-man-1977",
+      "legacyProgressId": "02"
+    },
+    {
+      "id": "series-the-incredible-hulk-1977",
+      "title": "The Incredible Hulk",
+      "year": 1977,
+      "format": "Live-Action-Serie",
+      "seasons": 5,
+      "episodes": 80,
+      "pilotFilm": true,
+      "pilotFilmTitle": "The Incredible Hulk (1977)",
+      "pilotPoster": "posters/series-the-incredible-hulk-1977.jpg",
+      "legacyFilmId": "film-the-incredible-hulk-1977",
+      "legacyProgressId": "03"
+    },
+    {
+      "id": "series-solarman-1988",
+      "title": "Solarman",
+      "year": 1988,
+      "format": "Animationsserie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/series-solarman-1988.jpg",
+      "notes": "Produziert 1988; VHS-Veröffentlichung 1989; TV-Ausstrahlung 1992.",
+      "legacyFilmId": "film-solarman-1992",
+      "legacyProgressId": "21"
+    },
+    {
+      "id": "series-pryde-of-the-x-men-1989",
+      "title": "Pryde of the X-Men",
+      "year": 1989,
+      "format": "Animationsserie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/series-pryde-of-the-x-men-1989.jpg",
+      "legacyFilmId": "film-pryde-of-the-x-men-1989",
+      "legacyProgressId": "16"
+    },
+    {
+      "id": "series-power-pack-1991",
+      "title": "Power Pack",
+      "year": 1991,
+      "format": "Live-Action-Serie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/series-power-pack-1991.jpg",
+      "legacyFilmId": "film-power-pack-1991",
+      "legacyProgressId": "20"
+    },
+    {
+      "id": "series-generation-x-1996",
+      "title": "Generation X",
+      "year": 1996,
+      "format": "Live-Action-Serie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/series-generation-x-1996.jpg",
+      "legacyFilmId": "film-generation-x-1996",
+      "legacyProgressId": "23"
+    },
+    {
+      "id": "series-nick-fury-agent-of-s-h-i-e-l-d-1998",
+      "title": "Nick Fury: Agent of S.H.I.E.L.D.",
+      "year": 1998,
+      "format": "Live-Action-Serie – Pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "pilotPoster": "posters/series-nick-fury-agent-of-shield-1998.jpg",
+      "legacyFilmId": "film-nick-fury-agent-of-s-h-i-e-l-d-1998",
+      "legacyProgressId": "24"
+    }
+  ]
+}

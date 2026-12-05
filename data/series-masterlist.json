@@ -1,0 +1,2436 @@
+{
+  "schemaVersion": 1,
+  "language": "de",
+  "title": "Marvel-Serien Master-Datenbasis – freigegebener Stand",
+  "status": "Verbindliche Serien-Masterliste: alle Zeiträume 1966–2029 freigegeben. Offene Zählungen und Klassifikationshinweise bleiben ausdrücklich gekennzeichnet.",
+  "rules": {
+    "mainAreas": [
+      "MCU-Serien",
+      "Weitere Marvel-Serien"
+    ],
+    "canonValues": [
+      "MCU-Kanon",
+      "Marvel-Multiversum",
+      "Ungeklärt"
+    ],
+    "pilotFilms": "Serienpiloten gehören zur Serienkarte und werden nicht zusätzlich als Film geführt.",
+    "numbering": "Keine sichtbare Nummerierung.",
+    "continuityField": "continuityStatus",
+    "areaField": "area",
+    "continuityValues": [
+      "MCU-Kanon",
+      "Marvel-Multiversum",
+      "Ungeklärt"
+    ]
+  },
+  "entries": [
+    {
+      "id": "series-the-marvel-super-heroes-1966",
+      "title": "The Marvel Super Heroes",
+      "year": 1966,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 65,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-fantastic-four-1967",
+      "title": "Fantastic Four",
+      "year": 1967,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 20,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-man-1967",
+      "title": "Spider-Man",
+      "year": 1967,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 52,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spidey-super-stories-1974",
+      "title": "Spidey Super Stories",
+      "year": 1974,
+      "format": "Short-form segments",
+      "seasons": null,
+      "episodes": 29,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-amazing-spider-man-1977",
+      "title": "The Amazing Spider-Man",
+      "year": 1977,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 12,
+      "pilotFilm": true,
+      "legacyFilmId": "film-spider-man-1977",
+      "legacyProgressId": "02",
+      "pilotPoster": "posters/series-the-amazing-spider-man-1977.jpg",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-incredible-hulk-1977",
+      "title": "The Incredible Hulk",
+      "year": 1977,
+      "format": "Live action",
+      "seasons": 5,
+      "episodes": 80,
+      "pilotFilm": true,
+      "legacyFilmId": "film-the-incredible-hulk-1977",
+      "legacyProgressId": "03",
+      "pilotPoster": "posters/series-the-incredible-hulk-1977.jpg",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-man-toei-1978",
+      "title": "Spider-Man (Toei)",
+      "year": 1978,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 41,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-new-fantastic-four-1978",
+      "title": "The New Fantastic Four",
+      "year": 1978,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-battle-fever-j-1979",
+      "title": "Battle Fever J",
+      "year": 1979,
+      "format": "Tokusatsu / Marvel-Toei collaboration",
+      "seasons": 1,
+      "episodes": 52,
+      "notes": "Lief bis Januar 1980.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-fred-and-barney-meet-the-thing-1979",
+      "title": "Fred and Barney Meet the Thing",
+      "year": 1979,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-woman-1979",
+      "title": "Spider-Woman",
+      "year": 1979,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 16,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-denshi-sentai-denjiman-1980",
+      "title": "Denshi Sentai Denjiman",
+      "year": 1980,
+      "format": "Tokusatsu / Marvel-Toei collaboration",
+      "seasons": 1,
+      "episodes": 51,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-man-1981",
+      "title": "Spider-Man",
+      "year": 1981,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 26,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-man-and-his-amazing-friends-1981",
+      "title": "Spider-Man and His Amazing Friends",
+      "year": 1981,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 24,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-taiyo-sentai-sun-vulcan-1981",
+      "title": "Taiyo Sentai Sun Vulcan",
+      "year": 1981,
+      "format": "Tokusatsu / Marvel-Toei collaboration",
+      "seasons": 1,
+      "episodes": 50,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-incredible-hulk-1982",
+      "title": "The Incredible Hulk",
+      "year": 1982,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-solarman-1988",
+      "title": "Solarman",
+      "year": 1988,
+      "format": "Animated pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "notes": "Produziert 1988; VHS 1989; TV-Ausstrahlung 1992.",
+      "legacyFilmId": "film-solarman-1992",
+      "legacyProgressId": "21",
+      "pilotPoster": "posters/series-solarman-1988.jpg",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-pryde-of-the-x-men-1989",
+      "title": "Pryde of the X-Men",
+      "year": 1989,
+      "format": "Animated pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "legacyFilmId": "film-pryde-of-the-x-men-1989",
+      "legacyProgressId": "16",
+      "pilotPoster": "posters/series-pryde-of-the-x-men-1989.jpg",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-power-pack-1991",
+      "title": "Power Pack",
+      "year": 1991,
+      "format": "Live-action pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "legacyFilmId": "film-power-pack-1991",
+      "legacyProgressId": "20",
+      "pilotPoster": "posters/series-power-pack-1991.jpg",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-x-men-the-animated-series-1992",
+      "title": "X-Men: The Animated Series",
+      "year": 1992,
+      "format": "Animation",
+      "seasons": 5,
+      "episodes": 76,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-fantastic-four-1994",
+      "title": "Fantastic Four",
+      "year": 1994,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 26,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-iron-man-1994",
+      "title": "Iron Man",
+      "year": 1994,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 26,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-man-the-animated-series-1994",
+      "title": "Spider-Man: The Animated Series",
+      "year": 1994,
+      "format": "Animation",
+      "seasons": 5,
+      "episodes": 65,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-ultraforce-1994",
+      "title": "Ultraforce",
+      "year": 1994,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13,
+      "provenance": "Malibu Comics / Ultraverse",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-generation-x-1996",
+      "title": "Generation X",
+      "year": 1996,
+      "format": "Live-action pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "legacyFilmId": "film-generation-x-1996",
+      "legacyProgressId": "23",
+      "pilotPoster": "posters/series-generation-x-1996.jpg",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-incredible-hulk-1996",
+      "title": "The Incredible Hulk",
+      "year": 1996,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 21,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-men-in-black-the-series-1997",
+      "title": "Men in Black: The Series",
+      "year": 1997,
+      "format": "Animation",
+      "seasons": 4,
+      "episodes": 53,
+      "provenance": "Aircel / Malibu Comics",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-night-man-1997",
+      "title": "Night Man",
+      "year": 1997,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 44,
+      "provenance": "Malibu Comics / Ultraverse",
+      "notes": "Zweiteiliger Pilot in Episodenzahl enthalten.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-nick-fury-agent-of-s-h-i-e-l-d-1998",
+      "title": "Nick Fury: Agent of S.H.I.E.L.D.",
+      "year": 1998,
+      "format": "Live-action pilot",
+      "seasons": 0,
+      "episodes": 1,
+      "pilotFilm": true,
+      "legacyFilmId": "film-nick-fury-agent-of-s-h-i-e-l-d-1998",
+      "legacyProgressId": "24",
+      "pilotPoster": "posters/series-nick-fury-agent-of-shield-1998.jpg",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-silver-surfer-1998",
+      "title": "Silver Surfer",
+      "year": 1998,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-man-unlimited-1999",
+      "title": "Spider-Man Unlimited",
+      "year": 1999,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-avengers-united-they-stand-1999",
+      "title": "The Avengers: United They Stand",
+      "year": 1999,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-x-men-evolution-2000",
+      "title": "X-Men: Evolution",
+      "year": 2000,
+      "format": "Animation",
+      "seasons": 4,
+      "episodes": 52,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-mutant-x-2001",
+      "title": "Mutant X",
+      "year": 2001,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 66,
+      "notes": "Marvel-lizenziert und co-produziert; keine direkte Comicadaption.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-man-the-new-animated-series-2003",
+      "title": "Spider-Man: The New Animated Series",
+      "year": 2003,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 13,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-blade-the-series-2006",
+      "title": "Blade: The Series",
+      "year": 2006,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 13,
+      "notes": "13 ausgestrahlte Teile; Pilot teils als Doppelfolge gezählt.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-fantastic-four-world-s-greatest-heroes-2006",
+      "title": "Fantastic Four: World’s Greatest Heroes",
+      "year": 2006,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 26,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-adventures-animated-web-shorts-2008",
+      "title": "Marvel Adventures Animated Web Shorts",
+      "year": 2008,
+      "format": "CGI-Webshorts",
+      "seasons": null,
+      "episodes": 3,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-spectacular-spider-man-2008",
+      "title": "The Spectacular Spider-Man",
+      "year": 2008,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 26,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-astonishing-x-men-gifted-2009",
+      "title": "Astonishing X-Men: Gifted",
+      "year": 2009,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-iron-man-armored-adventures-2009",
+      "title": "Iron Man: Armored Adventures",
+      "year": 2009,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 52,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-super-heroes-what-the-2009",
+      "title": "Marvel Super Heroes: What The--?!",
+      "year": 2009,
+      "format": "Web animation",
+      "seasons": null,
+      "episodes": 55,
+      "notes": "Originalserie 2009–2017 (55 gezählte Beiträge); ab 2023 wieder neue Veröffentlichungen. Die Wiederaufnahme gehört zur selben Reihe und wird nicht als zweite Serie angelegt; spätere Episoden nicht in den 55er-Originalwert eingerechnet.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-woman-agent-of-s-w-o-r-d-2009",
+      "title": "Spider-Woman: Agent of S.W.O.R.D.",
+      "year": 2009,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 5,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-super-hero-squad-show-2009",
+      "title": "The Super Hero Squad Show",
+      "year": 2009,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 52,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-wolverine-and-the-x-men-2009",
+      "title": "Wolverine and the X-Men",
+      "year": 2009,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 26,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-black-panther-2010",
+      "title": "Black Panther",
+      "year": 2010,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "notes": "Sechs Originalteile; manche Veröffentlichungen in zwölf Segmente unterteilt.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-iron-man-extremis-2010",
+      "title": "Iron Man: Extremis",
+      "year": 2010,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-anime-iron-man-2010",
+      "title": "Marvel Anime: Iron Man",
+      "year": 2010,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 12,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-avengers-earth-s-mightiest-heroes-2010",
+      "title": "The Avengers: Earth’s Mightiest Heroes",
+      "year": 2010,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 52,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-anime-blade-2011",
+      "title": "Marvel Anime: Blade",
+      "year": 2011,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 12,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-anime-wolverine-2011",
+      "title": "Marvel Anime: Wolverine",
+      "year": 2011,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 12,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-anime-x-men-2011",
+      "title": "Marvel Anime: X-Men",
+      "year": 2011,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 12,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-thor-loki-blood-brothers-2011",
+      "title": "Thor & Loki: Blood Brothers",
+      "year": 2011,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 4,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-astonishing-x-men-dangerous-2012",
+      "title": "Astonishing X-Men: Dangerous",
+      "year": 2012,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-astonishing-x-men-torn-2012",
+      "title": "Astonishing X-Men: Torn",
+      "year": 2012,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-astonishing-x-men-unstoppable-2012",
+      "title": "Astonishing X-Men: Unstoppable",
+      "year": 2012,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 7,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-fury-files-2012",
+      "title": "The Fury Files",
+      "year": 2012,
+      "format": "Animated shorts",
+      "seasons": 2,
+      "episodes": 21,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-ultimate-spider-man-2012",
+      "title": "Ultimate Spider-Man",
+      "year": 2012,
+      "format": "Animation",
+      "seasons": 4,
+      "episodes": 104,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-2013",
+      "title": "Agents of S.H.I.E.L.D.",
+      "year": 2013,
+      "format": "Live action",
+      "seasons": 7,
+      "episodes": 136,
+      "canon": "Ungeklärt",
+      "continuityStatus": "Ungeklärt",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-declassified-2013",
+      "title": "Agents of S.H.I.E.L.D.: Declassified",
+      "year": 2013,
+      "format": "Web companion",
+      "seasons": null,
+      "episodes": 23,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-avengers-assemble-2013",
+      "title": "Avengers Assemble",
+      "year": 2013,
+      "format": "Animation",
+      "seasons": 5,
+      "episodes": 127,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-hulk-and-the-agents-of-s-m-a-s-h-2013",
+      "title": "Hulk and the Agents of S.M.A.S.H.",
+      "year": 2013,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 52,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-inhumans-2013",
+      "title": "Inhumans",
+      "year": 2013,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 12,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-lego-marvel-super-heroes-2013",
+      "title": "LEGO Marvel Super Heroes",
+      "year": 2013,
+      "format": "LEGO animated shorts",
+      "seasons": null,
+      "episodes": 25,
+      "notes": "Fünf Unterreihen mit je fünf Teilen: Maximum Overload, Avengers Reassembled, The Thanos Threat, Trouble in Wakanda, Vexed by Venom.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-disk-wars-the-avengers-2013",
+      "title": "Marvel Disk Wars: The Avengers",
+      "year": 2013,
+      "format": "Anime",
+      "seasons": 1,
+      "episodes": 51,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-ultimate-wolverine-vs-hulk-2013",
+      "title": "Ultimate Wolverine vs. Hulk",
+      "year": 2013,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-wolverine-origin-2013",
+      "title": "Wolverine: Origin",
+      "year": 2013,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-eternals-2014",
+      "title": "Eternals",
+      "year": 2014,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 10,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-75-years-from-pulp-to-pop-2014",
+      "title": "Marvel 75 Years: From Pulp to Pop!",
+      "year": 2014,
+      "format": "Documentary special",
+      "seasons": null,
+      "episodes": 1,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-studios-assembling-a-universe-2014",
+      "title": "Marvel Studios: Assembling a Universe",
+      "year": 2014,
+      "format": "Documentary special",
+      "seasons": null,
+      "episodes": 1,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-wolverine-versus-sabretooth-2014",
+      "title": "Wolverine Versus Sabretooth",
+      "year": 2014,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-wolverine-weapon-x-tomorrow-dies-today-2014",
+      "title": "Wolverine: Weapon X – Tomorrow Dies Today",
+      "year": 2014,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-agent-carter-2015",
+      "title": "Agent Carter",
+      "year": 2015,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 18,
+      "canon": "Ungeklärt",
+      "continuityStatus": "Ungeklärt",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-double-agent-2015",
+      "title": "Agents of S.H.I.E.L.D.: Double Agent",
+      "year": 2015,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 5,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-daredevil-2015",
+      "title": "Daredevil",
+      "year": 2015,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 39,
+      "canon": "MCU-Kanon",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "series-jessica-jones-2015",
+      "title": "Jessica Jones",
+      "year": 2015,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 39,
+      "canon": "MCU-Kanon",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "series-marvel-101-2015",
+      "title": "Marvel 101",
+      "year": 2015,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 253,
+      "notes": "Sekundärquellenzählung 2015–2019; nicht vollständig primär verifiziert.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-s-guardians-of-the-galaxy-2015",
+      "title": "Marvel’s Guardians of the Galaxy",
+      "year": 2015,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 77,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-powers-2015",
+      "title": "Powers",
+      "year": 2015,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 20,
+      "provenance": "Icon Comics",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-whih-newsfront-2015",
+      "title": "WHIH Newsfront",
+      "year": 2015,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 10,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-wolverine-versus-sabretooth-reborn-2015",
+      "title": "Wolverine Versus Sabretooth: Reborn",
+      "year": 2015,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 4,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-academy-2016",
+      "title": "Agents of S.H.I.E.L.D.: Academy",
+      "year": 2016,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 5,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-slingshot-2016",
+      "title": "Agents of S.H.I.E.L.D.: Slingshot",
+      "year": 2016,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-ask-marvel-2016",
+      "title": "Ask Marvel",
+      "year": 2016,
+      "format": "Digital Q&A",
+      "seasons": null,
+      "episodes": 50,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-earth-s-mightiest-show-2016",
+      "title": "Earth’s Mightiest Show",
+      "year": 2016,
+      "format": "Digital talk / variety",
+      "seasons": null,
+      "episodes": 309,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-every-captain-america-ever-2016",
+      "title": "Every Captain America Ever",
+      "year": 2016,
+      "format": "Digital editorial shorts",
+      "seasons": null,
+      "episodes": 5,
+      "notes": "Fuenf Teile, 2016.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-every-suit-ever-2016",
+      "title": "Every Suit Ever",
+      "year": 2016,
+      "format": "Digital editorial shorts",
+      "seasons": null,
+      "episodes": 5,
+      "notes": "Fuenf Teile, 2016.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-legion-2016",
+      "title": "Legion",
+      "year": 2016,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 27,
+      "canon": "Marvel-Multiversum",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-luke-cage-2016",
+      "title": "Luke Cage",
+      "year": 2016,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 26,
+      "canon": "MCU-Kanon",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": "series-marvel-becoming-2016",
+      "title": "Marvel Becoming",
+      "year": 2016,
+      "format": "Digital / Cosplay",
+      "seasons": null,
+      "episodes": 65,
+      "notes": "Offizielles Archiv führt aktuell 71 Inhalte insgesamt; 65 für 2016–2019.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-funko-shorts-2016",
+      "title": "Marvel Funko Shorts",
+      "year": 2016,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 16,
+      "notes": "16 reguläre Shorts 2016–2018; zusätzliche Veröffentlichungen 2020, 2022, 2024 und 2025 gehören zur selben Reihe. Exakte Zusatzanzahl noch offen.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-gaming-let-s-play-2016",
+      "title": "Marvel Gaming: Let’s Play",
+      "year": 2016,
+      "format": "Digital gaming",
+      "seasons": null,
+      "episodes": 57,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-live-2016",
+      "title": "Marvel Live",
+      "year": 2016,
+      "format": "Livestream / event coverage",
+      "seasons": null,
+      "episodes": 661,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-minute-2016",
+      "title": "Marvel Minute",
+      "year": 2016,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 156,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-quickdraw-2016",
+      "title": "Marvel Quickdraw",
+      "year": 2016,
+      "format": "Digital art series",
+      "seasons": null,
+      "episodes": 72,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-tl-dr-2016",
+      "title": "Marvel TL;DR",
+      "year": 2016,
+      "format": "Digital animation",
+      "seasons": null,
+      "episodes": 35,
+      "notes": "TheTVDB lists 37; two unassigned entries excluded.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-top-10-2016",
+      "title": "Marvel Top 10",
+      "year": 2016,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 90,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-video-comics-ultimate-comics-2016",
+      "title": "Marvel Video Comics / Ultimate Comics",
+      "year": 2016,
+      "format": "Motion comics / digital comics",
+      "seasons": null,
+      "episodes": 12,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-thwip-the-big-marvel-show-2016",
+      "title": "THWIP! The Big Marvel Show",
+      "year": 2016,
+      "format": "Digital talk / variety",
+      "seasons": null,
+      "episodes": 81,
+      "notes": "Episodenzahl aus Produktionscredits; vorläufiger Quellenhinweis.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-declassified-2017",
+      "title": "Agents of S.H.I.E.L.D.: Declassified",
+      "year": 2017,
+      "format": "Web companion",
+      "seasons": null,
+      "episodes": 23,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-ant-man-2017",
+      "title": "Ant-Man",
+      "year": 2017,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-big-hero-6-the-series-2017",
+      "title": "Big Hero 6: The Series",
+      "year": 2017,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 56,
+      "provenance": "Disney-Adaption auf Grundlage von Marvel-Comicfiguren.",
+      "notes": "Zusätzlich 24 Kurzepisoden 2018–2019; gesondert als Kurzformate vermerkt. Disney-Adaption auf Grundlage der Marvel-Comicvorlage; eigenständiges Big-Hero-6-Universum.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-cloak-dagger-2017",
+      "title": "Cloak & Dagger",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 20,
+      "canon": "Ungeklärt",
+      "continuityStatus": "Ungeklärt",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "series-cosplay-in-a-cab-2017",
+      "title": "Cosplay in a Cab",
+      "year": 2017,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 5,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-edge-of-venomverse-2017",
+      "title": "Edge of Venomverse",
+      "year": 2017,
+      "format": "Digital animated shorts",
+      "seasons": null,
+      "episodes": 10,
+      "notes": "Fünf narrative Hauptteile plus fünf ergänzende Archivvideos.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-inhumans-2017",
+      "title": "Inhumans",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 8,
+      "canon": "Ungeklärt",
+      "continuityStatus": "Ungeklärt",
+      "area": "MCU-Serien"
+    },
+    {
+      "id": "series-iron-fist-2017",
+      "title": "Iron Fist",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 23,
+      "canon": "MCU-Kanon",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        10
+      ]
+    },
+    {
+      "id": "series-marvel-future-avengers-2017",
+      "title": "Marvel Future Avengers",
+      "year": 2017,
+      "format": "Anime",
+      "seasons": 2,
+      "episodes": 39,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-super-hero-adventures-2017",
+      "title": "Marvel Super Hero Adventures",
+      "year": 2017,
+      "format": "Short-form animation",
+      "seasons": 4,
+      "episodes": 56,
+      "notes": "40 reguläre Episoden und 16 Specials; 2010er-Anteil: 30 reguläre Episoden und 15 Specials.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-s-playback-2017",
+      "title": "Marvel’s Playback",
+      "year": 2017,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 3,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-s-spider-man-2017",
+      "title": "Marvel’s Spider-Man",
+      "year": 2017,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 58,
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-s-spider-man-origin-shorts-2017",
+      "title": "Marvel’s Spider-Man Origin Shorts",
+      "year": 2017,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "notes": "Eigenständige Origin-Shorts; nicht mit der Hauptserie zusammenzählen.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-rocket-groot-2017",
+      "title": "Rocket & Groot",
+      "year": 2017,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 12,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-runaways-2017",
+      "title": "Runaways",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 3,
+      "episodes": 33,
+      "canon": "Ungeklärt",
+      "continuityStatus": "Ungeklärt",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        10,
+        13,
+        10
+      ]
+    },
+    {
+      "id": "series-the-defenders-2017",
+      "title": "The Defenders",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 8,
+      "canon": "MCU-Kanon",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        8
+      ]
+    },
+    {
+      "id": "series-the-gifted-2017",
+      "title": "The Gifted",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 29,
+      "canon": "Marvel-Multiversum",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-punisher-2017",
+      "title": "The Punisher",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 26,
+      "canon": "MCU-Kanon",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": "series-big-hero-6-the-shorts-2018",
+      "title": "Big Hero 6: The Shorts",
+      "year": 2018,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 24,
+      "notes": "24 zusaetzliche Kurzepisoden 2018–2019: Baymax and… (6), Baymax Dreams (3 in 2018), Big Chibi 6: The Shorts (12), Baymax & Mochi (3).",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-eat-the-universe-2018",
+      "title": "Eat the Universe",
+      "year": 2018,
+      "format": "Digital cooking",
+      "seasons": null,
+      "episodes": 51,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-forging-marvel-s-s-h-i-e-l-d-2018",
+      "title": "Forging Marvel’s S.H.I.E.L.D.",
+      "year": 2018,
+      "format": "Behind-the-scenes web series",
+      "seasons": null,
+      "episodes": 5,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-kamala-khanfidential-2018",
+      "title": "Kamala Khanfidential",
+      "year": 2018,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 3,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-by-the-numbers-2018",
+      "title": "Marvel By The Numbers",
+      "year": 2018,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 7,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-make-me-a-hero-2018",
+      "title": "Marvel Make Me A Hero",
+      "year": 2018,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 86,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-initiation-2018",
+      "title": "Marvel Rising: Initiation",
+      "year": 2018,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "canon": "Marvel-Multiversum",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-secret-warriors-2018",
+      "title": "Marvel Rising: Secret Warriors",
+      "year": 2018,
+      "format": "Animated special film",
+      "seasons": null,
+      "episodes": 1,
+      "notes": "Eigenständiger Film, nicht als Episodenserie gezählt.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-ultimate-comics-2018",
+      "title": "Marvel Rising: Ultimate Comics",
+      "year": 2018,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "canon": "Marvel-Multiversum",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-young-storytellers-2018",
+      "title": "Marvel Rising: Young Storytellers",
+      "year": 2018,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 7,
+      "canon": "Marvel-Multiversum",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-video-comics-ultimate-comics-2018",
+      "title": "Marvel Video Comics / Ultimate Comics",
+      "year": 2018,
+      "format": "Motion comics / digital comics",
+      "seasons": null,
+      "episodes": 12,
+      "notes": "Vier Video-Comics 2016 und acht War of the Realms / Absolute Carnage Teile 2019 zusammengefasst.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-s-playback-2018",
+      "title": "Marvel’s Playback",
+      "year": 2018,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 3,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spider-geddon-2018",
+      "title": "Spider-Geddon",
+      "year": 2018,
+      "format": "Motion comic",
+      "seasons": null,
+      "episodes": 3,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-today-in-marvel-history-2018",
+      "title": "Today in Marvel History",
+      "year": 2018,
+      "format": "Animated digital editorial shorts",
+      "seasons": 2,
+      "episodes": 34,
+      "notes": "24 Beiträge in Staffel 1 (2018–2019) und 10 Beiträge in Staffel 2 (2025).",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
+    },
+    {
+      "id": "series-marvel-rising-battle-of-the-bands-2019",
+      "title": "Marvel Rising: Battle of the Bands",
+      "year": 2019,
+      "format": "Animated special",
+      "seasons": null,
+      "episodes": 1,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-chasing-ghosts-2019",
+      "title": "Marvel Rising: Chasing Ghosts",
+      "year": 2019,
+      "format": "Animated special",
+      "seasons": null,
+      "episodes": 1,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-heart-of-iron-2019",
+      "title": "Marvel Rising: Heart of Iron",
+      "year": 2019,
+      "format": "Animated special",
+      "seasons": null,
+      "episodes": 1,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-operation-shuri-2019",
+      "title": "Marvel Rising: Operation Shuri",
+      "year": 2019,
+      "format": "Animated special",
+      "seasons": null,
+      "episodes": 1,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-playing-with-fire-2019",
+      "title": "Marvel Rising: Playing with Fire",
+      "year": 2019,
+      "format": "Animated special",
+      "seasons": null,
+      "episodes": 1,
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-ultimate-comics-2019",
+      "title": "Marvel Rising: Ultimate Comics",
+      "year": 2019,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "canon": "Marvel-Multiversum",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-rising-young-storytellers-2019",
+      "title": "Marvel Rising: Young Storytellers",
+      "year": 2019,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 7,
+      "canon": "Marvel-Multiversum",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-s-hero-project-2019",
+      "title": "Marvel’s Hero Project",
+      "year": 2019,
+      "format": "Documentary series",
+      "seasons": 1,
+      "episodes": 20,
+      "notes": "2019–2020; 20 Episoden insgesamt, Arbeitsaufteilung: 8 in 2019 und 12 in 2020.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-daily-bugle-2019",
+      "title": "The Daily Bugle",
+      "year": 2019,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 6,
+      "notes": "2019: sechs reguläre Kurzvideos; zwei Promo-Uploads nicht mitgezählt.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-baymax-dreams-2020",
+      "title": "Baymax Dreams",
+      "year": 2020,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 3,
+      "notes": "Drei zusätzliche Kurzepisoden 2020/2021; getrennt von Baymax! und der Hauptserie.",
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-chibi-tiny-tales-2020",
+      "title": "Chibi Tiny Tales",
+      "year": 2020,
+      "format": "Disney-Anthologie – Marvel-Crossover-Kurzfolgen",
+      "seasons": null,
+      "episodes": 6,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Keine eigenständige Marvel-Serie: sechs Folgen mit Moon Girl und Devil Dinosaur sind Gastauftritte in einer Disney-weiten Anthologie; Gesamtserie umfasst zahlreiche Nicht-Marvel-Kurzfolgen."
+    },
+    {
+      "id": "series-helstrom-2020",
+      "title": "Helstrom",
+      "year": 2020,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 10,
+      "canon": "Ungeklärt",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Marvel Television/Hulu-Serie, eigenständige Kontinuität; keine MCU-Kanon-Serie."
+    },
+    {
+      "id": "series-lego-marvel-avengers-climate-conundrum-2020",
+      "title": "LEGO Marvel Avengers: Climate Conundrum",
+      "year": 2020,
+      "format": "LEGO animation",
+      "seasons": null,
+      "episodes": 4,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-battleworld-2020",
+      "title": "Marvel Battleworld",
+      "year": 2020,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 12,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-bend-and-flex-2020",
+      "title": "Marvel Bend and Flex",
+      "year": 2020,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 17,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "17 Kurzepisoden; Werbe-Kurzserie zur Hasbro-Figurenreihe."
+    },
+    {
+      "id": "series-marvel-s-616-2020",
+      "title": "Marvel's 616",
+      "year": 2020,
+      "format": "Documentary series",
+      "seasons": 1,
+      "episodes": 8,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-venom-files-2020",
+      "title": "Venom Files",
+      "year": 2020,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 9,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Neun Charakter-Kurzepisoden zur Maximum-Venom-Kampagne."
+    },
+    {
+      "id": "series-avengers-mech-strike-2021",
+      "title": "Avengers: Mech Strike",
+      "year": 2021,
+      "format": "Motion comic / animated shorts",
+      "seasons": 3,
+      "episodes": 68,
+      "notes": "68 Folgen insgesamt (2021–2023) über mehrere Segmentreihen; die fünf Mech Files sind nur ein Unterabschnitt.",
+      "verification": "2020er-Arbeitsbestand",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
+    },
+    {
+      "id": "series-deadpool-and-korg-react-2021",
+      "title": "Deadpool and Korg React",
+      "year": 2021,
+      "format": "Promotional short",
+      "seasons": null,
+      "episodes": 1,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-hawkeye-2021",
+      "title": "Hawkeye",
+      "year": 2021,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 6,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
+    },
+    {
+      "id": "series-hit-monkey-2021",
+      "title": "Hit-Monkey",
+      "year": 2021,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 20,
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-loki-2021",
+      "title": "Loki",
+      "year": 2021,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 12,
+      "canon": "MCU-Multiversum",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "series-m-o-d-o-k-2021",
+      "title": "M.O.D.O.K.",
+      "year": 2021,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 10,
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-realm-of-champions-realm-on-the-march-2021",
+      "title": "Marvel Realm of Champions: Realm on the March",
+      "year": 2021,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 8,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Acht Webepisoden als Tie-in zum Mobile Game."
+    },
+    {
+      "id": "series-marvel-studios-assembled-2021",
+      "title": "Marvel Studios: Assembled",
+      "year": 2021,
+      "format": "Documentary companion",
+      "seasons": null,
+      "episodes": 23,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-studios-legends-2021",
+      "title": "Marvel Studios: Legends",
+      "year": 2021,
+      "format": "Documentary companion",
+      "seasons": null,
+      "episodes": 49,
+      "notes": "Archiv-Gesamtstand bis 2025; 26 + 21 + 2 Beiträge.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-meet-spidey-and-his-amazing-friends-2021",
+      "title": "Meet Spidey and His Amazing Friends",
+      "year": 2021,
+      "format": "Animated short series",
+      "seasons": 2,
+      "episodes": 17,
+      "notes": "17 Einführungskurzfolgen: 11 in 2021 und 6 in 2022; getrennt von der Hauptserie Spidey and His Amazing Friends.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
+      "id": "series-spidey-and-his-amazing-friends-2021",
+      "title": "Spidey and His Amazing Friends",
+      "year": 2021,
+      "format": "Animation",
+      "seasons": 5,
+      "episodes": 114,
+      "notes": "Bis 5. Dezember 2026: 25 + 29 + 30 + 19 + 11 reguläre 24-Minuten-Pakete = 114. Diese enthalten 228 einzelne Kurzsegmente. DisneyNOW listet Staffel 5 bis Episode 11; Specials separat.",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-daily-bugle-no-way-home-2021",
+      "title": "The Daily Bugle - No Way Home",
+      "year": 2021,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 13,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-falcon-and-the-winter-soldier-2021",
+      "title": "The Falcon and the Winter Soldier",
+      "year": 2021,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 6,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
+    },
+    {
+      "id": "series-wandavision-2021",
+      "title": "WandaVision",
+      "year": 2021,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 9,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        9
+      ]
+    },
+    {
+      "id": "series-what-if-2021",
+      "title": "What If…?",
+      "year": 2021,
+      "format": "Animation",
+      "seasons": 3,
+      "episodes": 26,
+      "canon": "Marvel-Multiversum",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "MCU-Serien"
+    },
+    {
+      "id": "series-baymax-2022",
+      "title": "Baymax!",
+      "year": 2022,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 6,
+      "provenance": "Disney-Eigenproduktion auf Grundlage der Marvel-Comicvorlage; Big Hero 6-Universum.",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "notes": "Disney-Eigenproduktion auf Grundlage der Marvel-Comicvorlage; Big Hero 6-Universum. Disney-Adaption auf Grundlage der Marvel-Comicvorlage; eigenständiges Big-Hero-6-Universum.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-i-am-groot-2022",
+      "title": "I Am Groot",
+      "year": 2022,
+      "format": "Animated shorts",
+      "seasons": 2,
+      "episodes": 10,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-s-midnight-suns-prequel-shorts-2022",
+      "title": "Marvel's Midnight Suns: Prequel Shorts",
+      "year": 2022,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 5,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-moon-knight-2022",
+      "title": "Moon Knight",
+      "year": 2022,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 6,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
+    },
+    {
+      "id": "series-ms-marvel-2022",
+      "title": "Ms. Marvel",
+      "year": 2022,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 6,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
+    },
+    {
+      "id": "series-she-hulk-attorney-at-law-2022",
+      "title": "She-Hulk: Attorney at Law",
+      "year": 2022,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 9,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        9
+      ]
+    },
+    {
+      "id": "series-the-daily-bugle-morbius-2022",
+      "title": "The Daily Bugle - Morbius",
+      "year": 2022,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 4,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-daily-bugle-no-way-home-part-2-2022",
+      "title": "The Daily Bugle - No Way Home Part 2",
+      "year": 2022,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 6,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-the-untold-tales-of-the-eternals-2022",
+      "title": "The Untold Tales of the Eternals",
+      "year": 2022,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 16,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Gesamtformat mit zwei Segmenten: Meet the Eternals und The Untold Tales of the Eternals; sechs Story-Kurzfolgen plus zehn Charakterporträts."
+    },
+    {
+      "id": "series-avengers-click-2023",
+      "title": "Avengers: Click!",
+      "year": 2023,
+      "format": "Marvel HQ animated short series",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Marvel-HQ-Kurzformat mit mehreren Veröffentlichungsphasen; 2024 sind drei kurze Spider-Man-/Miles-/Ghost-Spider-Clips nachweisbar. Die vollständige Gesamtzahl über alle Phasen ist nicht gesichert; nicht in verifizierte Summen einrechnen."
+    },
+    {
+      "id": "series-avengers-stunt-squad-2023",
+      "title": "Avengers: Stunt Squad",
+      "year": 2023,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 5,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Fuenfteilige Motion-Comic-Miniserie; alle fuenf Episoden bestaetigt."
+    },
+    {
+      "id": "series-it-s-jeff-the-avengers-2023",
+      "title": "It’s Jeff & the Avengers",
+      "year": 2023,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 9,
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Neun Webepisoden (2023–2024); Marvel HQ."
+    },
+    {
+      "id": "series-kang-vs-the-avengers-2023",
+      "title": "Kang vs. The Avengers",
+      "year": 2023,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 15,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "15 Webepisoden; Marvel HQ."
+    },
+    {
+      "id": "series-marvel-lucha-libre-edition-the-origin-of-the-mask-2023",
+      "title": "Marvel Lucha Libre Edition: The Origin of the Mask",
+      "year": 2023,
+      "format": "Documentary mockumentary series",
+      "seasons": 1,
+      "episodes": 5,
+      "notes": "Fünfteilige spanischsprachige Disney+ Originalserie über ein Wrestling-Turnier mit Marvel-inspirierten Figuren; Premiere in Lateinamerika 2023.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
+      "id": "series-moon-girl-and-devil-dinosaur-2023",
+      "title": "Moon Girl and Devil Dinosaur",
+      "year": 2023,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 40,
+      "notes": "40 reguläre Episoden und neun Specials; acht Moon Girl's Lab-Musik-Kurzepisoden (2024) separat aufgeführt.",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-mpower-2023",
+      "title": "MPower",
+      "year": 2023,
+      "format": "Documentary series",
+      "seasons": 1,
+      "episodes": 4,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-secret-invasion-2023",
+      "title": "Secret Invasion",
+      "year": 2023,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 6,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
+    },
+    {
+      "id": "series-voices-rising-the-music-of-wakanda-forever-2023",
+      "title": "Voices Rising: The Music of Wakanda Forever",
+      "year": 2023,
+      "format": "Documentary series",
+      "seasons": 1,
+      "episodes": 3,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-agatha-all-along-2024",
+      "title": "Agatha All Along",
+      "year": 2024,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 9,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        9
+      ]
+    },
+    {
+      "id": "series-echo-2024",
+      "title": "Echo",
+      "year": 2024,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 5,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        5
+      ]
+    },
+    {
+      "id": "series-groot-suits-up-as-the-avengers-2024",
+      "title": "Groot Suits Up as the Avengers!",
+      "year": 2024,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 5,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Fünf eigenständige Kurzepisoden; nicht in Marvel Super Heroes Assemble enthalten.",
+      "countedSeparately": false,
+      "parentTitle": "Marvel Super Heroes Assemble"
+    },
+    {
+      "id": "series-hot-wheels-marvel-racerverse-2024",
+      "title": "Hot Wheels: Marvel RacerVerse",
+      "year": 2024,
+      "format": "Licensed animated web shorts",
+      "seasons": null,
+      "episodes": 3,
+      "notes": "Drei animierte Kurzepisoden, produziert im Rahmen der Hot Wheels RacerVerse-Markenkooperation.",
+      "verification": "2020er-Arbeitsbestand",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
+    },
+    {
+      "id": "series-marvel-presents-the-world-s-greatest-book-club-with-paul-scheer-2024",
+      "title": "Marvel Presents: The World's Greatest Book Club with Paul Scheer",
+      "year": 2024,
+      "format": "Digital talk series",
+      "seasons": null,
+      "episodes": 7,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-marvel-super-heroes-assemble-2024",
+      "title": "Marvel Super Heroes Assemble",
+      "year": 2024,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Sechs Episoden; eigenständige Reihe. Groot Suits Up as the Avengers! ist ein separates fünfteiliges Kurzformat.",
+      "countedSeparately": true
+    },
+    {
+      "id": "series-moon-girl-s-lab-2024",
+      "title": "Moon Girl's Lab",
+      "year": 2024,
+      "format": "Animated music shorts",
+      "seasons": null,
+      "episodes": 8,
+      "notes": "Acht Musik-Kurzepisoden, 2024; Spin-off-Kurzformat zu Moon Girl and Devil Dinosaur.",
+      "verification": "2020er-Arbeitsbestand",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
+    },
+    {
+      "id": "series-play-doh-marvel-doh-ified-action-2024",
+      "title": "Play-Doh Marvel: DOH-ified Action",
+      "year": 2024,
+      "format": "Licensed stop-motion / CGI shorts",
+      "seasons": null,
+      "episodes": 8,
+      "notes": "Hasbro bestätigte acht narrative Episoden; Start 4. Oktober 2024.",
+      "verification": "2020er-Arbeitsbestand",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
+    },
+    {
+      "id": "series-x-men-97-2024",
+      "title": "X-Men ’97",
+      "year": 2024,
+      "format": "Animation",
+      "seasons": 2,
+      "episodes": 19,
+      "canon": "Marvel-Multiversum",
+      "notes": "Staffel 1: 10; Staffel 2: 9 (2026).",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-daredevil-born-again-2025",
+      "title": "Daredevil: Born Again",
+      "year": 2025,
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 17,
+      "canon": "MCU-Kanon",
+      "notes": "Staffel 1: 9; Staffel 2: 8 (2026).",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien"
+    },
+    {
+      "id": "series-eyes-of-wakanda-2025",
+      "title": "Eyes of Wakanda",
+      "year": 2025,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 4,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        4
+      ]
+    },
+    {
+      "id": "series-holiday-heroes-2025",
+      "title": "Holiday Heroes",
+      "year": 2025,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-ironheart-2025",
+      "title": "Ironheart",
+      "year": 2025,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 6,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
+    },
+    {
+      "id": "series-lego-marvel-avengers-strange-tails-2025",
+      "title": "LEGO Marvel Avengers: Strange Tails",
+      "year": 2025,
+      "format": "Animated LEGO series",
+      "seasons": 1,
+      "episodes": 2,
+      "notes": "Zweiteilige animierte Disney+ Miniserie, veröffentlicht am 14. November 2025.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
+      "id": "series-marvel-super-heroes-vs-villains-2025",
+      "title": "Marvel Super Heroes vs. Villains",
+      "year": 2025,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 12,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "12 reguläre Webepisoden; zusätzlich zwei Specials (A Merry Marvel Christmas Carol; Avengers Assemble: Loki's Revenge!), getrennt zählen."
+    },
+    {
+      "id": "series-marvel-zombies-2025",
+      "title": "Marvel Zombies",
+      "year": 2025,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 4,
+      "canon": "MCU-Multiversum",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "notes": "Staffel 1: 4 Episoden (2025); weitere angekündigte Fortsetzungen noch separat zu prüfen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        4
+      ]
+    },
+    {
+      "id": "series-meet-iron-man-and-his-awesome-friends-2025",
+      "title": "Meet Iron Man and His Awesome Friends",
+      "year": 2025,
+      "format": "Animation",
+      "seasons": null,
+      "episodes": 37,
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "DisneyNOW führt 37 reguläre 24-Minuten-Episoden; darin 74 kürzere Story-Segmente. Zusätzlich zehn Einführungsshorts 2025, separat behandeln; Crossover-Special nicht in 37 eingerechnet."
+    },
+    {
+      "id": "series-meet-the-fantastic-four-2025",
+      "title": "Meet the Fantastic Four",
+      "year": 2025,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 10,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-your-friendly-neighborhood-spider-man-2025",
+      "title": "Your Friendly Neighborhood Spider-Man",
+      "year": 2025,
+      "format": "Animation",
+      "seasons": 1,
+      "episodes": 10,
+      "canon": "Marvel-Multiversum",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "notes": "Staffel 1: 10 Episoden (2025); weitere Staffeln angekündigt, noch nicht als veröffentlicht zählen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-fantastic-four-adventures-with-h-e-r-b-i-e-2026",
+      "title": "Fantastic Four: Adventures with H.E.R.B.I.E.",
+      "year": 2026,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 4,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Vier Episoden laut Serienübersicht; frühere Fünferzählung nicht bestätigt."
+    },
+    {
+      "id": "series-jeff-his-super-hero-friends-2026",
+      "title": "Jeff & His Super Hero Friends",
+      "year": 2026,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 6,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "notes": "Sechs Episoden; von Wild Comet Media für Marvel HQ produziert, auf Disney+."
+    },
+    {
+      "id": "series-marvel-challengers-2026",
+      "title": "Marvel Challengers",
+      "year": 2026,
+      "format": "Marvel HQ interactive short-form challenge videos",
+      "seasons": null,
+      "episodes": null,
+      "notes": "Interaktive Challenge-/Spielclips auf Marvel HQ; eigenständige fortlaufende Reihe, aber keine verlässliche Episodenzählung.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
+      "id": "series-marvel-podcast-superpower-hour-2026",
+      "title": "Marvel Podcast: Superpower Hour",
+      "year": 2026,
+      "format": "Marvel HQ short-form interview/podcast clips",
+      "seasons": null,
+      "episodes": null,
+      "notes": "Regelmäßiges Kurzformat auf Marvel HQ; keine vollständige, nummerierte Episodenliste. Einzelclips nicht ohne gesicherte Playlist zählen.",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt",
+      "verification": "2020er-Arbeitsbestand"
+    },
+    {
+      "id": "series-spider-noir-2026",
+      "title": "Spider-Noir",
+      "year": 2026,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 8,
+      "canon": "Marvel-Multiversum",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "Marvel-Multiversum",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-spidey-and-the-avengers-halloween-team-up-2026",
+      "title": "Spidey and the Avengers: Halloween Team-Up!",
+      "year": 2026,
+      "format": "Animated special",
+      "seasons": null,
+      "episodes": 1,
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien"
+    },
+    {
+      "id": "series-visionquest-2026",
+      "title": "VisionQuest",
+      "year": 2026,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 8,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien"
+    },
+    {
+      "id": "series-wonder-man-2026",
+      "title": "Wonder Man",
+      "year": 2026,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 8,
+      "canon": "MCU-Kanon",
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "continuityStatus": "MCU-Kanon",
+      "area": "MCU-Serien"
+    }
+  ],
+  "collections": [
+    {
+      "id": "mcu-one-shots-short-films",
+      "title": "Marvel One-Shots and MCU short films",
+      "area": "MCU-Serien",
+      "dataFile": "data/mcu-one-shots-and-shorts.json",
+      "entryCount": 9,
+      "notes": "Show as standalone short films in the series view; keep separate from Special Presentations."
+    }
+  ],
+  "auditSummary": {
+    "approvedDecades": [
+      "1966-1979",
+      "1980-1989",
+      "1990-1999",
+      "2000-2009",
+      "2010-2019",
+      "2020-2029"
+    ],
+    "provisionalDecade": null,
+    "counts": {
+      "pre2010": 45,
+      "decade2010": 95,
+      "decade2020": 68,
+      "total": 208
+    },
+    "openItems": [
+      "Avengers: Click!: complete count across all release phases is not verified; three 2024 shorts confirmed.",
+      "Marvel HQ 2026 short formats (Superpower Hour and Marvel Challengers): exact episode/video totals remain open; retained as channel formats without fabricated counts.",
+      "Marvel Funko Shorts: exact count of later 2020, 2022, 2024 and 2025 additions remains open.",
+      "Marvel Super Heroes: What The--?!: new revival episodes from 2023 onward are part of the original series; exact cumulative post-revival count remains open."
+    ],
+    "implementationTasks": [
+      "Add the missing poster for The Punisher: One Last Kill.",
+      "Create or assign poster files for the remaining series.",
+      "Build and integrate the series view with independent progress storage."
+    ]
+  }
+}
