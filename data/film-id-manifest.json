@@ -703,6 +703,16 @@
       "title": "Avengers: Secret Wars",
       "group": "MCU · Phase 6 · Multiverse Saga",
       "poster": "posters/film-avengers-secret-wars.jpg"
+    },
+    {
+      "legacyId": "108",
+      "id": "film-punisher-one-last-kill-2026",
+      "title": "The Punisher: One Last Kill",
+      "group": "MCU · Special Presentation",
+      "poster": "posters/film-punisher-one-last-kill-2026.jpg",
+      "year": 2026,
+      "format": "MCU Special Presentation",
+      "runtimeMinutes": 50
     }
   ]
 }
