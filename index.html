@@ -47,7 +47,7 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-season-poster{flex:0 0 112px;width:112px;height:158px;min-height:158px;border-radius:9px;background:linear-gradient(155deg,#3b1a20,#17191e 70%);border:1px solid #454047;display:flex;align-items:end;padding:9px;scroll-snap-align:start;position:relative;overflow:hidden}
 .series-season-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .series-season-poster:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#000c)}
-.series-season-poster span{position:relative;z-index:1;font-size:12px;font-weight:700;text-shadow:0 1px 4px #000}
+.series-season-poster span{position:relative;z-index:1;font-size:12px;font-weight:700;text-shadow:0 1px 4px #000}.series-art-status{display:inline-block;margin-top:5px;font-size:10px;color:#e8c77d;border:1px solid #80683c;border-radius:6px;padding:2px 6px}.series-season-poster.unverified{border:1px dashed #b58b45}.series-season-poster.unverified span:after{content:" · ungeprüft";font-size:9px;color:#f0d18a}
 .series-season-list{display:grid;gap:7px}
 .series-season-row{width:100%;display:flex;align-items:center;gap:10px;text-align:left;background:#202228;border:1px solid #383b43;border-radius:9px;padding:10px;color:#f5f5f6;cursor:pointer}
 .series-season-row>span:first-child{font-size:13px;font-weight:700;flex:1}
@@ -761,7 +761,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   const meta=[e.year,e.format,e.seasons>0?(e.seasons+" Staffeln"):null,hasEpisodes?(e.episodes+" Folgen"):null,e.continuityStatus].filter(Boolean).join(" · ");
   const artwork=e.poster||e.pilotPoster;
   const art=artwork?'<img src="'+esc(artwork)+'" alt="" loading="lazy">':'<span>'+esc(e.title.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase())+'</span>';
-  let note=e.notes||"";
+  let note=e.notes||"";\n  if(e.posterStatus==="unverified")note+=(note?" ":"")+"Bildzuordnung nicht nachgewiesen – Motiv bitte als vorläufig betrachten.";\n  if(e.posterStatus==="placeholder")note+=(note?" ":"")+"Kein passendes Serienmotiv gefunden; bewusst markierter Text-Platzhalter.";
   if(hasEpisodes&&e.seasons>1&&!validBreakdown(e))note+=(note?" ":"")+"Die Datenbasis enthält die Gesamtzahl der Folgen, aber keine verifizierte Folgenverteilung je Staffel. Deshalb werden die Folgen neutral fortlaufend angezeigt und keiner Staffel zugeordnet.";
   if(e.seasons===0&&e.pilotFilm)note+=(note?" ":"")+"Pilotfilm – als Teil der Serienübersicht geführt.";
   let seasonPosters="",seasonRows="";
@@ -770,7 +770,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
    e.seasonBreakdown.forEach((count,si)=>{
     const no=si+1,doneCount=Array.from({length:count},(_,i)=>isDone(episodeId(e.id,offset+i+1))).filter(Boolean).length;
     const sp={complete:doneCount,total:count},panel="season-"+e.id+"-"+no;
-    seasonPosters+='<div class="series-season-poster">'+(artwork?'<img src="'+esc(artwork)+'" alt="" loading="lazy">':"")+'<span>Staffel '+no+'</span></div>';
+    seasonPosters+='<div class="series-season-poster '+(e.seasonPosterStatus==='unverified'?'unverified':'')+'">'+((e.seasonPosters&&e.seasonPosters[si])?'<img src="'+esc(e.seasonPosters[si])+'" alt="" loading="lazy">':(artwork?'<img src="'+esc(artwork)+'" alt="" loading="lazy">':""))+'<span>Staffel '+no+'</span></div>';
     seasonRows+='<div class="series-season-group"><button class="series-season-row" type="button" aria-expanded="false" aria-controls="'+esc(panel)+'" data-season-open="'+esc(e.id)+'" data-season-no="'+no+'"><span>Staffel '+no+'</span>'+barHtml(sp)+'<span class="series-season-stat">'+doneCount+' / '+count+'</span></button><div class="series-season-panel" id="'+esc(panel)+'" hidden>'+episodeMarkup(e,offset+1,count,no)+'</div></div>';
     offset+=count;
    });
