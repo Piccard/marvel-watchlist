@@ -29,7 +29,48 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-progress{height:6px;background:#35383f;border-radius:9px;overflow:hidden;margin-top:8px}
 .series-progress>span{display:block;height:100%;background:linear-gradient(90deg,#159b46,#54ed83)}
 .series-actions{display:flex;gap:8px;align-items:center;padding:0 12px 12px}
-.series-check{accent-color:#32d36b;width:19px;height:19px;flex:0 0 auto}
+.series-check,.check{appearance:none;width:22px;height:22px;border:2px solid #737780;border-radius:50%;margin:0;flex:0 0 auto;display:grid;place-items:center;background:transparent}
+.series-check:checked,.check:checked{background:var(--green);border-color:var(--green)}
+.series-check:checked:after{content:"✓";font-size:15px;color:#07140b;font-weight:900}
+.series-area{border:1px solid #303238;border-radius:15px;padding:12px;margin:22px 0}
+.series-area>h2{font-size:20px;margin:0}
+.series-area-toggle,.series-group-toggle{width:100%;display:flex;flex-direction:column;gap:7px;text-align:left;border:0;background:transparent;color:#f5f5f6;padding:0;cursor:pointer;font:inherit}
+.series-area-toggle h2,.series-group-toggle h3{margin:0;font-size:inherit}
+.series-area-content[hidden],.series-group-content[hidden]{display:none}
+.series-area-stat,.series-group-stat{font-size:12px;color:#aeb1b9}
+.series-subgroup{border-top:1px solid #34373e;padding-top:12px;margin-top:14px}
+.series-subgroup h3{font-size:15px}
+.series-season-posters{display:flex;gap:10px;overflow-x:auto;padding:3px 1px 12px;scroll-snap-type:x mandatory}
+.series-season-poster{flex:0 0 112px;width:112px;height:158px;min-height:158px;border-radius:9px;background:linear-gradient(155deg,#3b1a20,#17191e 70%);border:1px solid #454047;display:flex;align-items:end;padding:9px;scroll-snap-align:start;position:relative;overflow:hidden}
+.series-season-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.series-season-poster:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#000c)}
+.series-season-poster span{position:relative;z-index:1;font-size:12px;font-weight:700;text-shadow:0 1px 4px #000}
+.series-season-list{display:grid;gap:7px}
+.series-season-row{width:100%;display:flex;align-items:center;gap:10px;text-align:left;background:#202228;border:1px solid #383b43;border-radius:9px;padding:10px;color:#f5f5f6;cursor:pointer}
+.series-season-row>span:first-child{font-size:13px;font-weight:700;flex:1}
+.series-season-row .series-progress{width:34%;margin:0}
+.series-season-row .series-season-stat{font-size:11px;color:#aeb1b9;white-space:nowrap}
+.series-season-panel{padding:9px 2px 4px}
+.series-season-group{margin:0}
+.series-episode-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:7px;max-height:420px;overflow:auto}
+.series-episode{display:flex;gap:8px;align-items:center;background:#202228;border-radius:8px;padding:7px;font-size:12px;min-width:0}
+.series-episode-number{font-variant-numeric:tabular-nums;color:#aeb1b9;min-width:22px}
+.series-episode label{overflow-wrap:anywhere;flex:1}
+.series-summary{background:#191b20;border:1px solid #303239;border-radius:14px;padding:14px;margin:18px 0 6px}
+.series-summary h3{font-size:15px;margin:0 0 12px}
+.series-summary-row{margin:10px 0}
+.series-summary-top{display:flex;justify-content:space-between;gap:8px;font-size:12px}
+.series-summary .series-progress{margin-top:5px}
+.series-card-head{display:block;padding:12px 12px 7px}
+.series-title{font-size:16px;font-weight:700;line-height:1.3}
+.series-main .series-meta{margin-top:5px}
+.series-card .series-season-posters{padding-left:12px;padding-right:12px}
+.series-card .series-season-list{padding:0 12px 12px}
+.series-card .series-note{padding:0 12px}
+.series-card .series-count-note{padding:0 12px 10px}
+.series-card .series-progress{height:7px}
+.series-area-toggle:focus-visible,.series-group-toggle:focus-visible,.series-season-row:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.series-group-content>.series-card{margin-top:9px}
 .series-toggle{flex:1;text-align:left;border:1px solid #42454d;background:#22252b;color:#f5f5f6;border-radius:9px;padding:9px 11px;font:600 12px system-ui}
 .series-detail{border-top:1px solid #34373e;padding:12px}
 .series-note{font-size:12px;color:#c0c2c8;line-height:1.5;margin:0 0 10px}
@@ -601,6 +642,10 @@ const [p0c,p0t,p0p]=progress(phase0Entries);
 phase0.innerHTML='<h2>MCU · Phase 0 · Referenzfilme</h2><div class="barline"><div class="bar" style="width:'+p0p+'%"></div></div><div class="stat">'+p0c+' von '+p0t+' Filmen gesehen · '+p0p+'%</div><div class="phase0-content"></div>';
 if(phase0Collapsed)phase0.classList.add("collapsed");
 const phase0Toggle=phase0.querySelector(".barline");
+const phase0Heading=phase0.querySelector("h2");
+phase0Heading.style.cursor="pointer";phase0Heading.setAttribute("role","button");phase0Heading.setAttribute("tabindex","0");
+phase0Heading.addEventListener("click",()=>{flipPhase0()});
+phase0Heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flipPhase0()}});
 phase0Toggle.setAttribute("role","button");phase0Toggle.setAttribute("tabindex","0");
 phase0Toggle.setAttribute("aria-label","Phase 0 (Referenzfilme) ein- oder ausklappen");
 phase0Toggle.setAttribute("aria-expanded",String(!phase0Collapsed));
@@ -627,6 +672,8 @@ sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="w
 if(g.kind==="classics"){
  if(classicsCollapsed)sec.classList.add("collapsed");
  const toggle=sec.querySelector(".barline");
+ const heading=sec.querySelector("h2");heading.style.cursor="pointer";heading.setAttribute("role","button");heading.setAttribute("tabindex","0");
+ heading.addEventListener("click",flip);heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
  toggle.setAttribute("role","button");toggle.setAttribute("tabindex","0");
  toggle.setAttribute("aria-label","Marvel Classics ein- oder ausklappen");
  toggle.setAttribute("aria-expanded",String(!classicsCollapsed));
@@ -649,23 +696,43 @@ return sec;
 }
 render();if("serviceWorker" in navigator)window.addEventListener("load",async()=>{try{const reg=await navigator.serviceWorker.register("sw.js",{updateViaCache:"none"});await reg.update()}catch(e){console.warn("Service Worker update failed",e)}});
 
-/* Serienansicht Version 3.0 – eigener Fortschrittsspeicher */
+/* Serienansicht Version 3.1 – strukturierte Bereiche und einheitliches Layout */
 (()=>{
  const SERIES_KEY="marvel-watchlist-series-progress-v1";
  const filmTab=document.getElementById("films-tab"),seriesTab=document.getElementById("series-tab");
  const filmView=document.getElementById("app"),seriesView=document.getElementById("series-view");
  let seriesDone={},seriesData=null,shortData=null,activeView="films";
+ const areaCollapsed={"MCU-Serien":true,"Weitere Marvel-Serien":true};
+ const groupCollapsed={};
  try{seriesDone=JSON.parse(localStorage.getItem(SERIES_KEY)||"{}")||{}}catch(e){seriesDone={}}
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const isDone=id=>!!seriesDone[id];
  const save=()=>localStorage.setItem(SERIES_KEY,JSON.stringify(seriesDone));
  const episodeId=(id,n)=>id+"::episode::"+n;
+ const validBreakdown=e=>Array.isArray(e.seasonBreakdown)&&e.seasonBreakdown.length===e.seasons&&e.seasonBreakdown.reduce((a,b)=>a+b,0)===e.episodes;
  const getProgress=e=>{
   const n=Number.isInteger(e.episodes)&&e.episodes>0?e.episodes:0;
-  if(!n)return {done:isDone(e.id),total:1,complete:isDone(e.id)?1:0};
-  let c=0;for(let x=1;x<=n;x++)if(isDone(episodeId(e.id,x)))c++;
-  return {done:c===n,total:n,complete:c};
+  if(!n)return {complete:isDone(e.id)?1:0,total:1};
+  let complete=0;for(let x=1;x<=n;x++)if(isDone(episodeId(e.id,x)))complete++;
+  return {complete,total:n};
  };
+ const percent=p=>Math.round(p.complete/Math.max(1,p.total)*100);
+ const entryProgress=list=>{
+  let complete=0,total=0;
+  list.forEach(e=>{const p=getProgress(e);complete+=p.complete;total+=p.total});
+  return {complete,total:Math.max(1,total)};
+ };
+ const barHtml=p=>'<div class="series-progress"><span style="width:'+percent(p)+'%"></span></div>';
+ const formatGroup=e=>{
+  const f=String(e.format||"").toLowerCase();
+  if(f.includes("lego"))return "LEGO-Produktionen";
+  if(f.includes("motion comic"))return "Motion Comics";
+  if(/live action|tokusatsu|live-action/.test(f))return "Realserien";
+  if(/documentary|behind-the-scenes|mockumentary/.test(f))return "Dokumentationen und Begleitformate";
+  if(/animation|anime|animated|cgi|cartoon/.test(f))return "Animationsserien";
+  return "Webserien und Kurzproduktionen";
+ };
+ const decade=e=>Math.floor(Number(e.year)/10)*10+"er";
  function switchView(which){
   activeView=which;const film=which==="films";
   filmView.hidden=!film;seriesView.hidden=film;
@@ -676,40 +743,79 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  seriesTab.addEventListener("click",()=>switchView("series"));
  let touchX=0,touchY=0,touchTarget=null;
  document.querySelector("main").addEventListener("touchstart",e=>{if(e.touches.length===1){touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;touchTarget=e.target}},{passive:true});
- document.querySelector("main").addEventListener("touchend",e=>{if(e.changedTouches.length!==1||!touchTarget)return;const target=touchTarget,dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;touchTarget=null;if(target.closest("button,input,label,a,.posters,.series-episode-list,.series-collection-list"))return;if(Math.abs(dx)>85&&Math.abs(dx)>Math.abs(dy)*1.35)switchView(dx<0?"series":"films")},{passive:true});
+ document.querySelector("main").addEventListener("touchend",e=>{if(e.changedTouches.length!==1||!touchTarget)return;const target=touchTarget,dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;touchTarget=null;if(target.closest("button,input,label,a,.posters,.series-season-posters,.series-episode-list,.series-collection-list"))return;if(Math.abs(dx)>85&&Math.abs(dx)>Math.abs(dy)*1.35)switchView(dx<0?"series":"films")},{passive:true});
+ function episodeMarkup(e,start,count,seasonNo){
+  return '<div class="series-episode-list">'+Array.from({length:count},(_,ix)=>{
+   const n=start+ix,id=episodeId(e.id,n);
+   return '<div class="series-episode"><input class="series-check" type="checkbox" aria-label="'+esc(e.title)+' Folge '+(seasonNo?ix+1:n)+'" data-episode="'+esc(e.id)+'" data-episode-number="'+n+'" '+(isDone(id)?"checked":"")+'><span class="series-episode-number">'+(seasonNo?ix+1:n)+'</span><label>Folge '+(seasonNo?ix+1:n)+'</label></div>';
+  }).join("")+'</div>';
+ }
  function card(e){
   const p=getProgress(e),hasEpisodes=Number.isInteger(e.episodes)&&e.episodes>0;
   const meta=[e.year,e.format,e.seasons>0?(e.seasons+" Staffeln"):null,hasEpisodes?(e.episodes+" Folgen"):null,e.continuityStatus].filter(Boolean).join(" · ");
-  const detailId="detail-"+e.id;
   const artwork=e.poster||e.pilotPoster;
-  const artHtml=artwork?'<img src="'+esc(artwork)+'" alt="" loading="lazy">':esc(e.title.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase());
-  const allCheck=hasEpisodes?p.done:isDone(e.id);
+  const art=artwork?'<img src="'+esc(artwork)+'" alt="" loading="lazy">':'<span>'+esc(e.title.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase())+'</span>';
   let note=e.notes||"";
-  if(hasEpisodes&&e.seasons>1&&!(Array.isArray(e.seasonBreakdown)&&e.seasonBreakdown.reduce((a,b)=>a+b,0)===e.episodes&&e.seasonBreakdown.length===e.seasons))note+=(note?" ":"")+"Die Datenbasis enthält die Gesamtzahl der Folgen, aber keine verifizierte Folgenverteilung je Staffel. Deshalb werden die Folgen neutral fortlaufend angezeigt und keiner Staffel zugeordnet.";
+  if(hasEpisodes&&e.seasons>1&&!validBreakdown(e))note+=(note?" ":"")+"Die Datenbasis enthält die Gesamtzahl der Folgen, aber keine verifizierte Folgenverteilung je Staffel. Deshalb werden die Folgen neutral fortlaufend angezeigt und keiner Staffel zugeordnet.";
   if(e.seasons===0&&e.pilotFilm)note+=(note?" ":"")+"Pilotfilm – als Teil der Serienübersicht geführt.";
-  return '<article class="series-card"><div class="series-card-head"><div class="series-art" aria-hidden="true">'+artHtml+'</div><div class="series-main"><div class="series-title">'+esc(e.title)+'</div><div class="series-meta">'+esc(meta)+'</div><div class="series-progress"><span style="width:'+Math.round(p.complete/p.total*100)+'%"></span></div><div class="series-meta">'+p.complete+' / '+p.total+' '+(hasEpisodes?"Folgen":"Eintrag")+' erledigt</div></div></div><div class="series-actions"><input class="series-check" type="checkbox" aria-label="'+esc(e.title)+' vollständig markieren" data-series-all="'+esc(e.id)+'" '+(allCheck?"checked":"")+'><button type="button" class="series-toggle" aria-expanded="false" aria-controls="'+esc(detailId)+'" data-open="'+esc(e.id)+'">'+(hasEpisodes?"Folgen anzeigen":"Details anzeigen")+'</button></div><div class="series-detail" id="'+esc(detailId)+'" hidden>'+(note?'<p class="series-note">'+esc(note)+'</p>':"")+(hasEpisodes?(Array.isArray(e.seasonBreakdown)&&e.seasonBreakdown.reduce((a,b)=>a+b,0)===e.episodes?e.seasonBreakdown.map((count,si)=>{let offset=e.seasonBreakdown.slice(0,si).reduce((a,b)=>a+b,0);const seasonDone=Array.from({length:count},(_,ix)=>isDone(episodeId(e.id,offset+ix+1))).every(Boolean);return '<section class="series-season-group"><label class="series-season-title"><input class="series-check" type="checkbox" aria-label="'+esc(e.title)+' Staffel '+(si+1)+' vollständig markieren" data-season-toggle="'+esc(e.id)+'" data-season-start="'+(offset+1)+'" data-season-count="'+count+'" '+(seasonDone?"checked":"")+'> Staffel '+(si+1)+' · '+count+' Folgen</label><div class="series-episode-list">'+Array.from({length:count},(_,ix)=>{const n=offset+ix+1,id=episodeId(e.id,n);return '<div class="series-episode"><input class="series-check" type="checkbox" aria-label="'+esc(e.title)+' Staffel '+(si+1)+' Folge '+(ix+1)+'" data-episode="'+esc(e.id)+'" data-episode-number="'+n+'" '+(isDone(id)?"checked":"")+'><label>Folge '+(ix+1)+'</label></div>'}).join("")+'</div></section>'}).join("")+'<div class="series-count-note">Staffel- und Folgenzahlen sind hinterlegt; Episodentitel werden nicht ergänzt.</div>':'<div class="series-episode-list">'+Array.from({length:e.episodes},(_,ix)=>{const n=ix+1,id=episodeId(e.id,n);return '<div class="series-episode"><input class="series-check" type="checkbox" aria-label="'+esc(e.title)+' Folge '+n+'" data-episode="'+esc(e.id)+'" data-episode-number="'+n+'" '+(isDone(id)?"checked":"")+'><label>Folge '+n+'</label></div>'}).join("")+'</div><div class="series-count-note">Mangels verifizierter Staffelzuordnung fortlaufend nummeriert; keine Episodentitel ergänzt.</div>'):'<div class="series-empty">Für diesen Eintrag ist keine belastbare Folgenzahl hinterlegt.</div>')+'</div></article>';
+  let seasonPosters="",seasonRows="";
+  if(hasEpisodes&&validBreakdown(e)){
+   let offset=0;
+   e.seasonBreakdown.forEach((count,si)=>{
+    const no=si+1,doneCount=Array.from({length:count},(_,i)=>isDone(episodeId(e.id,offset+i+1))).filter(Boolean).length;
+    const sp={complete:doneCount,total:count},panel="season-"+e.id+"-"+no;
+    seasonPosters+='<div class="series-season-poster">'+(artwork?'<img src="'+esc(artwork)+'" alt="" loading="lazy">':"")+'<span>Staffel '+no+'</span></div>';
+    seasonRows+='<div class="series-season-group"><button class="series-season-row" type="button" aria-expanded="false" aria-controls="'+esc(panel)+'" data-season-open="'+esc(e.id)+'" data-season-no="'+no+'"><span>Staffel '+no+'</span>'+barHtml(sp)+'<span class="series-season-stat">'+doneCount+' / '+count+'</span></button><div class="series-season-panel" id="'+esc(panel)+'" hidden>'+episodeMarkup(e,offset+1,count,no)+'</div></div>';
+    offset+=count;
+   });
+  }else if(hasEpisodes){
+   const label=e.seasons===1?"Staffel 1":"Folgen ohne verifizierte Staffelzuordnung";
+   seasonPosters='<div class="series-season-poster">'+(artwork?'<img src="'+esc(artwork)+'" alt="" loading="lazy">':"")+'<span>'+esc(label)+'</span></div>';
+   seasonRows='<div class="series-season-group"><button class="series-season-row" type="button" aria-expanded="false" aria-controls="season-'+esc(e.id)+'-all" data-season-open="'+esc(e.id)+'" data-season-no="all"><span>'+esc(label)+'</span>'+barHtml(p)+'<span class="series-season-stat">'+p.complete+' / '+p.total+'</span></button><div class="series-season-panel" id="season-'+esc(e.id)+'-all" hidden>'+episodeMarkup(e,1,e.episodes,0)+'</div></div>';
+  }else{
+   seasonPosters='<div class="series-season-poster">'+art+'<span>Details</span></div>';
+   seasonRows='<div class="series-empty">Für diesen Eintrag ist keine belastbare Folgenzahl hinterlegt.</div>';
+  }
+  return '<article class="series-card" data-series-card="'+esc(e.id)+'"><div class="series-card-head"><div class="series-title">'+esc(e.title)+'</div><div class="series-meta">'+esc(meta)+'</div>'+barHtml(p)+'<div class="series-meta">'+p.complete+' / '+p.total+' '+(hasEpisodes?"Folgen":"Eintrag")+" erledigt</div></div>"+(note?'<p class="series-note">'+esc(note)+'</p>':"")+'<div class="series-season-posters">'+seasonPosters+'</div><div class="series-season-list">'+seasonRows+'</div></article>';
+ }
+ function summaryHtml(title,rows){
+  return '<section class="series-summary"><h3>'+esc(title)+'</h3>'+rows.map(r=>{const p=entryProgress(r.entries);return '<div class="series-summary-row"><div class="series-summary-top"><span>'+esc(r.name)+'</span><span>'+p.complete+' / '+p.total+' · '+percent(p)+'%</span></div>'+barHtml(p)+'</div>'}).join("")+'</section>';
  }
  function render(){
-  const expanded=new Set([...seriesView.querySelectorAll(".series-detail:not([hidden])")].map(el=>el.id.replace(/^detail-/,"")));
-  const entries=seriesData.entries||[];
-  const areas=["MCU-Serien","Weitere Marvel-Serien"];
+  const expanded=new Set([...seriesView.querySelectorAll(".series-season-panel:not([hidden])")].map(el=>el.id));
+  const entries=seriesData.entries||[],areas=["MCU-Serien","Weitere Marvel-Serien"];
   let out='<p class="series-intro">Deine Serienübersicht mit eigenständigem Fortschritt. Der Serienfortschritt wird getrennt von den Filmen gespeichert. Wo nur Gesamtfolgenzahlen vorliegen, bleiben Folgen neutral nummeriert; unbekannte Staffelverteilungen und offene Zählungen werden nicht ergänzt.</p>';
   areas.forEach(area=>{
-   const list=entries.filter(e=>e.area===area);
-   out+='<section class="series-area"><h2>'+esc(area)+'</h2>'+list.map(card).join("")+'</section>';
+   const list=entries.filter(e=>e.area===area),areaId="area-"+area.replace(/[^a-z0-9]/gi,"-"),areaProgress=entryProgress(list);
+   const decades=[...new Set(list.map(decade))].sort((a,b)=>Number(a.slice(0,4))-Number(b.slice(0,4)));
+   let groupsForSummary=[];
+   let inside="";
+   decades.forEach(dec=>{
+    const decadeList=list.filter(e=>decade(e)===dec);
+    const types=[...new Set(decadeList.map(formatGroup))].sort((a,b)=>["Animationsserien","Realserien","Motion Comics","Webserien und Kurzproduktionen","Dokumentationen und Begleitformate","LEGO-Produktionen"].indexOf(a)-["Animationsserien","Realserien","Motion Comics","Webserien und Kurzproduktionen","Dokumentationen und Begleitformate","LEGO-Produktionen"].indexOf(b));
+    let decInside="";
+    types.forEach(type=>{
+     const subset=decadeList.filter(e=>formatGroup(e)===type),key=area+"|"+dec+"|"+type,id="grp-"+btoa(unescape(encodeURIComponent(key))).replace(/=+$/,"");
+     const gp=entryProgress(subset);groupsForSummary.push({name:dec+" · "+type,entries:subset});
+     decInside+='<section class="series-subgroup"><button class="series-group-toggle" type="button" aria-expanded="'+(!groupCollapsed[key])+'" aria-controls="'+id+'" data-group-toggle="'+esc(key)+'"><h3>'+esc(type)+'</h3>'+barHtml(gp)+'<span class="series-group-stat">'+gp.complete+' / '+gp.total+' · '+percent(gp)+'%</span></button><div class="series-group-content" id="'+id+'" '+(groupCollapsed[key]?"hidden":"")+'>'+subset.map(card).join("")+'</div></section>';
+    });
+    const dk=area+"|"+dec,dp=entryProgress(decadeList);
+    inside+='<section class="series-subgroup"><button class="series-group-toggle" type="button" aria-expanded="'+(!groupCollapsed[dk])+'" aria-controls="dec-'+areaId+'-'+dec+'" data-group-toggle="'+esc(dk)+'"><h3>'+dec+'</h3>'+barHtml(dp)+'<span class="series-group-stat">'+dp.complete+' / '+dp.total+' · '+percent(dp)+'%</span></button><div class="series-group-content" id="dec-'+areaId+'-'+dec+'" '+(groupCollapsed[dk]?"hidden":"")+'>'+decInside+'</div></section>';
+   });
+   out+='<section class="series-area"><button class="series-area-toggle" type="button" aria-expanded="'+(!areaCollapsed[area])+'" aria-controls="'+areaId+'" data-area-toggle="'+esc(area)+'"><h2>'+esc(area)+'</h2>'+barHtml(areaProgress)+'<span class="series-area-stat">'+areaProgress.complete+' / '+areaProgress.total+' · '+percent(areaProgress)+'%</span></button><div class="series-area-content" id="'+areaId+'" '+(areaCollapsed[area]?"hidden":"")+'>'+inside+summaryHtml("Fortschritt · "+area,groupsForSummary)+'</div></section>';
   });
   if(shortData){
-   out+='<section class="series-area"><h2>MCU · One-Shots und Kurzfilme</h2><p class="series-intro">Eigenständige Kurzfilme, getrennt von den Special Presentations.</p><div class="series-collection"><div class="series-collection-list">'+shortData.entries.map(e=>'<div class="series-collection-item"><input class="series-check" type="checkbox" data-short="'+esc(e.id)+'" aria-label="'+esc(e.title)+' gesehen" '+(isDone(e.id)?"checked":"")+'><span>'+esc(e.title)+' <span class="series-meta">('+e.year+')</span></span></div>').join("")+'</div></div></section>';
+   const shortEntries=shortData.entries;
+   out+='<section class="series-area"><h2>MCU · One-Shots und Kurzfilme</h2><p class="series-intro">Eigenständige Kurzfilme, getrennt von den Special Presentations.</p><div class="series-collection"><div class="series-collection-list">'+shortEntries.map(e=>'<div class="series-collection-item"><input class="series-check" type="checkbox" data-short="'+esc(e.id)+'" aria-label="'+esc(e.title)+' gesehen" '+(isDone(e.id)?"checked":"")+'><span>'+esc(e.title)+' <span class="series-meta">('+e.year+')</span></span></div>').join("")+'</div></div>'+summaryHtml("Fortschritt · One-Shots und Kurzfilme",[{name:"MCU · One-Shots und Kurzfilme",entries:shortEntries.map(e=>({id:e.id,episodes:1}))}])+'</section>';
   }
   seriesView.innerHTML=out;
-  expanded.forEach(id=>{const panel=document.getElementById("detail-"+id),btn=seriesView.querySelector('[data-open="'+CSS.escape(id)+'"]');if(panel&&btn){panel.hidden=false;btn.setAttribute("aria-expanded","true");btn.textContent=Number.isInteger(entries.find(e=>e.id===id)?.episodes)?"Folgen ausblenden":"Details ausblenden"}});
-  seriesView.querySelectorAll("[data-open]").forEach(btn=>btn.addEventListener("click",()=>{const panel=document.getElementById("detail-"+btn.dataset.open),open=panel.hidden;panel.hidden=!open;btn.setAttribute("aria-expanded",String(open));btn.textContent=open?"Folgen ausblenden":(Number.isInteger(seriesData.entries.find(e=>e.id===btn.dataset.open)?.episodes)?"Folgen anzeigen":"Details anzeigen")}));
-  seriesView.querySelectorAll("[data-series-all]").forEach(el=>el.addEventListener("change",()=>{const e=entries.find(x=>x.id===el.dataset.seriesAll);if(Number.isInteger(e.episodes)&&e.episodes>0){for(let n=1;n<=e.episodes;n++){const id=episodeId(e.id,n);if(el.checked)seriesDone[id]=true;else delete seriesDone[id]}}else{if(el.checked)seriesDone[e.id]=true;else delete seriesDone[e.id]}save();render()}));
-  seriesView.querySelectorAll("[data-season-toggle]").forEach(el=>el.addEventListener("change",()=>{const seriesId=el.dataset.seasonToggle,start=Number(el.dataset.seasonStart),count=Number(el.dataset.seasonCount);for(let n=start;n<start+count;n++){const id=episodeId(seriesId,n);if(el.checked)seriesDone[id]=true;else delete seriesDone[id]}save();render()}));
+  expanded.forEach(id=>{const panel=document.getElementById(id);if(panel){panel.hidden=false;const btn=seriesView.querySelector('[aria-controls="'+CSS.escape(id)+'"]');if(btn)btn.setAttribute("aria-expanded","true")}});
+  seriesView.querySelectorAll("[data-area-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.areaToggle;areaCollapsed[key]=!areaCollapsed[key];render()}));
+  seriesView.querySelectorAll("[data-group-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.groupToggle;groupCollapsed[key]=!groupCollapsed[key];render()}));
+  seriesView.querySelectorAll("[data-season-open]").forEach(btn=>btn.addEventListener("click",()=>{const id=btn.getAttribute("aria-controls"),panel=document.getElementById(id),open=panel.hidden;panel.hidden=!open;btn.setAttribute("aria-expanded",String(open))}));
   seriesView.querySelectorAll("[data-episode]").forEach(el=>el.addEventListener("change",()=>{const id=episodeId(el.dataset.episode,Number(el.dataset.episodeNumber));if(el.checked)seriesDone[id]=true;else delete seriesDone[id];save();render()}));
   seriesView.querySelectorAll("[data-short]").forEach(el=>el.addEventListener("change",()=>{if(el.checked)seriesDone[el.dataset.short]=true;else delete seriesDone[el.dataset.short];save();render()}));
  }
  Promise.all([fetch("data/series-masterlist.json").then(r=>{if(!r.ok)throw Error("Seriendaten konnten nicht geladen werden");return r.json()}),fetch("data/mcu-one-shots-and-shorts.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([data,shorts])=>{seriesData=data;shortData=shorts;render()}).catch(err=>{seriesView.innerHTML='<p class="series-empty">Die Serien-Datenbasis konnte nicht geladen werden. Bitte prüfe die Verbindung und lade die Seite erneut.</p>';console.error(err)});
 })();
-
 </script></main></body></html>
