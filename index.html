@@ -44,8 +44,8 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-format-subgroup{background:#191b20;border:1px solid #34373e;border-left:3px solid #76505a;border-radius:10px;padding:10px;width:calc(100% + 12px);margin:12px -12px 0 0}
 .series-subgroup h3{font-size:15px}
 .series-season-posters{display:flex;gap:10px;overflow-x:auto;overflow-y:visible;padding:3px 1px 12px;scroll-snap-type:x mandatory;position:relative;z-index:5;scrollbar-width:none}
-.view-stage{display:grid;min-width:0;overflow:hidden;position:relative;touch-action:pan-y}.view-stage>#app,.view-stage>#series-view{grid-area:1/1;min-width:0;width:100%;transform:translateX(0);will-change:transform}.view-stage>#app[hidden],.view-stage>#series-view[hidden]{display:none!important}.view-stage.is-dragging>*{transition:none!important;user-select:none;-webkit-user-select:none}.view-stage:not(.is-dragging)>#app,.view-stage:not(.is-dragging)>#series-view{transition:transform 240ms cubic-bezier(.22,.75,.25,1)}
-.series-season-posters{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 18%,#000 82%,transparent 100%)} .series-season-posters::-webkit-scrollbar{display:none}
+.view-stage{display:grid;min-width:0;overflow:visible;position:relative;touch-action:pan-y}.view-stage.is-dragging,.view-stage.is-settling{overflow:hidden}.view-stage>#app,.view-stage>#series-view{grid-area:1/1;min-width:0;width:100%;transform:translateX(0);will-change:transform}.view-stage>#app[hidden],.view-stage>#series-view[hidden]{display:none!important}.view-stage.is-dragging>*{transition:none!important;user-select:none;-webkit-user-select:none}.view-stage:not(.is-dragging)>#app,.view-stage:not(.is-dragging)>#series-view{transition:transform 240ms cubic-bezier(.22,.75,.25,1)}
+.series-season-posters::-webkit-scrollbar{display:none}
 .series-season-poster{flex:0 0 112px;width:112px;height:158px;min-height:158px;border-radius:9px;background:linear-gradient(155deg,#3b1a20,#17191e 70%);border:1px solid #454047;display:flex;align-items:end;padding:9px;scroll-snap-align:start;position:relative;overflow:hidden}
 .series-season-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .series-season-poster:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#000c)}
@@ -765,7 +765,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  const viewStage=document.getElementById("view-stage");
  let touchX=0,touchY=0,touchTarget=null,dragging=false,dragNext=null,dragCurrent=null;
  const haptic=ms=>{try{if(navigator.vibrate)navigator.vibrate(ms)}catch(e){}};
- const resetDrag=()=>{viewStage.classList.remove("is-dragging");[filmView,seriesView].forEach(el=>{el.style.transform="";el.style.transition=""});if(dragNext)dragNext.hidden=true;dragging=false;dragNext=null;dragCurrent=null};
+ const resetDrag=()=>{viewStage.classList.remove("is-dragging","is-settling");[filmView,seriesView].forEach(el=>{el.style.transform="";el.style.transition=""});if(dragNext)dragNext.hidden=true;dragging=false;dragNext=null;dragCurrent=null};
  document.querySelector("main").addEventListener("touchstart",e=>{
   if(e.touches.length!==1)return;
   const target=e.target;
@@ -799,7 +799,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   const width=viewStage.getBoundingClientRect().width||window.innerWidth;
   if(!cancelled&&Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.15){
    haptic(5);
-   viewStage.classList.remove("is-dragging");
+   viewStage.classList.remove("is-dragging");viewStage.classList.add("is-settling");
    dragCurrent.style.transition="transform 220ms cubic-bezier(.22,.75,.25,1)";
    dragNext.style.transition="transform 220ms cubic-bezier(.22,.75,.25,1)";
    dragCurrent.style.transform="translateX("+(dx<0?-(width+14):(width+14))+"px)";
@@ -807,7 +807,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
    const next=dragNext===seriesView?"series":"films";
    setTimeout(()=>{resetDrag();switchView(next)},235);
   }else{
-   viewStage.classList.remove("is-dragging");
+   viewStage.classList.remove("is-dragging");viewStage.classList.add("is-settling");
    dragCurrent.style.transition="transform 180ms ease-out";
    dragNext.style.transition="transform 180ms ease-out";
    dragCurrent.style.transform="translateX(0)";
