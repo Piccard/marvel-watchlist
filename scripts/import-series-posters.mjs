@@ -118,7 +118,7 @@ let added = 0;
 let skipped = 0;
 let failed = 0;
 
-const seasonCurated = [{"id":"series-agents-of-s-h-i-e-l-d-2013","files":["Agents_of_S.H.I.E.L.D._Season_1_Poster.jpg","Agents_of_S.H.I.E.L.D._Season_2_Poster.jpg","Agents_of_SHIELD_Season_3_Poster.png","Agents_of_S.H.I.E.L.D._Season_4_Poster.jpg","Agents_of_SHIELD_Season_5_Poster.jpg","Agents_of_S.H.I.E.L.D._-_Season_6_-_Poster.jpg","Agents_of_SHIELD_Poster_S7.jpg"]},{"id":"series-loki-2021","files":["Loki_Season_One_Poster.jpg","Loki_Season_Two_Poster.jpg"]}];
+const seasonCurated = [{"id":"series-agents-of-s-h-i-e-l-d-2013","files":[null,"Agents_of_S.H.I.E.L.D._Season_2_Poster.jpg","Agents_of_SHIELD_Season_3_Poster.png","Agents_of_S.H.I.E.L.D._Ghost_Rider.jpg","Agents_of_SHIELD_Season_5_Poster.jpg","Agents_of_S.H.I.E.L.D._-_Season_6_-_Poster.jpg","Agents_of_SHIELD_Poster_S7.jpg"]},{"id":"series-loki-2021","files":["Loki_Season_One_Poster.jpg","Loki_Season_Two_Poster.jpg"]}];
 async function saveSeasonImage(entry, seasonNo, fileTitle) {
   const url = "https://marvelcinematicuniverse.fandom.com/wiki/Special:FilePath/" + encodeURIComponent(fileTitle);
   const response = await fetch(url, { redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
@@ -139,7 +139,7 @@ for (const mapping of seasonCurated) {
   const entry = data.entries.find(e => e.id === mapping.id);
   if (!entry || !Array.isArray(entry.seasonBreakdown)) continue;
   for (let i = 0; i < Math.min(mapping.files.length, entry.seasonBreakdown.length); i++) {
-    try { await saveSeasonImage(entry, i + 1, mapping.files[i]); }
+    if (!mapping.files[i]) continue;\n    try { await saveSeasonImage(entry, i + 1, mapping.files[i]); }
     catch (error) { console.log(`SEASON FAIL ${entry.title} S${i+1}: ${error.message}`); }
   }
 }
