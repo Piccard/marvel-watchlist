@@ -87,7 +87,7 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-card .series-count-note{padding:0 12px 10px}
 .series-card .series-progress{height:7px}
 .series-area-toggle:focus-visible,.series-group-toggle:focus-visible,.series-season-row:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.series-group-content>.series-card{max-width:none;width:calc(100% + 72px);margin:9px 0 10px -50px}
+.series-group-content>.series-card{max-width:100%;width:100%;margin:9px 0 10px}
 .series-toggle{flex:1;text-align:left;border:1px solid #42454d;background:#22252b;color:#f5f5f6;border-radius:9px;padding:9px 11px;font:600 12px system-ui}
 .series-detail{border-top:1px solid #34373e;padding:12px}
 .series-note{font-size:12px;color:#c0c2c8;line-height:1.5;margin:0 0 10px}
@@ -770,7 +770,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   if(e.touches.length!==1)return;
   const target=e.target;
   if(target.closest("button,input,label,a,.posters,.series-season-posters,.series-episode-list,.series-collection-list")){touchTarget=null;return}
-  touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;touchTarget=target;dragging=false;haptic(8);
+  touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;touchTarget=target;dragging=false;
  },{passive:true});
  document.querySelector("main").addEventListener("touchmove",e=>{
   if(!touchTarget||e.touches.length!==1)return;
@@ -784,22 +784,24 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   }
   if(!dragging)return;
   const width=viewStage.getBoundingClientRect().width||window.innerWidth;
-  const limited=Math.max(-width,Math.min(width,dx));
+  const gap=14,travel=width+gap;
+  const limited=Math.max(-travel,Math.min(travel,dx));
   dragCurrent.style.transform="translateX("+limited+"px)";
-  dragNext.style.transform="translateX("+((dx<0?width:-width)+limited)+"px)";
+  dragNext.style.transform="translateX("+((dx<0?travel:-travel)+limited)+"px)";
  },{passive:true});
  const finishTouch=(e,cancelled=false)=>{
   if(!touchTarget)return;
   const dx=cancelled?0:(e.changedTouches&&e.changedTouches[0]?e.changedTouches[0].clientX-touchX:0);
   const dy=cancelled?0:(e.changedTouches&&e.changedTouches[0]?e.changedTouches[0].clientY-touchY:0);
-  touchTarget=null;haptic(12);
+  touchTarget=null;
   if(!dragging)return;
   const width=viewStage.getBoundingClientRect().width||window.innerWidth;
   if(!cancelled&&Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.15){
+   haptic(5);
    viewStage.classList.remove("is-dragging");
    dragCurrent.style.transition="transform 220ms cubic-bezier(.22,.75,.25,1)";
    dragNext.style.transition="transform 220ms cubic-bezier(.22,.75,.25,1)";
-   dragCurrent.style.transform="translateX("+(dx<0?-width:width)+"px)";
+   dragCurrent.style.transform="translateX("+(dx<0?-(width+14):(width+14))+"px)";
    dragNext.style.transform="translateX(0)";
    const next=dragNext===seriesView?"series":"films";
    setTimeout(()=>{resetDrag();switchView(next)},235);
@@ -808,7 +810,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
    dragCurrent.style.transition="transform 180ms ease-out";
    dragNext.style.transition="transform 180ms ease-out";
    dragCurrent.style.transform="translateX(0)";
-   dragNext.style.transform="translateX("+(dragCurrent===filmView?"100%":"-100%")+")";
+   dragNext.style.transform="translateX("+(dragCurrent===filmView?"calc(100% + 14px)":"calc(-100% - 14px)")+")";
    setTimeout(resetDrag,190);
   }
  };
