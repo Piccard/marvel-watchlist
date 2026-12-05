@@ -211,7 +211,7 @@ const curated = [
   { title: "Fred and Barney Meet the Thing", year: 1979, url: "https://m.media-amazon.com/images/M/MV5BNzg0MWUwMDEtMDFjMy00NzUxLTg1MWMtMzkzNGIxNWMxMGJkXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg", source: "IMDb – The Thing segment poster from Fred and Barney Meet the Thing", rights: "Promotional artwork; copyright/licence not confirmed" },
   { title: "Astonishing X-Men: Gifted", year: 2009, url: "https://m.media-amazon.com/images/S/pv-target-images/215bf02462bfbe1781bee63ba98b378c8539891dc74b7158d030fd6d35430059.jpg", source: "Prime Video – Astonishing X-Men: Gifted motion comic artwork", rights: "Promotional artwork; copyright/licence not confirmed" },
   { title: "Wolverine Versus Sabretooth: Reborn", year: 2015, url: "https://artworks.thetvdb.com/banners/movies/318722/posters/n0l1l0eMyH9GHXJ7SdUhYrKoCLD.jpg", source: "TheTVDB – Wolverine Versus Sabretooth: Reborn poster", rights: "Promotional artwork; copyright/licence not confirmed" },
-  { title: "The Punisher", year: 2017, url: "https://m.media-amazon.com/images/M/MV5BMzU1NzEyYmEtOGQyYy00Mzg1LTkwMDMtNWVmNTQ1N2ExOTY1XkEyXkFqcGc%40._V1_.jpg", source: "IMDb – The Punisher (2017) Netflix series poster", rights: "Promotional artwork; copyright/licence not confirmed" },
+  { title: "The Punisher", year: 2017, url: "https://image.tmdb.org/t/p/original/yov52afTJegiyPoUmY2d4NdmErR.jpg", source: "IMDb – The Punisher (2017) Netflix series poster", rights: "Promotional artwork; copyright/licence not confirmed" },
   { title: "Marvel’s Spider-Man Origin Shorts", year: 2017, url: "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/eb58b8d2-a5be-4568-a12e-aac867b3c9b1/compose?aspectRatio=1.78&format=webp&width=1200", source: "Disney+ official Marvel Spider-Man Shorts artwork", rights: "Official promotional artwork; usage terms still require review" },
   { title: "Baymax Dreams", year: 2020, url: "https://images.justwatch.com/poster/335943494/s718/baymax-dreams.jpg", source: "JustWatch – Baymax Dreams series poster", rights: "Promotional artwork; copyright/licence not confirmed" },
   { title: "Deadpool and Korg React", year: 2021, url: "https://image.tmdb.org/t/p/original/rgIZjdrfL4VjHLHHEKBWW5vGvNg.jpg", source: "The Poster Database / TMDB – Deadpool and Korg React title poster", rights: "Promotional artwork; copyright/licence not confirmed" },
@@ -256,7 +256,8 @@ const curated = [
   { title: "Marvel Super Heroes vs. Villains", year: 2025, url: "https://lumiere-a.akamaihd.net/v1/images/image002_03376ad7.png", source: "Disney official Marvel Super Heroes vs. Villains campaign artwork", rights: "Official promotional artwork; usage terms still require review" },
   { title: "Meet the Fantastic Four", year: 2025, url: "https://img.youtube.com/vi/pQBgS6nc3s0/maxresdefault.jpg", source: "Marvel HQ official Meet the Fantastic Four episode thumbnail", rights: "Official video still; usage terms still require review" },
   { title: "Fantastic Four: Adventures with H.E.R.B.I.E.", year: 2026, url: "https://img.youtube.com/vi/JUMtdrC0q0I/maxresdefault.jpg", source: "Marvel HQ official Fantastic Four: Adventures with H.E.R.B.I.E. episode thumbnail", rights: "Official video still; usage terms still require review" },
-  { title: "Spidey and the Avengers: Halloween Team-Up!", year: 2026, url: "https://lumiere-a.akamaihd.net/v1/images/saf_halloween_teamup_27x40_premiere-cta_act694788_749dad8a.jpeg?region=0%2C0%2C1688%2C2500", source: "Disney+ Press official Spidey and the Avengers: Halloween Team-Up poster", rights: "Official promotional artwork; usage terms still require review" }
+  { title: "Spidey and the Avengers: Halloween Team-Up!", year: 2026, url: "https://lumiere-a.akamaihd.net/v1/images/saf_halloween_teamup_27x40_premiere-cta_act694788_749dad8a.jpeg?region=0%2C0%2C1688%2C2500", source: "Disney+ Press official Spidey and the Avengers: Halloween Team-Up poster", rights: "Official promotional artwork; usage terms still require review" },
+  { title: "Jeff & His Super Hero Friends", year: 2026, url: "https://img.youtube.com/vi/sP5bStFwE6s/maxresdefault.jpg", source: "Marvel HQ official Jeff & His Super Hero Friends compilation thumbnail", rights: "Official video still; usage terms still require review" }
 ];
 
 
@@ -365,7 +366,7 @@ for (const mapping of seasonCurated) {
 }
 
 async function saveImage(entry, url, source, rights) {
-  const response = await fetch(url, { redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
+  const response = await fetch(url, { signal: AbortSignal.timeout(15000), redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const type = (response.headers.get("content-type") || "").split(";")[0].toLowerCase();
   if (!type.startsWith("image/")) throw new Error(`Kein Bildinhalt (${type || "unbekannt"})`);
