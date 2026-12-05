@@ -75,13 +75,13 @@ for (const item of curated) {
 for (const entry of data.entries) {
   if (entry.poster || entry.pilotPoster) { skipped++; continue; }
   try {
-    const query = \`"\${entry.title}" \${entry.year} Marvel television series\`;
+    const query = `"${entry.title}" ${entry.year} Marvel television series`;
     const wikiUrl = "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrnamespace=0&gsrlimit=6&prop=pageimages%7Cextracts&piprop=original&exintro=1&explaintext=1&exsentences=2&format=json&origin=*&gsrsearch=" + encodeURIComponent(query);
     const response = await fetch(wikiUrl, {
       signal: AbortSignal.timeout(10000),
       headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0 (series artwork source matching)" }
     });
-    if (!response.ok) throw new Error(\`Wikipedia HTTP \${response.status}\`);
+    if (!response.ok) throw new Error(`Wikipedia HTTP ${response.status}`);
     const wikiData = await response.json();
     const pages = Object.values(wikiData.query?.pages || {});
     const target = normalize(entry.title);
@@ -100,10 +100,10 @@ for (const entry of data.entries) {
     } else {
       const page = matches[0];
       const imageUrl = page.original?.source || page.thumbnail.source;
-      await saveImage(entry, imageUrl, \`Wikipedia article image: \${page.title}\`, "Copyright/licence not confirmed; verify the image file licence on Wikimedia/Wikipedia");
+      await saveImage(entry, imageUrl, `Wikipedia article image: ${page.title}`, "Copyright/licence not confirmed; verify the image file licence on Wikimedia/Wikipedia");
     }
   } catch (error) {
-    console.log(\`FAIL \${entry.title} (\${entry.year}): \${error.message}\`);
+    console.log(`FAIL ${entry.title} (${entry.year}): ${error.message}`);
     failed++;
   }
   await sleep(120);
