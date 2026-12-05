@@ -785,7 +785,7 @@
       "format": "Animated shorts",
       "seasons": null,
       "episodes": 16,
-      "notes": "16 reguläre Shorts 2016–2018; zwei Promo-Trailer 2019 nicht mitgezählt."
+      "notes": "16 reguläre Kurzfilme 2016–2018; spätere zusätzliche Veröffentlichungen 2020, 2022, 2024 und 2025, genaue Zusatzanzahl noch offen."
     },
     {
       "id": "series-marvel-gaming-let-s-play-2016",
@@ -1175,7 +1175,7 @@
       "format": "Documentary series",
       "seasons": 1,
       "episodes": 20,
-      "notes": "2019–2020; Arbeitsaufteilung 8 Episoden 2019 und 12 in 2020."
+      "notes": "2019–2020; 20 Episoden insgesamt, Arbeitsaufteilung: 8 in 2019 und 12 in 2020."
     },
     {
       "id": "series-the-daily-bugle-2019",
@@ -1185,6 +1185,16 @@
       "seasons": null,
       "episodes": 6,
       "notes": "2019: sechs reguläre Kurzvideos; zwei Promo-Uploads nicht mitgezählt."
+    },
+    {
+      "id": "series-baymax-dreams-2020",
+      "title": "Baymax Dreams",
+      "year": 2020,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 3,
+      "notes": "Drei zusätzliche Kurzepisoden 2020/2021; getrennt von Baymax! und der Hauptserie.",
+      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
       "id": "series-chibi-tiny-tales-2020",
@@ -1248,15 +1258,6 @@
       "format": "Documentary series",
       "seasons": 1,
       "episodes": 8,
-      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
-    },
-    {
-      "id": "series-marvel-s-hero-project-2020",
-      "title": "Marvel's Hero Project",
-      "year": 2020,
-      "format": "Documentary series",
-      "seasons": 1,
-      "episodes": 20,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
@@ -1399,7 +1400,8 @@
       "seasons": 1,
       "episodes": 6,
       "provenance": "Disney-Eigenproduktion auf Grundlage der Marvel-Comicvorlage; Big Hero 6-Universum.",
-      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "notes": "Disney-Eigenproduktion auf Grundlage der Marvel-Comicvorlage; Big Hero 6-Universum."
     },
     {
       "id": "series-i-am-groot-2022",
@@ -1666,7 +1668,8 @@
       "seasons": 1,
       "episodes": 4,
       "canon": "MCU-Multiversum",
-      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "notes": "Staffel 1: 4 Episoden (2025); weitere angekündigte Fortsetzungen noch separat zu prüfen."
     },
     {
       "id": "series-meet-iron-man-and-his-awesome-friends-2025",
@@ -1703,16 +1706,8 @@
       "seasons": 1,
       "episodes": 10,
       "canon": "Marvel-Multiversum",
-      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
-    },
-    {
-      "id": "series-daredevil-born-again-staffel-2-2026",
-      "title": "Daredevil: Born Again - Staffel 2",
-      "year": 2026,
-      "format": "Live action",
-      "seasons": 1,
-      "episodes": 8,
-      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
+      "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
+      "notes": "Staffel 1: 10 Episoden (2025); weitere Staffeln angekündigt, noch nicht als veröffentlicht zählen."
     },
     {
       "id": "series-fantastic-four-adventures-with-h-e-r-b-i-e-2026",
@@ -1752,15 +1747,6 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     },
     {
-      "id": "series-the-punisher-one-last-kill-2026",
-      "title": "The Punisher: One Last Kill",
-      "year": 2026,
-      "format": "MCU Special Presentation",
-      "seasons": null,
-      "episodes": 1,
-      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
-    },
-    {
       "id": "series-visionquest-2026",
       "title": "VisionQuest",
       "year": 2026,
@@ -1779,33 +1765,6 @@
       "episodes": 8,
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
-    },
-    {
-      "id": "series-x-men-97-staffel-2-2026",
-      "title": "X-Men '97 - Staffel 2",
-      "year": 2026,
-      "format": "Animation",
-      "seasons": 1,
-      "episodes": 9,
-      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
-    },
-    {
-      "id": "series-marvel-zombies-angekuendigte-fortsetzungen-2027",
-      "title": "Marvel Zombies - angekuendigte Fortsetzungen",
-      "year": 2027,
-      "format": "Animation",
-      "seasons": null,
-      "episodes": null,
-      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
-    },
-    {
-      "id": "series-your-friendly-neighborhood-spider-man-staffel-2-2027",
-      "title": "Your Friendly Neighborhood Spider-Man - Staffel 2",
-      "year": 2027,
-      "format": "Animation",
-      "seasons": null,
-      "episodes": null,
-      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben."
     }
   ]
 }
