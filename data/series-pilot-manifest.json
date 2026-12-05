@@ -11,7 +11,7 @@
       "episodes": 12,
       "pilotFilm": true,
       "pilotFilmTitle": "Spider-Man (1977)",
-      "pilotPoster": "posters/film-spider-man-1977.jpg"
+      "pilotPoster": "posters/series-the-amazing-spider-man-1977.jpg"
     },
     {
       "id": "series-incredible-hulk-1977",
@@ -22,7 +22,7 @@
       "episodes": 80,
       "pilotFilm": true,
       "pilotFilmTitle": "The Incredible Hulk (1977)",
-      "pilotPoster": "posters/film-the-incredible-hulk-1977.jpg"
+      "pilotPoster": "posters/series-the-incredible-hulk-1977.jpg"
     },
     {
       "id": "series-solarman-1988",
@@ -32,7 +32,7 @@
       "seasons": 0,
       "episodes": 1,
       "pilotFilm": true,
-      "pilotPoster": "posters/film-solarman-1992.jpg",
+      "pilotPoster": "posters/series-solarman-1988.jpg",
       "notes": "Produziert 1988; VHS-Veröffentlichung 1989; TV-Ausstrahlung 1992."
     },
     {
@@ -43,7 +43,7 @@
       "seasons": 0,
       "episodes": 1,
       "pilotFilm": true,
-      "pilotPoster": "posters/film-pryde-of-the-x-men-1989.jpg"
+      "pilotPoster": "posters/series-pryde-of-the-x-men-1989.jpg"
     },
     {
       "id": "series-power-pack-1991",
@@ -53,7 +53,7 @@
       "seasons": 0,
       "episodes": 1,
       "pilotFilm": true,
-      "pilotPoster": "posters/film-power-pack-1991.jpg"
+      "pilotPoster": "posters/series-power-pack-1991.jpg"
     },
     {
       "id": "series-generation-x-1996",
@@ -63,7 +63,7 @@
       "seasons": 0,
       "episodes": 1,
       "pilotFilm": true,
-      "pilotPoster": "posters/film-generation-x-1996.jpg"
+      "pilotPoster": "posters/series-generation-x-1996.jpg"
     },
     {
       "id": "series-nick-fury-agent-of-shield-1998",
@@ -73,7 +73,7 @@
       "seasons": 0,
       "episodes": 1,
       "pilotFilm": true,
-      "pilotPoster": "posters/film-nick-fury-agent-of-s-h-i-e-l-d-1998.jpg"
+      "pilotPoster": "posters/series-nick-fury-agent-of-shield-1998.jpg"
     }
   ]
 }
