@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "language": "de",
   "title": "Marvel-Serien Master-Datenbasis – Arbeitsstand",
-  "status": "Konsolidierter Arbeitsstand: 1966–2019 mit freigegebenen Jahrzehntabschnitten zusammengeführt; 2020–2029 als vorläufige Arbeitsliste, nicht final freigegeben. Einzelne Kurzformate und Sonderveröffentlichungen bleiben als eigene Einträge oder Notizen kenntlich.",
+  "status": "Konsolidierter Arbeitsstand: 1966–2019 freigegebene Abschnitte zusammengeführt; 2020–2029 bleibt vorläufig und wird noch abgeglichen.",
   "rules": {
     "mainAreas": [
       "MCU-Serien",
@@ -499,6 +499,14 @@
       "episodes": 21
     },
     {
+      "id": "series-ultimate-spider-man-2012",
+      "title": "Ultimate Spider-Man",
+      "year": 2012,
+      "format": "Animation",
+      "seasons": 4,
+      "episodes": 104
+    },
+    {
       "id": "series-agents-of-s-h-i-e-l-d-2013",
       "title": "Agents of S.H.I.E.L.D.",
       "year": 2013,
@@ -506,6 +514,22 @@
       "seasons": 7,
       "episodes": 136,
       "canon": "Ungeklärt"
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-declassified-2013",
+      "title": "Agents of S.H.I.E.L.D.: Declassified",
+      "year": 2013,
+      "format": "Web companion",
+      "seasons": null,
+      "episodes": 23
+    },
+    {
+      "id": "series-avengers-assemble-2013",
+      "title": "Avengers Assemble",
+      "year": 2013,
+      "format": "Animation",
+      "seasons": 5,
+      "episodes": 127
     },
     {
       "id": "series-hulk-and-the-agents-of-s-m-a-s-h-2013",
@@ -522,6 +546,15 @@
       "format": "Motion comic",
       "seasons": null,
       "episodes": 12
+    },
+    {
+      "id": "series-lego-marvel-super-heroes-2013",
+      "title": "LEGO Marvel Super Heroes",
+      "year": 2013,
+      "format": "LEGO animated shorts",
+      "seasons": null,
+      "episodes": 25,
+      "notes": "Fünf Unterreihen mit je fünf Teilen: Maximum Overload, Avengers Reassembled, The Thanos Threat, Trouble in Wakanda, Vexed by Venom."
     },
     {
       "id": "series-marvel-disk-wars-the-avengers-2013",
@@ -556,6 +589,22 @@
       "episodes": 10
     },
     {
+      "id": "series-marvel-75-years-from-pulp-to-pop-2014",
+      "title": "Marvel 75 Years: From Pulp to Pop!",
+      "year": 2014,
+      "format": "Documentary special",
+      "seasons": null,
+      "episodes": 1
+    },
+    {
+      "id": "series-marvel-studios-assembling-a-universe-2014",
+      "title": "Marvel Studios: Assembling a Universe",
+      "year": 2014,
+      "format": "Documentary special",
+      "seasons": null,
+      "episodes": 1
+    },
+    {
       "id": "series-wolverine-versus-sabretooth-2014",
       "title": "Wolverine Versus Sabretooth",
       "year": 2014,
@@ -581,6 +630,14 @@
       "canon": "Ungeklärt"
     },
     {
+      "id": "series-agents-of-s-h-i-e-l-d-double-agent-2015",
+      "title": "Agents of S.H.I.E.L.D.: Double Agent",
+      "year": 2015,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 5
+    },
+    {
       "id": "series-daredevil-2015",
       "title": "Daredevil",
       "year": 2015,
@@ -599,13 +656,13 @@
       "canon": "MCU-Kanon"
     },
     {
-      "id": "series-marvel-super-hero-adventures-2015",
-      "title": "Marvel Super Hero Adventures",
+      "id": "series-marvel-101-2015",
+      "title": "Marvel 101",
       "year": 2015,
-      "format": "Short-form animation",
-      "seasons": 4,
-      "episodes": 56,
-      "notes": "40 reguläre Episoden und 16 Specials; 2010er-Anteil: 30 reguläre Episoden und 15 Specials."
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 253,
+      "notes": "Sekundärquellenzählung 2015–2019; nicht vollständig primär verifiziert."
     },
     {
       "id": "series-marvel-s-guardians-of-the-galaxy-2015",
@@ -625,12 +682,36 @@
       "provenance": "Icon Comics"
     },
     {
+      "id": "series-whih-newsfront-2015",
+      "title": "WHIH Newsfront",
+      "year": 2015,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 10
+    },
+    {
       "id": "series-wolverine-versus-sabretooth-reborn-2015",
       "title": "Wolverine Versus Sabretooth: Reborn",
       "year": 2015,
       "format": "Motion comic",
       "seasons": null,
       "episodes": 4
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-academy-2016",
+      "title": "Agents of S.H.I.E.L.D.: Academy",
+      "year": 2016,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 5
+    },
+    {
+      "id": "series-agents-of-s-h-i-e-l-d-slingshot-2016",
+      "title": "Agents of S.H.I.E.L.D.: Slingshot",
+      "year": 2016,
+      "format": "Web series",
+      "seasons": null,
+      "episodes": 6
     },
     {
       "id": "series-ask-marvel-2016",
@@ -647,15 +728,6 @@
       "format": "Digital talk / variety",
       "seasons": null,
       "episodes": 309
-    },
-    {
-      "id": "series-iron-fist-2016",
-      "title": "Iron Fist",
-      "year": 2016,
-      "format": "Live action",
-      "seasons": 2,
-      "episodes": 23,
-      "canon": "MCU-Kanon"
     },
     {
       "id": "series-legion-2016",
@@ -676,6 +748,15 @@
       "canon": "MCU-Kanon"
     },
     {
+      "id": "series-marvel-101-2016",
+      "title": "Marvel 101",
+      "year": 2016,
+      "format": "Digital editorial",
+      "seasons": null,
+      "episodes": 253,
+      "notes": "Start 2015; 253 entries across 2015–2019 according to TheTVDB. Count provisional."
+    },
+    {
       "id": "series-marvel-becoming-2016",
       "title": "Marvel Becoming",
       "year": 2016,
@@ -683,6 +764,15 @@
       "seasons": null,
       "episodes": 65,
       "notes": "Offizielles Archiv führt aktuell 71 Inhalte insgesamt; 65 für 2016–2019."
+    },
+    {
+      "id": "series-marvel-funko-shorts-2016",
+      "title": "Marvel Funko Shorts",
+      "year": 2016,
+      "format": "Animated shorts",
+      "seasons": null,
+      "episodes": 16,
+      "notes": "16 reguläre Shorts 2016–2018; zwei Promo-Trailer 2019 nicht mitgezählt."
     },
     {
       "id": "series-marvel-gaming-let-s-play-2016",
@@ -734,13 +824,12 @@
       "episodes": 90
     },
     {
-      "id": "series-the-defenders-2016",
-      "title": "The Defenders",
+      "id": "series-marvel-video-comics-ultimate-comics-2016",
+      "title": "Marvel Video Comics / Ultimate Comics",
       "year": 2016,
-      "format": "Live action",
-      "seasons": 1,
-      "episodes": 8,
-      "canon": "MCU-Kanon"
+      "format": "Motion comics / digital comics",
+      "seasons": null,
+      "episodes": 12
     },
     {
       "id": "series-thwip-the-big-marvel-show-2016",
@@ -752,14 +841,6 @@
       "notes": "Episodenzahl aus Produktionscredits; vorläufiger Quellenhinweis."
     },
     {
-      "id": "series-agents-of-s-h-i-e-l-d-academy-2017",
-      "title": "Agents of S.H.I.E.L.D.: Academy",
-      "year": 2017,
-      "format": "Web series",
-      "seasons": null,
-      "episodes": 5
-    },
-    {
       "id": "series-agents-of-s-h-i-e-l-d-declassified-2017",
       "title": "Agents of S.H.I.E.L.D.: Declassified",
       "year": 2017,
@@ -768,36 +849,12 @@
       "episodes": 23
     },
     {
-      "id": "series-agents-of-s-h-i-e-l-d-double-agent-2017",
-      "title": "Agents of S.H.I.E.L.D.: Double Agent",
-      "year": 2017,
-      "format": "Web series",
-      "seasons": null,
-      "episodes": 5
-    },
-    {
-      "id": "series-agents-of-s-h-i-e-l-d-slingshot-2017",
-      "title": "Agents of S.H.I.E.L.D.: Slingshot",
-      "year": 2017,
-      "format": "Web series",
-      "seasons": null,
-      "episodes": 6
-    },
-    {
       "id": "series-ant-man-2017",
       "title": "Ant-Man",
       "year": 2017,
       "format": "Animated shorts",
       "seasons": null,
       "episodes": 6
-    },
-    {
-      "id": "series-avengers-assemble-2017",
-      "title": "Avengers Assemble",
-      "year": 2017,
-      "format": "Animation",
-      "seasons": 5,
-      "episodes": 127
     },
     {
       "id": "series-big-hero-6-the-series-2017",
@@ -845,22 +902,13 @@
       "canon": "Ungeklärt"
     },
     {
-      "id": "series-lego-marvel-super-heroes-2017",
-      "title": "LEGO Marvel Super Heroes",
+      "id": "series-iron-fist-2017",
+      "title": "Iron Fist",
       "year": 2017,
-      "format": "LEGO animated shorts",
-      "seasons": null,
-      "episodes": 25,
-      "notes": "Fünf Unterreihen mit je fünf Teilen: Maximum Overload, Avengers Reassembled, The Thanos Threat, Trouble in Wakanda, Vexed by Venom."
-    },
-    {
-      "id": "series-marvel-funko-shorts-2017",
-      "title": "Marvel Funko Shorts",
-      "year": 2017,
-      "format": "Animated shorts",
-      "seasons": null,
-      "episodes": 16,
-      "notes": "16 reguläre Shorts 2016–2018; zwei Promo-Trailer 2019 nicht mitgezählt."
+      "format": "Live action",
+      "seasons": 2,
+      "episodes": 23,
+      "canon": "MCU-Kanon"
     },
     {
       "id": "series-marvel-future-avengers-2017",
@@ -871,22 +919,13 @@
       "episodes": 39
     },
     {
-      "id": "series-marvel-rising-initiation-2017",
-      "title": "Marvel Rising: Initiation",
-      "year": 2017,
-      "format": "Animated shorts",
-      "seasons": null,
-      "episodes": 6,
-      "canon": "Marvel-Multiversum"
-    },
-    {
       "id": "series-marvel-super-hero-adventures-2017",
       "title": "Marvel Super Hero Adventures",
       "year": 2017,
       "format": "Short-form animation",
-      "seasons": null,
-      "episodes": 45,
-      "notes": "2010er-Anteil 30 reguläre Episoden + 15 Specials; in Haupteintrag nicht doppelt zählen."
+      "seasons": 4,
+      "episodes": 56,
+      "notes": "40 reguläre Episoden und 16 Specials; 2010er-Anteil: 30 reguläre Episoden und 15 Specials."
     },
     {
       "id": "series-marvel-s-playback-2017",
@@ -931,6 +970,15 @@
       "canon": "Ungeklärt"
     },
     {
+      "id": "series-the-defenders-2017",
+      "title": "The Defenders",
+      "year": 2017,
+      "format": "Live action",
+      "seasons": 1,
+      "episodes": 8,
+      "canon": "MCU-Kanon"
+    },
+    {
       "id": "series-the-gifted-2017",
       "title": "The Gifted",
       "year": 2017,
@@ -947,22 +995,6 @@
       "seasons": 2,
       "episodes": 26,
       "canon": "MCU-Kanon"
-    },
-    {
-      "id": "series-ultimate-spider-man-2017",
-      "title": "Ultimate Spider-Man",
-      "year": 2017,
-      "format": "Animation",
-      "seasons": 4,
-      "episodes": 104
-    },
-    {
-      "id": "series-whih-newsfront-2017",
-      "title": "WHIH Newsfront",
-      "year": 2017,
-      "format": "Web series",
-      "seasons": null,
-      "episodes": 10
     },
     {
       "id": "series-eat-the-universe-2018",
@@ -1066,23 +1098,6 @@
       "episodes": 3
     },
     {
-      "id": "series-marvel-101-2019",
-      "title": "Marvel 101",
-      "year": 2019,
-      "format": "Digital editorial",
-      "seasons": null,
-      "episodes": 253,
-      "notes": "Sekundärquellenzählung 2015–2019; nicht vollständig primär verifiziert."
-    },
-    {
-      "id": "series-marvel-75-years-from-pulp-to-pop-2019",
-      "title": "Marvel 75 Years: From Pulp to Pop!",
-      "year": 2019,
-      "format": "Documentary special",
-      "seasons": null,
-      "episodes": 1
-    },
-    {
       "id": "series-marvel-rising-battle-of-the-bands-2019",
       "title": "Marvel Rising: Battle of the Bands",
       "year": 2019,
@@ -1139,32 +1154,6 @@
       "seasons": null,
       "episodes": 7,
       "canon": "Marvel-Multiversum"
-    },
-    {
-      "id": "series-marvel-studios-assembling-a-universe-2019",
-      "title": "Marvel Studios: Assembling a Universe",
-      "year": 2019,
-      "format": "Documentary special",
-      "seasons": null,
-      "episodes": 1
-    },
-    {
-      "id": "series-marvel-studios-legends-2019",
-      "title": "Marvel Studios: Legends",
-      "year": 2019,
-      "format": "Documentary companion",
-      "seasons": null,
-      "episodes": 49,
-      "notes": "Aktueller Gesamtstand bis 2025; 2020er-Eintrag, nicht 2010er."
-    },
-    {
-      "id": "series-marvel-super-heroes-what-the-2019",
-      "title": "Marvel Super Heroes: What The--?!",
-      "year": 2019,
-      "format": "Web animation",
-      "seasons": null,
-      "episodes": 55,
-      "notes": "Bereits im 2009er Haupteintrag erfasst; Fortsetzung 2023–2025 wird nicht doppelt gezählt."
     },
     {
       "id": "series-marvel-s-hero-project-2019",
@@ -1231,6 +1220,15 @@
       "seasons": 1,
       "episodes": 10,
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen."
+    },
+    {
+      "id": "series-marvel-studios-legends-2021",
+      "title": "Marvel Studios: Legends",
+      "year": 2021,
+      "format": "Documentary companion",
+      "seasons": null,
+      "episodes": 49,
+      "notes": "Archiv-Gesamtstand bis 2025; 26 + 21 + 2 Beiträge."
     },
     {
       "id": "series-spidey-and-his-amazing-friends-2021",
