@@ -65,7 +65,8 @@
       "seasons": null,
       "episodes": 29,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-spidey-super-stories-1974.jpg"
     },
     {
       "id": "series-the-amazing-spider-man-1977",
@@ -103,7 +104,8 @@
       "seasons": 1,
       "episodes": 41,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-spider-man-toei-1978.jpg"
     },
     {
       "id": "series-the-new-fantastic-four-1978",
@@ -347,7 +349,8 @@
       "provenance": "Malibu Comics / Ultraverse",
       "notes": "Zweiteiliger Pilot in Episodenzahl enthalten.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-night-man-1997.jpg"
     },
     {
       "id": "series-nick-fury-agent-of-s-h-i-e-l-d-1998",
@@ -427,7 +430,8 @@
       "seasons": 1,
       "episodes": 13,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-spider-man-the-new-animated-series-2003.jpg"
     },
     {
       "id": "series-blade-the-series-2006",
@@ -569,7 +573,8 @@
       "seasons": 1,
       "episodes": 12,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-anime-iron-man-2010.jpg"
     },
     {
       "id": "series-the-avengers-earth-s-mightiest-heroes-2010",
@@ -590,7 +595,8 @@
       "seasons": 1,
       "episodes": 12,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-anime-blade-2011.jpg"
     },
     {
       "id": "series-marvel-anime-wolverine-2011",
@@ -691,7 +697,8 @@
         22,
         13,
         13
-      ]
+      ],
+      "poster": "posters/series-agents-of-s-h-i-e-l-d-2013.jpg"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-declassified-2013",
@@ -867,7 +874,8 @@
         13,
         13,
         13
-      ]
+      ],
+      "poster": "posters/series-daredevil-2015.jpg"
     },
     {
       "id": "series-jessica-jones-2015",
@@ -883,7 +891,8 @@
         13,
         13,
         13
-      ]
+      ],
+      "poster": "posters/series-jessica-jones-2015.jpg"
     },
     {
       "id": "series-marvel-101-2015",
