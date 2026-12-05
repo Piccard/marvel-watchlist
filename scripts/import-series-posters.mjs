@@ -409,6 +409,13 @@ const seasonCurated = [
     "https://images.plex.tv/photo?scale=1&size=large-1280&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Fmz0hpKOIsCOyMlCHIkxQLFoiWxB.jpg",
     null,
     null
+  ] },
+  { id: "series-spidey-and-his-amazing-friends-2021", files: [
+    null,
+    "https://terrigen-cdn-dev.marvel.com/content/prod/1x/saf_s2_2909x3636_act60057232.jpg",
+    "https://imgix.bustle.com/uploads/image/2024/6/18/846c1bc2/screen-shot-2024-06.png?crop=faces&dpr=2&fit=crop&h=785&w=540",
+    "https://cdn.marvel.com/content/2x/saf_waterwebs.webp",
+    "https://www.laughingplace.com/uploads/media/2026/06/Spidey-and-his-Amazing-Friends-New-Friends.jpg"
   ] }
 ];
 async function saveSeasonImage(entry, seasonNo, imageSource, sourceLabel = null, rightsNote = null) {
