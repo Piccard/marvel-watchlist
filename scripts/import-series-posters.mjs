@@ -40,7 +40,8 @@ try {
   const priorCsv = await fs.readFile("posters/SOURCES.csv", "utf8");
   priorSourceRows.push(...priorCsv.trim().split(/\r?\n/).slice(1).filter(Boolean));
 } catch {}
-const sourceRows = [];\nlet added = 0;
+const sourceRows = [];
+let added = 0;
 let skipped = 0;
 let failed = 0;
 
