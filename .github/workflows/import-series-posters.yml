@@ -44,5 +44,5 @@ jobs:
             echo "No matching image assets were found."
           else
             git commit -m "Add locally stored Marvel series artwork"
-            git push origin HEAD:batch/series-poster-completion
+            git push origin HEAD:work/fill-all-series-posters
           fi
