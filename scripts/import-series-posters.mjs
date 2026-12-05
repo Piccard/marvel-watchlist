@@ -35,8 +35,8 @@ const normalize = value => String(value ?? "")
   .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-const sourceRows = [];
-let added = 0;
+const priorSourceRows = [];
+try {\n  const priorCsv = await fs.readFile("posters/SOURCES.csv", "utf8");\n  priorSourceRows.push(...priorCsv.trim().split(/\\r?\\n/).slice(1).filter(Boolean));\n} catch {}\nconst sourceRows = [];\nlet added = 0;
 let skipped = 0;
 let failed = 0;
 
@@ -122,7 +122,7 @@ await fs.writeFile(dataPath, JSON.stringify(data, null, 2) + "\n");
 const csvEscape = value => '"' + String(value ?? "").replaceAll('"', '""') + '"';
 const csv = [
   ["id","title","year","file","source","source_url","rights_note"].map(csvEscape).join(","),
-  ...sourceRows.map(row => [row.id,row.title,row.year,row.file,row.source,row.source_url,row.rights].map(csvEscape).join(","))
+  ...priorSourceRows,\n  ...sourceRows.map(row => [row.id,row.title,row.year,row.file,row.source,row.source_url,row.rights].map(csvEscape).join(","))
 ].join("\n") + "\n";
 await fs.writeFile("posters/SOURCES.csv", csv);
 console.log(`FERTIG: ${added} Bilder lokal gespeichert; ${skipped} Einträge ohne passendes Bild bzw. bereits versorgt; ${failed} Fehler.`);
