@@ -81,10 +81,36 @@ for (const entry of data.entries) {
       .map(show => ({ show, year: show.premiered ? Number(show.premiered.slice(0, 4)) : null }))
       .filter(x => x.year === entry.year || x.year === entry.year - 1 || x.year === entry.year + 1)
       .sort((a, b) => Math.abs(a.year - entry.year) - Math.abs(b.year - entry.year));
-    if (!matches.length) { skipped++; continue; }
-    const show = matches[0].show;
-    const url = show.image.original || show.image.medium;
-    await saveImage(entry, url, `TVmaze show record: ${show.name}`, "Copyright/licence not confirmed; source retained for review");
+    if (matches.length) {
+      const show = matches[0].show;
+      const imageUrl = show.image.original || show.image.medium;
+      await saveImage(entry, imageUrl, `TVmaze show record: ${show.name}`, "Copyright/licence not confirmed; source retained for review");
+    } else {
+      const query = `"${entry.title}" ${entry.year} Marvel television series`;
+      const wikiUrl = "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrnamespace=0&gsrlimit=6&prop=pageimages%7Cextracts&piprop=original&exintro=1&explaintext=1&exsentences=2&format=json&origin=*&gsrsearch=" + encodeURIComponent(query);
+      const wikiResponse = await fetch(wikiUrl, { headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0 (series artwork source matching)" } });
+      if (!wikiResponse.ok) throw new Error(`Wikipedia HTTP ${wikiResponse.status}`);
+      const wikiData = await wikiResponse.json();
+      const pages = Object.values(wikiData.query?.pages || {});
+      const target = normalize(entry.title);
+      const wikiMatches = pages
+        .filter(page => {
+          const pageTitle = normalize(page.title);
+          const extract = (page.extract || "").toLowerCase();
+          const titleMatch = pageTitle === target || pageTitle.startsWith(target + " ") || pageTitle.includes(target);
+          const yearMatch = pageTitle.includes(String(entry.year)) || extract.includes(String(entry.year));
+          const seriesContext = /marvel|comic|animated television|television series|tv series|superhero/.test(extract + " " + pageTitle);
+          return titleMatch && yearMatch && seriesContext && (page.original?.source || page.thumbnail?.source);
+        })
+        .sort((a, b) => normalize(a.title).length - normalize(b.title).length);
+      if (!wikiMatches.length) {
+        skipped++;
+      } else {
+        const page = wikiMatches[0];
+        const imageUrl = page.original?.source || page.thumbnail.source;
+        await saveImage(entry, imageUrl, `Wikipedia article image: ${page.title}`, "Copyright/licence not confirmed; verify the image file licence on Wikimedia/Wikipedia");
+      }
+    }
   } catch (error) {
     console.log(`FAIL ${entry.title} (${entry.year}): ${error.message}`);
     failed++;
