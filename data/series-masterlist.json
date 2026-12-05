@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "language": "de",
-  "title": "Marvel-Serien Master-Datenbasis – Arbeitsstand",
-  "status": "Konsolidierter Datenstand: 1966–2019 freigegebene Abschnitte; 2020–2029 vorläufig. Kontinuitätsstatus und Bereich sind als Arbeitsklassifikation eingetragen; Ungeklärtes bleibt ausdrücklich markiert.",
+  "title": "Marvel-Serien Master-Datenbasis – freigegebener Stand",
+  "status": "Verbindliche Serien-Masterliste: alle Zeiträume 1966–2029 freigegeben. Offene Zählungen und Klassifikationshinweise bleiben ausdrücklich gekennzeichnet.",
   "rules": {
     "mainAreas": [
       "MCU-Serien",
@@ -2324,22 +2324,26 @@
       "1980-1989",
       "1990-1999",
       "2000-2009",
-      "2010-2019"
+      "2010-2019",
+      "2020-2029"
     ],
-    "provisionalDecade": "2020-2029",
+    "provisionalDecade": null,
     "counts": {
       "pre2010": 45,
       "decade2010": 95,
-      "decade2020": 68
+      "decade2020": 68,
+      "total": 208
     },
     "openItems": [
       "Avengers: Click!: complete count across all release phases is not verified; three 2024 shorts confirmed.",
       "Marvel HQ 2026 short formats (Superpower Hour and Marvel Challengers): exact episode/video totals remain open; retained as channel formats without fabricated counts.",
       "Marvel Funko Shorts: exact count of later 2020, 2022, 2024 and 2025 additions remains open.",
-      "Marvel Super Heroes: What The--?!: new revival episodes from 2023 onward are part of the original series; exact cumulative post-revival count remains open.",
+      "Marvel Super Heroes: What The--?!: new revival episodes from 2023 onward are part of the original series; exact cumulative post-revival count remains open."
+    ],
+    "implementationTasks": [
       "Add the missing poster for The Punisher: One Last Kill.",
       "Create or assign poster files for the remaining series.",
-      "Build and integrate the series view with independent progress storage after the content dataset is closed."
+      "Build and integrate the series view with independent progress storage."
     ]
   }
 }
