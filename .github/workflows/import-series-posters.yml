@@ -3,7 +3,8 @@ name: Import local Marvel series posters
 on:
   push:
     branches:
-      - batch/series-poster-assets\n      - batch/series-poster-completion
+      - batch/series-poster-assets
+      - batch/series-poster-completion
     paths:
       - .github/workflows/import-series-posters.yml
       - scripts/import-series-posters.mjs
