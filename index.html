@@ -164,7 +164,7 @@ function buildGroupSection(g){
 const sec=document.createElement("section");const isMcuPhase=g.kind==="mcu"&&/^MCU · Phase [1-6] · (Infinity|Multiverse) Saga$/.test(g.name);
 sec.className="block"+(g.kind==="classics"?" classics-block":"")+(isMcuPhase?" mcu-block":"");
 const all=g.entries;let [c,t,p]=progress(all);
-sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src='posters/'+e.posterId+'.jpg?v=23','<img src="posters/'+e.id+'.jpg?v=23" alt="" onerror="this.remove()">')+'</div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
+sec.innerHTML='<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src='posters/'+e.posterId+'.jpg?v=23','<img src="posters/'+e.posterId+'.jpg?v=23" alt="" onerror="this.remove()">')+'</div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
 if(g.kind==="classics"){
  if(classicsCollapsed)sec.classList.add("collapsed");
  const toggle=sec.querySelector(".barline");
