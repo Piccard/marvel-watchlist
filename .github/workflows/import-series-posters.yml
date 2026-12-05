@@ -3,11 +3,11 @@ name: Import local Marvel series posters
 on:
   push:
     branches:
-      - batch/series-poster-assets
-      - batch/series-poster-completion
+      - work/fill-all-series-posters
     paths:
       - .github/workflows/import-series-posters.yml
       - scripts/import-series-posters.mjs
+      - sw.js
 
 permissions:
   contents: write
@@ -24,7 +24,7 @@ jobs:
       - name: Check out working branch
         uses: actions/checkout@v4
         with:
-          ref: batch/series-poster-completion
+          ref: work/fill-all-series-posters
           fetch-depth: 0
 
       - name: Set up Node
