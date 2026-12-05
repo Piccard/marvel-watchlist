@@ -674,9 +674,9 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  }
  filmTab.addEventListener("click",()=>switchView("films"));
  seriesTab.addEventListener("click",()=>switchView("series"));
- let touchX=0,touchY=0;
- document.querySelector("main").addEventListener("touchstart",e=>{if(e.touches.length===1){touchX=e.touches[0].clientX;touchY=e.touches[0].clientY}},{passive:true});
- document.querySelector("main").addEventListener("touchend",e=>{if(e.changedTouches.length!==1)return;const dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;if(Math.abs(dx)>85&&Math.abs(dx)>Math.abs(dy)*1.35)switchView(dx<0?"series":"films")},{passive:true});
+ let touchX=0,touchY=0,touchTarget=null;
+ document.querySelector("main").addEventListener("touchstart",e=>{if(e.touches.length===1){touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;touchTarget=e.target}},{passive:true});
+ document.querySelector("main").addEventListener("touchend",e=>{if(e.changedTouches.length!==1||!touchTarget)return;const target=touchTarget,dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;touchTarget=null;if(target.closest("button,input,label,a,.posters,.series-episode-list,.series-collection-list"))return;if(Math.abs(dx)>85&&Math.abs(dx)>Math.abs(dy)*1.35)switchView(dx<0?"series":"films")},{passive:true});
  function card(e){
   const p=getProgress(e),hasEpisodes=Number.isInteger(e.episodes)&&e.episodes>0;
   const meta=[e.year,e.format,e.seasons>0?(e.seasons+" Staffeln"):null,hasEpisodes?(e.episodes+" Folgen"):null,e.continuityStatus].filter(Boolean).join(" · ");
