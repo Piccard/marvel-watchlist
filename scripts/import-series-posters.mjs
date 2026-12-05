@@ -370,7 +370,45 @@ const seasonCurated = [
   ] },
   { id: "series-avengers-assemble-2013", files: [
     "https://image.tmdb.org/t/p/original/3hDR6u7vy0UgFp64KwzWCj73TKm.jpg",
-    "https://image.tmdb.org/t/p/original/5xXLD7bR8RpXYAxlo9eIfC6VHSo.jpg"
+    "https://image.tmdb.org/t/p/original/5xXLD7bR8RpXYAxlo9eIfC6VHSo.jpg",
+    "https://artworks.thetvdb.com/banners/series/264030/seasons/635673/posters/5f43f0ab565a5.jpg",
+    "https://artworks.thetvdb.com/banners/series/264030/seasons/713652/posters/5f43f0c19e706.jpg",
+    "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Frw9kT0ogOPmVbSlyxUFOp0jxspA.jpg"
+  ] },
+  { id: "series-ultimate-spider-man-2012", files: [
+    "https://images.justwatch.com/poster/242465145/s718/season-1.jpg",
+    "https://image.tmdb.org/t/p/original/4r2psSq8wD5Zqh6oOquO3dCbxOE.jpg",
+    "https://image.tmdb.org/t/p/original/atO7u3nuGfHZBRdTVh41Jy0Z1UX.jpg",
+    "https://image.tmdb.org/t/p/original/pu2TT3TJ8leDEz5Ok9c2AXiesek.jpg"
+  ] },
+  { id: "series-legion-2016", files: [
+    "https://assets.fxnetworks.com/cms/prod/2021/02/08/legion_s1_1600x2400_clean.jpg",
+    "https://cdn.marvel.com/content/2x/legion_lob_crd_02.jpg",
+    "https://image.tmdb.org/t/p/original/k14e4XjHo4Ao5DJ8w29w1Ph3cfw.jpg"
+  ] },
+  { id: "series-daredevil-2015", files: [
+    "https://image.tmdb.org/t/p/original/5mpAi9CAoVItqTfVEcwJUCBLPLw.jpg",
+    "https://image.tmdb.org/t/p/original/t4ZX4rVMQ0o1zec0WTP8iWoJ3Cp.jpg",
+    "https://image.tmdb.org/t/p/original/kKNRU6wqXCLD19GRxXz66u6k0hg.jpg"
+  ] },
+  { id: "series-big-hero-6-the-series-2017", files: [
+    null,
+    "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p16822410_b_v8_ac.jpg",
+    "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FcNLheOZoyVBmKH1JtEp74R6aexa.jpg"
+  ] },
+  { id: "series-the-spectacular-spider-man-2008", files: [
+    null,
+    "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/11/e2172d2c5b2c2a4752309eea9c7ad56b_original.jpg?t=1673237401"
+  ] },
+  { id: "series-marvel-future-avengers-2017", files: [
+    null,
+    "https://3.bp.blogspot.com/-okpA_0uJs8U/Wy4E9un0ThI/AAAAAAAAJ2c/sXwmT3cS9h89KRPIEim9FkiRem-pkvcAwCLcBGAs/s1600/tumblr_p2u54khNfb1uu7duto2_r1_1280.jpg"
+  ] },
+  { id: "series-x-men-evolution-2000", files: [
+    null,
+    "https://images.plex.tv/photo?scale=1&size=large-1280&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Fmz0hpKOIsCOyMlCHIkxQLFoiWxB.jpg",
+    null,
+    null
   ] }
 ];
 async function saveSeasonImage(entry, seasonNo, imageSource, sourceLabel = null, rightsNote = null) {
@@ -397,7 +435,7 @@ for (const mapping of seasonCurated) {
   const entry = data.entries.find(e => e.id === mapping.id);
   if (!entry || !Number.isInteger(entry.seasons)) continue;
   for (let i = 0; i < Math.min(mapping.files.length, entry.seasons); i++) {
-    if (entry.seasonPosters?.[i]) continue;
+    if (!mapping.files[i] || entry.seasonPosters?.[i]) continue;
     try { await saveSeasonImage(entry, i + 1, mapping.files[i]); }
     catch (error) { console.log(`SEASON FAIL ${entry.title} S${i+1}: ${error.message}`); }
   }
