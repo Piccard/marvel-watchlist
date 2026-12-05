@@ -684,6 +684,8 @@ if(g.kind==="classics"){
 if(isMcuPhase){
  if(mcuCollapsed[g.name])sec.classList.add("collapsed");
  const toggle=sec.querySelector(".barline");
+ const heading=sec.querySelector("h2");heading.style.cursor="pointer";heading.setAttribute("role","button");heading.setAttribute("tabindex","0");
+ heading.addEventListener("click",flip);heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
  toggle.setAttribute("role","button");
  toggle.setAttribute("tabindex","0");
  toggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");
@@ -774,7 +776,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
    seasonRows='<div class="series-season-group"><button class="series-season-row" type="button" aria-expanded="false" aria-controls="season-'+esc(e.id)+'-all" data-season-open="'+esc(e.id)+'" data-season-no="all"><span>'+esc(label)+'</span>'+barHtml(p)+'<span class="series-season-stat">'+p.complete+' / '+p.total+'</span></button><div class="series-season-panel" id="season-'+esc(e.id)+'-all" hidden>'+episodeMarkup(e,1,e.episodes,0)+'</div></div>';
   }else{
    seasonPosters='<div class="series-season-poster">'+art+'<span>Details</span></div>';
-   seasonRows='<div class="series-empty">Für diesen Eintrag ist keine belastbare Folgenzahl hinterlegt.</div>';
+   seasonRows='<div class="series-empty"><label><input class="series-check" type="checkbox" data-single="\'+esc(e.id)+\'" \'+(isDone(e.id)?"checked":"")+\'"> Eintrag vollständig markieren</label><div>Für diesen Eintrag ist keine belastbare Folgenzahl hinterlegt.</div></div>';
   }
   return '<article class="series-card" data-series-card="'+esc(e.id)+'"><div class="series-card-head"><div class="series-title">'+esc(e.title)+'</div><div class="series-meta">'+esc(meta)+'</div>'+barHtml(p)+'<div class="series-meta">'+p.complete+' / '+p.total+' '+(hasEpisodes?"Folgen":"Eintrag")+" erledigt</div></div>"+(note?'<p class="series-note">'+esc(note)+'</p>':"")+'<div class="series-season-posters">'+seasonPosters+'</div><div class="series-season-list">'+seasonRows+'</div></article>';
  }
@@ -806,13 +808,14 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   });
   if(shortData){
    const shortEntries=shortData.entries;
-   out+='<section class="series-area"><h2>MCU · One-Shots und Kurzfilme</h2><p class="series-intro">Eigenständige Kurzfilme, getrennt von den Special Presentations.</p><div class="series-collection"><div class="series-collection-list">'+shortEntries.map(e=>'<div class="series-collection-item"><input class="series-check" type="checkbox" data-short="'+esc(e.id)+'" aria-label="'+esc(e.title)+' gesehen" '+(isDone(e.id)?"checked":"")+'><span>'+esc(e.title)+' <span class="series-meta">('+e.year+')</span></span></div>').join("")+'</div></div>'+summaryHtml("Fortschritt · One-Shots und Kurzfilme",[{name:"MCU · One-Shots und Kurzfilme",entries:shortEntries.map(e=>({id:e.id,episodes:1}))}])+'</section>';
+   out+='<section class="series-area"><h2>MCU · One-Shots und Kurzfilme</h2><p class="series-intro">Eigenständige Kurzfilme, getrennt von den Special Presentations.</p><div class="series-collection"><div class="series-collection-list">'+shortEntries.map(e=>'<div class="series-collection-item"><input class="series-check" type="checkbox" data-short="'+esc(e.id)+'" aria-label="'+esc(e.title)+' gesehen" '+(isDone(e.id)?"checked":"")+'><span>'+esc(e.title)+' <span class="series-meta">('+e.year+')</span></span></div>').join("")+'</div></div>'+summaryHtml("Fortschritt · One-Shots und Kurzfilme",[{name:"MCU · One-Shots und Kurzfilme",entries:shortEntries.map(e=>({id:e.id}))}])+'</section>';
   }
   seriesView.innerHTML=out;
   expanded.forEach(id=>{const panel=document.getElementById(id);if(panel){panel.hidden=false;const btn=seriesView.querySelector('[aria-controls="'+CSS.escape(id)+'"]');if(btn)btn.setAttribute("aria-expanded","true")}});
   seriesView.querySelectorAll("[data-area-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.areaToggle;areaCollapsed[key]=!areaCollapsed[key];render()}));
   seriesView.querySelectorAll("[data-group-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.groupToggle;groupCollapsed[key]=!groupCollapsed[key];render()}));
   seriesView.querySelectorAll("[data-season-open]").forEach(btn=>btn.addEventListener("click",()=>{const id=btn.getAttribute("aria-controls"),panel=document.getElementById(id),open=panel.hidden;panel.hidden=!open;btn.setAttribute("aria-expanded",String(open))}));
+  seriesView.querySelectorAll("[data-single]").forEach(el=>el.addEventListener("change",()=>{if(el.checked)seriesDone[el.dataset.single]=true;else delete seriesDone[el.dataset.single];save();render()}));
   seriesView.querySelectorAll("[data-episode]").forEach(el=>el.addEventListener("change",()=>{const id=episodeId(el.dataset.episode,Number(el.dataset.episodeNumber));if(el.checked)seriesDone[id]=true;else delete seriesDone[id];save();render()}));
   seriesView.querySelectorAll("[data-short]").forEach(el=>el.addEventListener("change",()=>{if(el.checked)seriesDone[el.dataset.short]=true;else delete seriesDone[el.dataset.short];save();render()}));
  }
