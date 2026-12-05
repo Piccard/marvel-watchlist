@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - batch/series-poster-assets
+      - batch/series-poster-completion
     paths:
       - .github/workflows/import-series-posters.yml
       - scripts/import-series-posters.mjs
@@ -23,7 +24,7 @@ jobs:
       - name: Check out working branch
         uses: actions/checkout@v4
         with:
-          ref: batch/series-poster-assets
+          ref: batch/series-poster-completion
           fetch-depth: 0
 
       - name: Set up Node
@@ -43,5 +44,5 @@ jobs:
             echo "No matching image assets were found."
           else
             git commit -m "Add locally stored Marvel series artwork"
-            git push origin HEAD:batch/series-poster-assets
+            git push origin HEAD:batch/series-poster-completion
           fi

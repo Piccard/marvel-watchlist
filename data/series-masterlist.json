@@ -127,7 +127,9 @@
       "episodes": 52,
       "notes": "Lief bis Januar 1980.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-battle-fever-j-1979-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-fred-and-barney-meet-the-thing-1979",
@@ -137,7 +139,9 @@
       "seasons": 1,
       "episodes": 13,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-fred-and-barney-meet-the-thing-1979-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-spider-woman-1979",
@@ -158,7 +162,9 @@
       "seasons": 1,
       "episodes": 51,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-denshi-sentai-denjiman-1980-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-spider-man-1981",
@@ -190,7 +196,9 @@
       "seasons": 1,
       "episodes": 50,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-taiyo-sentai-sun-vulcan-1981-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-the-incredible-hulk-1982",
@@ -464,7 +472,9 @@
       "seasons": null,
       "episodes": 3,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-adventures-animated-web-shorts-2008-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-the-spectacular-spider-man-2008",
@@ -485,7 +495,9 @@
       "seasons": null,
       "episodes": 6,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-astonishing-x-men-gifted-2009-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-iron-man-armored-adventures-2009",
@@ -507,7 +519,9 @@
       "episodes": 55,
       "notes": "Originalserie 2009–2017 (55 gezählte Beiträge); ab 2023 wieder neue Veröffentlichungen. Die Wiederaufnahme gehört zur selben Reihe und wird nicht als zweite Serie angelegt; spätere Episoden nicht in den 55er-Originalwert eingerechnet.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-super-heroes-what-the-2009-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-spider-woman-agent-of-s-w-o-r-d-2009",
@@ -606,7 +620,9 @@
       "seasons": 1,
       "episodes": 12,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-anime-wolverine-2011-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-anime-x-men-2011",
@@ -616,7 +632,9 @@
       "seasons": 1,
       "episodes": 12,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-anime-x-men-2011-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-thor-loki-blood-brothers-2011",
@@ -637,7 +655,9 @@
       "seasons": null,
       "episodes": 6,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-astonishing-x-men-dangerous-2012-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-astonishing-x-men-torn-2012",
@@ -647,7 +667,9 @@
       "seasons": null,
       "episodes": 6,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-astonishing-x-men-torn-2012-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-astonishing-x-men-unstoppable-2012",
@@ -657,7 +679,9 @@
       "seasons": null,
       "episodes": 7,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-astonishing-x-men-unstoppable-2012-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-the-fury-files-2012",
@@ -667,7 +691,9 @@
       "seasons": 2,
       "episodes": 21,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-the-fury-files-2012-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-ultimate-spider-man-2012",
@@ -677,7 +703,9 @@
       "seasons": 4,
       "episodes": 104,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-ultimate-spider-man-2012-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-2013",
@@ -698,7 +726,17 @@
         13,
         13
       ],
-      "poster": "posters/series-agents-of-s-h-i-e-l-d-2013.jpg"
+      "poster": "posters/series-agents-of-s-h-i-e-l-d-2013.jpg",
+      "seasonPosters": [
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-1.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-2.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-3.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-4.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-5.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-6.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-7.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-declassified-2013",
@@ -708,7 +746,9 @@
       "seasons": null,
       "episodes": 23,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-agents-of-s-h-i-e-l-d-declassified-2013-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-avengers-assemble-2013",
@@ -718,7 +758,9 @@
       "seasons": 5,
       "episodes": 127,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-avengers-assemble-2013-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-hulk-and-the-agents-of-s-m-a-s-h-2013",
@@ -728,7 +770,9 @@
       "seasons": 2,
       "episodes": 52,
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-hulk-and-the-agents-of-s-m-a-s-h-2013-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-inhumans-2013",
@@ -750,7 +794,9 @@
       "episodes": 25,
       "notes": "Fünf Unterreihen mit je fünf Teilen: Maximum Overload, Avengers Reassembled, The Thanos Threat, Trouble in Wakanda, Vexed by Venom.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-lego-marvel-super-heroes-2013-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-disk-wars-the-avengers-2013",
@@ -771,7 +817,9 @@
       "seasons": null,
       "episodes": 6,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-ultimate-wolverine-vs-hulk-2013-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-wolverine-origin-2013",
@@ -803,7 +851,9 @@
       "seasons": null,
       "episodes": 1,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-75-years-from-pulp-to-pop-2014-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-studios-assembling-a-universe-2014",
@@ -813,7 +863,9 @@
       "seasons": null,
       "episodes": 1,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-studios-assembling-a-universe-2014-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-wolverine-versus-sabretooth-2014",
@@ -823,7 +875,9 @@
       "seasons": null,
       "episodes": 6,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-wolverine-versus-sabretooth-2014-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-wolverine-weapon-x-tomorrow-dies-today-2014",
@@ -833,7 +887,9 @@
       "seasons": null,
       "episodes": 6,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-wolverine-weapon-x-tomorrow-dies-today-2014-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-agent-carter-2015",
@@ -848,7 +904,9 @@
       "seasonBreakdown": [
         8,
         10
-      ]
+      ],
+      "poster": "posters/series-agent-carter-2015-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-double-agent-2015",
@@ -858,7 +916,9 @@
       "seasons": null,
       "episodes": 5,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-agents-of-s-h-i-e-l-d-double-agent-2015-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-daredevil-2015",
@@ -903,7 +963,9 @@
       "episodes": 253,
       "notes": "Sekundärquellenzählung 2015–2019; nicht vollständig primär verifiziert.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-101-2015-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-s-guardians-of-the-galaxy-2015",
@@ -936,7 +998,9 @@
       "seasons": null,
       "episodes": 10,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-whih-newsfront-2015-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-wolverine-versus-sabretooth-reborn-2015",
@@ -946,7 +1010,9 @@
       "seasons": null,
       "episodes": 4,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-wolverine-versus-sabretooth-reborn-2015-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-academy-2016",
@@ -956,7 +1022,9 @@
       "seasons": null,
       "episodes": 5,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-agents-of-s-h-i-e-l-d-academy-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-slingshot-2016",
@@ -966,7 +1034,9 @@
       "seasons": null,
       "episodes": 6,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-agents-of-s-h-i-e-l-d-slingshot-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-ask-marvel-2016",
@@ -976,7 +1046,9 @@
       "seasons": null,
       "episodes": 50,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-ask-marvel-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-earth-s-mightiest-show-2016",
@@ -986,7 +1058,9 @@
       "seasons": null,
       "episodes": 309,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-earth-s-mightiest-show-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-every-captain-america-ever-2016",
@@ -997,7 +1071,9 @@
       "episodes": 5,
       "notes": "Fuenf Teile, 2016.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-every-captain-america-ever-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-every-suit-ever-2016",
@@ -1008,7 +1084,9 @@
       "episodes": 5,
       "notes": "Fuenf Teile, 2016.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-every-suit-ever-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-legion-2016",
@@ -1035,7 +1113,9 @@
       "seasonBreakdown": [
         13,
         13
-      ]
+      ],
+      "poster": "posters/series-luke-cage-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-becoming-2016",
@@ -1046,7 +1126,9 @@
       "episodes": 65,
       "notes": "Offizielles Archiv führt aktuell 71 Inhalte insgesamt; 65 für 2016–2019.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-becoming-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-funko-shorts-2016",
@@ -1068,7 +1150,9 @@
       "seasons": null,
       "episodes": 57,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-gaming-let-s-play-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-live-2016",
@@ -1078,7 +1162,9 @@
       "seasons": null,
       "episodes": 661,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-live-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-minute-2016",
@@ -1088,7 +1174,9 @@
       "seasons": null,
       "episodes": 156,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-minute-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-quickdraw-2016",
@@ -1098,7 +1186,9 @@
       "seasons": null,
       "episodes": 72,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-quickdraw-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-tl-dr-2016",
@@ -1109,7 +1199,9 @@
       "episodes": 35,
       "notes": "TheTVDB lists 37; two unassigned entries excluded.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-tl-dr-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-top-10-2016",
@@ -1119,7 +1211,9 @@
       "seasons": null,
       "episodes": 90,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-top-10-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-video-comics-ultimate-comics-2016",
@@ -1129,7 +1223,9 @@
       "seasons": null,
       "episodes": 12,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-video-comics-ultimate-comics-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-thwip-the-big-marvel-show-2016",
@@ -1140,7 +1236,9 @@
       "episodes": 81,
       "notes": "Episodenzahl aus Produktionscredits; vorläufiger Quellenhinweis.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-thwip-the-big-marvel-show-2016-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-declassified-2017",
@@ -1150,7 +1248,9 @@
       "seasons": null,
       "episodes": 23,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-agents-of-s-h-i-e-l-d-declassified-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-ant-man-2017",
@@ -1160,7 +1260,9 @@
       "seasons": null,
       "episodes": 6,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-ant-man-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-big-hero-6-the-series-2017",
@@ -1188,7 +1290,9 @@
       "seasonBreakdown": [
         10,
         10
-      ]
+      ],
+      "poster": "posters/series-cloak-dagger-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-cosplay-in-a-cab-2017",
@@ -1198,7 +1302,9 @@
       "seasons": null,
       "episodes": 5,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-cosplay-in-a-cab-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-edge-of-venomverse-2017",
@@ -1209,7 +1315,9 @@
       "episodes": 10,
       "notes": "Fünf narrative Hauptteile plus fünf ergänzende Archivvideos.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-edge-of-venomverse-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-inhumans-2017",
@@ -1220,7 +1328,9 @@
       "episodes": 8,
       "canon": "Ungeklärt",
       "continuityStatus": "Ungeklärt",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "poster": "posters/series-inhumans-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-iron-fist-2017",
@@ -1235,7 +1345,9 @@
       "seasonBreakdown": [
         13,
         10
-      ]
+      ],
+      "poster": "posters/series-iron-fist-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-future-avengers-2017",
@@ -1268,7 +1380,9 @@
       "seasons": null,
       "episodes": 3,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-s-playback-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-s-spider-man-2017",
@@ -1290,7 +1404,9 @@
       "episodes": 6,
       "notes": "Eigenständige Origin-Shorts; nicht mit der Hauptserie zusammenzählen.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-s-spider-man-origin-shorts-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-rocket-groot-2017",
@@ -1300,7 +1416,9 @@
       "seasons": null,
       "episodes": 12,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-rocket-groot-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-runaways-2017",
@@ -1316,7 +1434,9 @@
         10,
         13,
         10
-      ]
+      ],
+      "poster": "posters/series-runaways-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-the-defenders-2017",
@@ -1330,7 +1450,9 @@
       "area": "MCU-Serien",
       "seasonBreakdown": [
         8
-      ]
+      ],
+      "poster": "posters/series-the-defenders-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-the-gifted-2017",
@@ -1357,7 +1479,9 @@
       "seasonBreakdown": [
         13,
         13
-      ]
+      ],
+      "poster": "posters/series-the-punisher-2017-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-big-hero-6-the-shorts-2018",
@@ -1368,7 +1492,9 @@
       "episodes": 24,
       "notes": "24 zusaetzliche Kurzepisoden 2018–2019: Baymax and… (6), Baymax Dreams (3 in 2018), Big Chibi 6: The Shorts (12), Baymax & Mochi (3).",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-big-hero-6-the-shorts-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-eat-the-universe-2018",
@@ -1378,7 +1504,9 @@
       "seasons": null,
       "episodes": 51,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-eat-the-universe-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-forging-marvel-s-s-h-i-e-l-d-2018",
@@ -1388,7 +1516,9 @@
       "seasons": null,
       "episodes": 5,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-forging-marvel-s-s-h-i-e-l-d-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-kamala-khanfidential-2018",
@@ -1398,7 +1528,9 @@
       "seasons": null,
       "episodes": 3,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-kamala-khanfidential-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-by-the-numbers-2018",
@@ -1408,7 +1540,9 @@
       "seasons": null,
       "episodes": 7,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-by-the-numbers-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-make-me-a-hero-2018",
@@ -1418,7 +1552,9 @@
       "seasons": null,
       "episodes": 86,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-make-me-a-hero-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-initiation-2018",
@@ -1441,7 +1577,9 @@
       "episodes": 1,
       "notes": "Eigenständiger Film, nicht als Episodenserie gezählt.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-secret-warriors-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-ultimate-comics-2018",
@@ -1452,7 +1590,9 @@
       "episodes": 6,
       "canon": "Marvel-Multiversum",
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-ultimate-comics-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-young-storytellers-2018",
@@ -1463,7 +1603,9 @@
       "episodes": 7,
       "canon": "Marvel-Multiversum",
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-young-storytellers-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-video-comics-ultimate-comics-2018",
@@ -1474,7 +1616,9 @@
       "episodes": 12,
       "notes": "Vier Video-Comics 2016 und acht War of the Realms / Absolute Carnage Teile 2019 zusammengefasst.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-video-comics-ultimate-comics-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-s-playback-2018",
@@ -1484,7 +1628,9 @@
       "seasons": null,
       "episodes": 3,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-s-playback-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-spider-geddon-2018",
@@ -1494,7 +1640,9 @@
       "seasons": null,
       "episodes": 3,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-spider-geddon-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-today-in-marvel-history-2018",
@@ -1505,7 +1653,9 @@
       "episodes": 34,
       "notes": "24 Beiträge in Staffel 1 (2018–2019) und 10 Beiträge in Staffel 2 (2025).",
       "area": "Weitere Marvel-Serien",
-      "continuityStatus": "Ungeklärt"
+      "continuityStatus": "Ungeklärt",
+      "poster": "posters/series-today-in-marvel-history-2018-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-battle-of-the-bands-2019",
@@ -1515,7 +1665,9 @@
       "seasons": null,
       "episodes": 1,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-battle-of-the-bands-2019-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-chasing-ghosts-2019",
@@ -1525,7 +1677,9 @@
       "seasons": null,
       "episodes": 1,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-chasing-ghosts-2019-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-heart-of-iron-2019",
@@ -1535,7 +1689,9 @@
       "seasons": null,
       "episodes": 1,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-heart-of-iron-2019-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-operation-shuri-2019",
@@ -1545,7 +1701,9 @@
       "seasons": null,
       "episodes": 1,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-operation-shuri-2019-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-playing-with-fire-2019",
@@ -1555,7 +1713,9 @@
       "seasons": null,
       "episodes": 1,
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-playing-with-fire-2019-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-ultimate-comics-2019",
@@ -1566,7 +1726,9 @@
       "episodes": 6,
       "canon": "Marvel-Multiversum",
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-ultimate-comics-2019-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-rising-young-storytellers-2019",
@@ -1577,7 +1739,9 @@
       "episodes": 7,
       "canon": "Marvel-Multiversum",
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-rising-young-storytellers-2019-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-s-hero-project-2019",
@@ -1613,7 +1777,9 @@
       "notes": "Drei zusätzliche Kurzepisoden 2020/2021; getrennt von Baymax! und der Hauptserie.",
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-baymax-dreams-2020-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-chibi-tiny-tales-2020",
@@ -1663,7 +1829,9 @@
       "episodes": 12,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-battleworld-2020-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-bend-and-flex-2020",
@@ -1675,7 +1843,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "17 Kurzepisoden; Werbe-Kurzserie zur Hasbro-Figurenreihe."
+      "notes": "17 Kurzepisoden; Werbe-Kurzserie zur Hasbro-Figurenreihe.",
+      "poster": "posters/series-marvel-bend-and-flex-2020-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-s-616-2020",
@@ -1699,7 +1869,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Neun Charakter-Kurzepisoden zur Maximum-Venom-Kampagne."
+      "notes": "Neun Charakter-Kurzepisoden zur Maximum-Venom-Kampagne.",
+      "poster": "posters/series-venom-files-2020-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-avengers-mech-strike-2021",
@@ -1711,7 +1883,9 @@
       "notes": "68 Folgen insgesamt (2021–2023) über mehrere Segmentreihen; die fünf Mech Files sind nur ein Unterabschnitt.",
       "verification": "2020er-Arbeitsbestand",
       "area": "Weitere Marvel-Serien",
-      "continuityStatus": "Ungeklärt"
+      "continuityStatus": "Ungeklärt",
+      "poster": "posters/series-avengers-mech-strike-2021-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-deadpool-and-korg-react-2021",
@@ -1722,7 +1896,9 @@
       "episodes": 1,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-deadpool-and-korg-react-2021-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-hawkeye-2021",
@@ -1749,7 +1925,9 @@
       "episodes": 20,
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-hit-monkey-2021-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-loki-2021",
@@ -1766,7 +1944,12 @@
         6,
         6
       ],
-      "poster": "posters/series-loki-2021.jpg"
+      "poster": "posters/series-loki-2021.jpg",
+      "seasonPosters": [
+        "posters/series-loki-2021-season-1.jpg",
+        "posters/series-loki-2021-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-m-o-d-o-k-2021",
@@ -1777,7 +1960,9 @@
       "episodes": 10,
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-m-o-d-o-k-2021-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-realm-of-champions-realm-on-the-march-2021",
@@ -1789,7 +1974,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Acht Webepisoden als Tie-in zum Mobile Game."
+      "notes": "Acht Webepisoden als Tie-in zum Mobile Game.",
+      "poster": "posters/series-marvel-realm-of-champions-realm-on-the-march-2021-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-studios-assembled-2021",
@@ -1812,7 +1999,9 @@
       "episodes": 49,
       "notes": "Archiv-Gesamtstand bis 2025; 26 + 21 + 2 Beiträge.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-studios-legends-2021-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-meet-spidey-and-his-amazing-friends-2021",
@@ -1849,7 +2038,9 @@
       "episodes": 13,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-the-daily-bugle-no-way-home-2021-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-the-falcon-and-the-winter-soldier-2021",
@@ -1932,7 +2123,9 @@
       "episodes": 5,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-s-midnight-suns-prequel-shorts-2022-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-moon-knight-2022",
@@ -1991,7 +2184,9 @@
       "episodes": 4,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-the-daily-bugle-morbius-2022-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-the-daily-bugle-no-way-home-part-2-2022",
@@ -2002,7 +2197,9 @@
       "episodes": 6,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-the-daily-bugle-no-way-home-part-2-2022-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-the-untold-tales-of-the-eternals-2022",
@@ -2014,7 +2211,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Gesamtformat mit zwei Segmenten: Meet the Eternals und The Untold Tales of the Eternals; sechs Story-Kurzfolgen plus zehn Charakterporträts."
+      "notes": "Gesamtformat mit zwei Segmenten: Meet the Eternals und The Untold Tales of the Eternals; sechs Story-Kurzfolgen plus zehn Charakterporträts.",
+      "poster": "posters/series-the-untold-tales-of-the-eternals-2022-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-avengers-click-2023",
@@ -2026,7 +2225,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Marvel-HQ-Kurzformat mit mehreren Veröffentlichungsphasen; 2024 sind drei kurze Spider-Man-/Miles-/Ghost-Spider-Clips nachweisbar. Die vollständige Gesamtzahl über alle Phasen ist nicht gesichert; nicht in verifizierte Summen einrechnen."
+      "notes": "Marvel-HQ-Kurzformat mit mehreren Veröffentlichungsphasen; 2024 sind drei kurze Spider-Man-/Miles-/Ghost-Spider-Clips nachweisbar. Die vollständige Gesamtzahl über alle Phasen ist nicht gesichert; nicht in verifizierte Summen einrechnen.",
+      "poster": "posters/series-avengers-click-2023-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-avengers-stunt-squad-2023",
@@ -2038,7 +2239,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Fuenfteilige Motion-Comic-Miniserie; alle fuenf Episoden bestaetigt."
+      "notes": "Fuenfteilige Motion-Comic-Miniserie; alle fuenf Episoden bestaetigt.",
+      "poster": "posters/series-avengers-stunt-squad-2023-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-it-s-jeff-the-avengers-2023",
@@ -2050,7 +2253,9 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Neun Webepisoden (2023–2024); Marvel HQ."
+      "notes": "Neun Webepisoden (2023–2024); Marvel HQ.",
+      "poster": "posters/series-it-s-jeff-the-avengers-2023-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-kang-vs-the-avengers-2023",
@@ -2062,7 +2267,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "15 Webepisoden; Marvel HQ."
+      "notes": "15 Webepisoden; Marvel HQ.",
+      "poster": "posters/series-kang-vs-the-avengers-2023-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-lucha-libre-edition-the-origin-of-the-mask-2023",
@@ -2074,7 +2281,9 @@
       "notes": "Fünfteilige spanischsprachige Disney+ Originalserie über ein Wrestling-Turnier mit Marvel-inspirierten Figuren; Premiere in Lateinamerika 2023.",
       "area": "Weitere Marvel-Serien",
       "continuityStatus": "Ungeklärt",
-      "verification": "2020er-Arbeitsbestand"
+      "verification": "2020er-Arbeitsbestand",
+      "poster": "posters/series-marvel-lucha-libre-edition-the-origin-of-the-mask-2023-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-moon-girl-and-devil-dinosaur-2023",
@@ -2173,7 +2382,9 @@
       "area": "Weitere Marvel-Serien",
       "notes": "Fünf eigenständige Kurzepisoden; nicht in Marvel Super Heroes Assemble enthalten.",
       "countedSeparately": false,
-      "parentTitle": "Marvel Super Heroes Assemble"
+      "parentTitle": "Marvel Super Heroes Assemble",
+      "poster": "posters/series-groot-suits-up-as-the-avengers-2024-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-hot-wheels-marvel-racerverse-2024",
@@ -2185,7 +2396,9 @@
       "notes": "Drei animierte Kurzepisoden, produziert im Rahmen der Hot Wheels RacerVerse-Markenkooperation.",
       "verification": "2020er-Arbeitsbestand",
       "area": "Weitere Marvel-Serien",
-      "continuityStatus": "Ungeklärt"
+      "continuityStatus": "Ungeklärt",
+      "poster": "posters/series-hot-wheels-marvel-racerverse-2024-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-presents-the-world-s-greatest-book-club-with-paul-scheer-2024",
@@ -2196,7 +2409,9 @@
       "episodes": 7,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-marvel-presents-the-world-s-greatest-book-club-with-paul-scheer-2024-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-super-heroes-assemble-2024",
@@ -2209,7 +2424,9 @@
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
       "notes": "Sechs Episoden; eigenständige Reihe. Groot Suits Up as the Avengers! ist ein separates fünfteiliges Kurzformat.",
-      "countedSeparately": true
+      "countedSeparately": true,
+      "poster": "posters/series-marvel-super-heroes-assemble-2024-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-moon-girl-s-lab-2024",
@@ -2221,7 +2438,9 @@
       "notes": "Acht Musik-Kurzepisoden, 2024; Spin-off-Kurzformat zu Moon Girl and Devil Dinosaur.",
       "verification": "2020er-Arbeitsbestand",
       "area": "Weitere Marvel-Serien",
-      "continuityStatus": "Ungeklärt"
+      "continuityStatus": "Ungeklärt",
+      "poster": "posters/series-moon-girl-s-lab-2024-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-play-doh-marvel-doh-ified-action-2024",
@@ -2233,7 +2452,9 @@
       "notes": "Hasbro bestätigte acht narrative Episoden; Start 4. Oktober 2024.",
       "verification": "2020er-Arbeitsbestand",
       "area": "Weitere Marvel-Serien",
-      "continuityStatus": "Ungeklärt"
+      "continuityStatus": "Ungeklärt",
+      "poster": "posters/series-play-doh-marvel-doh-ified-action-2024-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-x-men-97-2024",
@@ -2288,7 +2509,9 @@
       "episodes": 6,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-holiday-heroes-2025-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-ironheart-2025",
@@ -2329,7 +2552,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "12 reguläre Webepisoden; zusätzlich zwei Specials (A Merry Marvel Christmas Carol; Avengers Assemble: Loki's Revenge!), getrennt zählen."
+      "notes": "12 reguläre Webepisoden; zusätzlich zwei Specials (A Merry Marvel Christmas Carol; Avengers Assemble: Loki's Revenge!), getrennt zählen.",
+      "poster": "posters/series-marvel-super-heroes-vs-villains-2025-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-zombies-2025",
@@ -2370,7 +2595,9 @@
       "episodes": 10,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-meet-the-fantastic-four-2025-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-your-friendly-neighborhood-spider-man-2025",
@@ -2396,7 +2623,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Vier Episoden laut Serienübersicht; frühere Fünferzählung nicht bestätigt."
+      "notes": "Vier Episoden laut Serienübersicht; frühere Fünferzählung nicht bestätigt.",
+      "poster": "posters/series-fantastic-four-adventures-with-h-e-r-b-i-e-2026-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-jeff-his-super-hero-friends-2026",
@@ -2408,7 +2637,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Sechs Episoden; von Wild Comet Media für Marvel HQ produziert, auf Disney+."
+      "notes": "Sechs Episoden; von Wild Comet Media für Marvel HQ produziert, auf Disney+.",
+      "poster": "posters/series-jeff-his-super-hero-friends-2026-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-challengers-2026",
@@ -2420,7 +2651,9 @@
       "notes": "Interaktive Challenge-/Spielclips auf Marvel HQ; eigenständige fortlaufende Reihe, aber keine verlässliche Episodenzählung.",
       "area": "Weitere Marvel-Serien",
       "continuityStatus": "Ungeklärt",
-      "verification": "2020er-Arbeitsbestand"
+      "verification": "2020er-Arbeitsbestand",
+      "poster": "posters/series-marvel-challengers-2026-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-marvel-podcast-superpower-hour-2026",
@@ -2432,7 +2665,9 @@
       "notes": "Regelmäßiges Kurzformat auf Marvel HQ; keine vollständige, nummerierte Episodenliste. Einzelclips nicht ohne gesicherte Playlist zählen.",
       "area": "Weitere Marvel-Serien",
       "continuityStatus": "Ungeklärt",
-      "verification": "2020er-Arbeitsbestand"
+      "verification": "2020er-Arbeitsbestand",
+      "poster": "posters/series-marvel-podcast-superpower-hour-2026-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-spider-noir-2026",
@@ -2456,7 +2691,9 @@
       "episodes": 1,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "poster": "posters/series-spidey-and-the-avengers-halloween-team-up-2026-placeholder.svg",
+      "posterStatus": "placeholder"
     },
     {
       "id": "series-visionquest-2026",

@@ -102,6 +102,7 @@ const curated = [
   }
 ];
 
+
 const normalize = value => String(value ?? "")
   .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
   .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -116,6 +117,50 @@ const sourceRows = [];
 let added = 0;
 let skipped = 0;
 let failed = 0;
+
+const seasonCurated = [
+  { id: "series-agents-of-s-h-i-e-l-d-2013", files: [
+    "https://image.tmdb.org/t/p/original/iVNu8dvnbbdIEgcZgOKqWMEC7NQ.jpg",
+    "https://image.tmdb.org/t/p/w500/p8Qy60OIf0OaJ29KPw6ld51MSP7.jpg",
+    "https://image.tmdb.org/t/p/original/d3BMQDcbcsbgzT65pjCZyREkHty.jpg",
+    "https://image.tmdb.org/t/p/original/mgyMzTTIFVdKoejD0gKIyaCgWOP.jpg",
+    "https://images.justwatch.com/poster/301564571/s718/season-5.jpg",
+    "https://image.tmdb.org/t/p/original/QU0NjcvDonZLKhjRuxRv6AVo5l.jpg",
+    "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p18205751_b_v12_ab.jpg"
+  ] },
+  { id: "series-loki-2021", files: [
+    "https://image.tmdb.org/t/p/original/27pIhwQb2fxQoPIGcrXv4rAbzQi.jpg",
+    "https://image.tmdb.org/t/p/original/jzyWWon3D521R9zo6vyvKMp7NyT.jpg"
+  ] }
+];
+async function saveSeasonImage(entry, seasonNo, imageSource) {
+  let url = imageSource.startsWith("http")
+    ? imageSource
+    : "https://marvelcinematicuniverse.fandom.com/wiki/Special:FilePath/" + encodeURIComponent(imageSource);
+  const response = await fetch(url, { redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const type = (response.headers.get("content-type") || "").split(";")[0].toLowerCase();
+  if (!type.startsWith("image/")) throw new Error(`Kein Bildinhalt (${type || "unbekannt"})`);
+  const ext = type.includes("png") ? "png" : type.includes("webp") ? "webp" : type.includes("gif") ? "gif" : "jpg";
+  const bytes = Buffer.from(await response.arrayBuffer());
+  if (bytes.length < 5000) throw new Error("Bilddatei unerwartet klein");
+  const filename = `${entry.id}-season-${seasonNo}.${ext}`;
+  await fs.writeFile(path.join(posterDir, filename), bytes);
+  entry.seasonPosters ||= [];
+  entry.seasonPosters[seasonNo - 1] = `posters/${filename}`;
+  entry.seasonPosterStatus = "verified-by-source";
+  const host = new URL(response.url || url).hostname;
+  sourceRows.push({ id: entry.id, title: entry.title, year: entry.year, file: entry.seasonPosters[seasonNo - 1], source: `Staffel ${seasonNo} – ${host}`, source_url: response.url || url, rights: "Staffelzuordnung anhand der ausgewiesenen Staffelposter-Seite geprüft; Nutzungsrechte nicht bestätigt" });
+  added++;
+}
+for (const mapping of seasonCurated) {
+  const entry = data.entries.find(e => e.id === mapping.id);
+  if (!entry || !Array.isArray(entry.seasonBreakdown)) continue;
+  for (let i = 0; i < Math.min(mapping.files.length, entry.seasonBreakdown.length); i++) {
+    try { await saveSeasonImage(entry, i + 1, mapping.files[i]); }
+    catch (error) { console.log(`SEASON FAIL ${entry.title} S${i+1}: ${error.message}`); }
+  }
+}
 
 async function saveImage(entry, url, source, rights) {
   const response = await fetch(url, { headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
@@ -181,6 +226,19 @@ for (const entry of data.entries) {
   await sleep(120);
 }
 
+
+// For entries without a suitable image, create a clearly labelled local artwork placeholder.
+// It fills the visual slot without pretending that an unrelated image belongs to the series.
+for (const entry of data.entries) {
+  if (entry.poster || entry.pilotPoster) continue;
+  const safe = entry.title.replace(/[&<>"]/g, ch => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[ch]));
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#4a1724"/><stop offset="1" stop-color="#111820"/></linearGradient></defs><rect width="600" height="900" fill="url(#g)"/><path d="M0 620L600 250M0 740L600 370" stroke="#a83c4e" stroke-opacity=".28" stroke-width="26"/><text x="50" y="130" fill="#e7cbd0" font-family="Arial,sans-serif" font-size="28" letter-spacing="8">MARVEL WATCHLIST</text><text x="50" y="430" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="700">${safe}</text><text x="50" y="500" fill="#c6c8ce" font-family="Arial,sans-serif" font-size="30">${entry.year}</text><rect x="50" y="710" width="500" height="90" rx="14" fill="#6d5128" fill-opacity=".85"/><text x="75" y="765" fill="#fff" font-family="Arial,sans-serif" font-size="26">BILDMOTIV NOCH OFFEN</text></svg>`;
+  const filename = `${entry.id}-placeholder.svg`;
+  await fs.writeFile(path.join(posterDir, filename), svg);
+  entry.poster = `posters/${filename}`;
+  entry.posterStatus = "placeholder";
+  sourceRows.push({ id: entry.id, title: entry.title, year: entry.year, file: entry.poster, source: "Marvel Watchlist – automatisch erzeugter Platzhalter", source_url: "", rights: "Kein Serienmotiv zugeordnet; ausdrücklich als Platzhalter gekennzeichnet" });
+}
 await fs.writeFile(dataPath, JSON.stringify(data, null, 2) + "\n");
 const csvEscape = value => '"' + String(value ?? "").replaceAll('"', '""') + '"';
 const csv = [
