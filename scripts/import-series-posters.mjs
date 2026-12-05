@@ -75,52 +75,38 @@ for (const item of curated) {
 for (const entry of data.entries) {
   if (entry.poster || entry.pilotPoster) { skipped++; continue; }
   try {
-    const response = await fetch(`https://api.tvmaze.com/search/shows?q=${encodeURIComponent(entry.title)}`, {
-      headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" }
+    const query = \`"\${entry.title}" \${entry.year} Marvel television series\`;
+    const wikiUrl = "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrnamespace=0&gsrlimit=6&prop=pageimages%7Cextracts&piprop=original&exintro=1&explaintext=1&exsentences=2&format=json&origin=*&gsrsearch=" + encodeURIComponent(query);
+    const response = await fetch(wikiUrl, {
+      signal: AbortSignal.timeout(10000),
+      headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0 (series artwork source matching)" }
     });
-    if (!response.ok) throw new Error(`TVmaze HTTP ${response.status}`);
-    const results = await response.json();
-    const matches = results
-      .map(x => x.show)
-      .filter(show => normalize(show.name) === normalize(entry.title) && show.image && (show.image.original || show.image.medium))
-      .map(show => ({ show, year: show.premiered ? Number(show.premiered.slice(0, 4)) : null }))
-      .filter(x => x.year === entry.year || x.year === entry.year - 1 || x.year === entry.year + 1)
-      .sort((a, b) => Math.abs(a.year - entry.year) - Math.abs(b.year - entry.year));
-    if (matches.length) {
-      const show = matches[0].show;
-      const imageUrl = show.image.original || show.image.medium;
-      await saveImage(entry, imageUrl, `TVmaze show record: ${show.name}`, "Copyright/licence not confirmed; source retained for review");
+    if (!response.ok) throw new Error(\`Wikipedia HTTP \${response.status}\`);
+    const wikiData = await response.json();
+    const pages = Object.values(wikiData.query?.pages || {});
+    const target = normalize(entry.title);
+    const matches = pages
+      .filter(page => {
+        const pageTitle = normalize(page.title);
+        const extract = (page.extract || "").toLowerCase();
+        const titleMatch = pageTitle === target || pageTitle.startsWith(target + " ") || pageTitle.includes(target);
+        const yearMatch = pageTitle.includes(String(entry.year)) || extract.includes(String(entry.year));
+        const seriesContext = /marvel|comic|animated television|television series|tv series|superhero/.test(extract + " " + pageTitle);
+        return titleMatch && yearMatch && seriesContext && (page.original?.source || page.thumbnail?.source);
+      })
+      .sort((a, b) => normalize(a.title).length - normalize(b.title).length);
+    if (!matches.length) {
+      skipped++;
     } else {
-      const query = `"${entry.title}" ${entry.year} Marvel television series`;
-      const wikiUrl = "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrnamespace=0&gsrlimit=6&prop=pageimages%7Cextracts&piprop=original&exintro=1&explaintext=1&exsentences=2&format=json&origin=*&gsrsearch=" + encodeURIComponent(query);
-      const wikiResponse = await fetch(wikiUrl, { headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0 (series artwork source matching)" } });
-      if (!wikiResponse.ok) throw new Error(`Wikipedia HTTP ${wikiResponse.status}`);
-      const wikiData = await wikiResponse.json();
-      const pages = Object.values(wikiData.query?.pages || {});
-      const target = normalize(entry.title);
-      const wikiMatches = pages
-        .filter(page => {
-          const pageTitle = normalize(page.title);
-          const extract = (page.extract || "").toLowerCase();
-          const titleMatch = pageTitle === target || pageTitle.startsWith(target + " ") || pageTitle.includes(target);
-          const yearMatch = pageTitle.includes(String(entry.year)) || extract.includes(String(entry.year));
-          const seriesContext = /marvel|comic|animated television|television series|tv series|superhero/.test(extract + " " + pageTitle);
-          return titleMatch && yearMatch && seriesContext && (page.original?.source || page.thumbnail?.source);
-        })
-        .sort((a, b) => normalize(a.title).length - normalize(b.title).length);
-      if (!wikiMatches.length) {
-        skipped++;
-      } else {
-        const page = wikiMatches[0];
-        const imageUrl = page.original?.source || page.thumbnail.source;
-        await saveImage(entry, imageUrl, `Wikipedia article image: ${page.title}`, "Copyright/licence not confirmed; verify the image file licence on Wikimedia/Wikipedia");
-      }
+      const page = matches[0];
+      const imageUrl = page.original?.source || page.thumbnail.source;
+      await saveImage(entry, imageUrl, \`Wikipedia article image: \${page.title}\`, "Copyright/licence not confirmed; verify the image file licence on Wikimedia/Wikipedia");
     }
   } catch (error) {
-    console.log(`FAIL ${entry.title} (${entry.year}): ${error.message}`);
+    console.log(\`FAIL \${entry.title} (\${entry.year}): \${error.message}\`);
     failed++;
   }
-  await sleep(180);
+  await sleep(120);
 }
 
 await fs.writeFile(dataPath, JSON.stringify(data, null, 2) + "\n");
