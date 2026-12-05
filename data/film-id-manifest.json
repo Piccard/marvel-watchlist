@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 1,
+  "visibleNumbering": false,
+  "legacyProgressKey": "marvel-watchlist-progress-v9",
+  "newProgressKey": "marvel-watchlist-progress-v10",
+  "entries": [
+    {
+      "legacyId": "01",
+      "id": "film-captain-america-1944",
+      "title": "Captain America (1944)",
+      "group": "Marvel Classics",
+      "poster": "posters/01.jpg"
+    },
+    {
+      "legacyId": "02",
+      "id": "film-spider-man-1977",
+      "title": "Spider-Man (1977)",
+      "group": "Marvel Classics",
+      "poster": "posters/02.jpg"
+    },
+    {
+      "legacyId": "03",
+      "id": "film-the-incredible-hulk-1977",
+      "title": "The Incredible Hulk (1977)",
+      "group": "Marvel Classics",
+      "poster": "posters/03.jpg"
+    },
+    {
+      "legacyId": "04",
+      "id": "film-the-return-of-the-incredible-hulk-1977",
+      "title": "The Return of the Incredible Hulk (1977)",
+      "group": "Marvel Classics",
+      "poster": "posters/04.jpg"
+    },
+    {
+      "legacyId": "05",
+      "id": "film-dr-strange-1978",
+      "title": "Dr. Strange (1978)",
+      "group": "Marvel Classics",
+      "poster": "posters/05.jpg"
+    },
+    {
+      "legacyId": "06",
+      "id": "film-spider-man-strikes-back-1978",
+      "title": "Spider-Man Strikes Back (1978)",
+      "group": "Marvel Classics",
+      "poster": "posters/06.jpg"
+    },
+    {
+      "legacyId": "07",
+      "id": "film-spider-man-toei-1978",
+      "title": "Spider-Man (Toei) (1978)",
+      "group": "Marvel Classics",
+      "poster": "posters/07.jpg"
+    },
+    {
+      "legacyId": "08",
+      "id": "film-captain-america-1979",
+      "title": "Captain America (1979)",
+      "group": "Marvel Classics",
+      "poster": "posters/08.jpg"
+    },
+    {
+      "legacyId": "09",
+      "id": "film-captain-america-ii-death-too-soon-1979",
+      "title": "Captain America II: Death Too Soon (1979)",
+      "group": "Marvel Classics",
+      "poster": "posters/09.jpg"
+    },
+    {
+      "legacyId": "10",
+      "id": "film-dracula-sovereign-of-the-damned-1980",
+      "title": "Dracula: Sovereign of the Damned (1980)",
+      "group": "Marvel Classics",
+      "poster": "posters/10.jpg"
+    },
+    {
+      "legacyId": "11",
+      "id": "film-spider-man-the-dragon-s-challenge-1981",
+      "title": "Spider-Man: The Dragon's Challenge (1981)",
+      "group": "Marvel Classics",
+      "poster": "posters/11.jpg"
+    },
+    {
+      "legacyId": "12",
+      "id": "film-the-monster-of-frankenstein-1981",
+      "title": "The Monster of Frankenstein (1981)",
+      "group": "Marvel Classics",
+      "poster": "posters/12.jpg"
+    },
+    {
+      "legacyId": "13",
+      "id": "film-howard-the-duck-1986",
+      "title": "Howard the Duck (1986)",
+      "group": "Marvel Classics",
+      "poster": "posters/13.jpg"
+    },
+    {
+      "legacyId": "14",
+      "id": "film-the-incredible-hulk-returns-1988",
+      "title": "The Incredible Hulk Returns (1988)",
+      "group": "Marvel Classics",
+      "poster": "posters/14.jpg"
+    },
+    {
+      "legacyId": "15",
+      "id": "film-the-trial-of-the-incredible-hulk-1989",
+      "title": "The Trial of the Incredible Hulk (1989)",
+      "group": "Marvel Classics",
+      "poster": "posters/15.jpg"
+    },
+    {
+      "legacyId": "16",
+      "id": "film-pryde-of-the-x-men-1989",
+      "title": "Pryde of the X-Men (1989)",
+      "group": "Marvel Classics",
+      "poster": "posters/16.jpg"
+    },
+    {
+      "legacyId": "17",
+      "id": "film-the-punisher-1989",
+      "title": "The Punisher (1989)",
+      "group": "Marvel Classics",
+      "poster": "posters/17.jpg"
+    },
+    {
+      "legacyId": "18",
+      "id": "film-the-death-of-the-incredible-hulk-1990",
+      "title": "The Death of the Incredible Hulk (1990)",
+      "group": "Marvel Classics",
+      "poster": "posters/18.jpg"
+    },
+    {
+      "legacyId": "19",
+      "id": "film-captain-america-1990",
+      "title": "Captain America (1990)",
+      "group": "Marvel Classics",
+      "poster": "posters/19.jpg"
+    },
+    {
+      "legacyId": "20",
+      "id": "film-power-pack-1991",
+      "title": "Power Pack (1991)",
+      "group": "Marvel Classics",
+      "poster": "posters/20.jpg"
+    },
+    {
+      "legacyId": "21",
+      "id": "film-solarman-1992",
+      "title": "Solarman (1992)",
+      "group": "Marvel Classics",
+      "poster": "posters/21.jpg"
+    },
+    {
+      "legacyId": "22",
+      "id": "film-fantastic-four-1994",
+      "title": "Fantastic Four (1994)",
+      "group": "Marvel Classics",
+      "poster": "posters/22.jpg"
+    },
+    {
+      "legacyId": "23",
+      "id": "film-generation-x-1996",
+      "title": "Generation X (1996)",
+      "group": "Marvel Classics",
+      "poster": "posters/23.jpg"
+    },
+    {
+      "legacyId": "24",
+      "id": "film-nick-fury-agent-of-s-h-i-e-l-d-1998",
+      "title": "Nick Fury: Agent of S.H.I.E.L.D. (1998)",
+      "group": "Marvel Classics",
+      "poster": "posters/24.jpg"
+    },
+    {
+      "legacyId": "25",
+      "id": "film-blade",
+      "title": "Blade",
+      "group": "Blade-Trilogie",
+      "poster": "posters/25.jpg"
+    },
+    {
+      "legacyId": "26",
+      "id": "film-blade-ii",
+      "title": "Blade II",
+      "group": "Blade-Trilogie",
+      "poster": "posters/26.jpg"
+    },
+    {
+      "legacyId": "27",
+      "id": "film-blade-trinity",
+      "title": "Blade: Trinity",
+      "group": "Blade-Trilogie",
+      "poster": "posters/27.jpg"
+    },
+    {
+      "legacyId": "28",
+      "id": "film-x-men",
+      "title": "X-Men",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/28.jpg"
+    },
+    {
+      "legacyId": "29",
+      "id": "film-x2",
+      "title": "X2",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/29.jpg"
+    },
+    {
+      "legacyId": "30",
+      "id": "film-x-men-the-last-stand",
+      "title": "X-Men: The Last Stand",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/30.jpg"
+    },
+    {
+      "legacyId": "31",
+      "id": "film-x-men-origins-wolverine",
+      "title": "X-Men Origins: Wolverine",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/31.jpg"
+    },
+    {
+      "legacyId": "32",
+      "id": "film-x-men-first-class",
+      "title": "X-Men: First Class",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/32.jpg"
+    },
+    {
+      "legacyId": "33",
+      "id": "film-the-wolverine",
+      "title": "The Wolverine",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/33.jpg"
+    },
+    {
+      "legacyId": "34",
+      "id": "film-x-men-days-of-future-past",
+      "title": "X-Men: Days of Future Past",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/34.jpg"
+    },
+    {
+      "legacyId": "35",
+      "id": "film-x-men-apocalypse",
+      "title": "X-Men: Apocalypse",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/35.jpg"
+    },
+    {
+      "legacyId": "36",
+      "id": "film-logan",
+      "title": "Logan",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/36.jpg"
+    },
+    {
+      "legacyId": "37",
+      "id": "film-dark-phoenix",
+      "title": "Dark Phoenix",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/37.jpg"
+    },
+    {
+      "legacyId": "38",
+      "id": "film-the-new-mutants",
+      "title": "The New Mutants",
+      "group": "X-Men und Wolverine",
+      "poster": "posters/38.jpg"
+    },
+    {
+      "legacyId": "39",
+      "id": "film-spider-man",
+      "title": "Spider-Man",
+      "group": "Spider-Man: Tobey Maguire",
+      "poster": "posters/39.jpg"
+    },
+    {
+      "legacyId": "40",
+      "id": "film-spider-man-2",
+      "title": "Spider-Man 2",
+      "group": "Spider-Man: Tobey Maguire",
+      "poster": "posters/40.jpg"
+    },
+    {
+      "legacyId": "41",
+      "id": "film-spider-man-3",
+      "title": "Spider-Man 3",
+      "group": "Spider-Man: Tobey Maguire",
+      "poster": "posters/41.jpg"
+    },
+    {
+      "legacyId": "42",
+      "id": "film-daredevil",
+      "title": "Daredevil",
+      "group": "Daredevil und Elektra",
+      "poster": "posters/42.jpg"
+    },
+    {
+      "legacyId": "43",
+      "id": "film-elektra",
+      "title": "Elektra",
+      "group": "Daredevil und Elektra",
+      "poster": "posters/43.jpg"
+    },
+    {
+      "legacyId": "44",
+      "id": "film-hulk-2003",
+      "title": "Hulk (2003)",
+      "group": "Hulk",
+      "poster": "posters/44.jpg"
+    },
+    {
+      "legacyId": "45",
+      "id": "film-the-punisher",
+      "title": "The Punisher",
+      "group": "The Punisher",
+      "poster": "posters/45.jpg"
+    },
+    {
+      "legacyId": "46",
+      "id": "film-punisher-war-zone",
+      "title": "Punisher: War Zone",
+      "group": "The Punisher",
+      "poster": "posters/46.jpg"
+    },
+    {
+      "legacyId": "47",
+      "id": "film-fantastic-four",
+      "title": "Fantastic Four",
+      "group": "Fantastic Four",
+      "poster": "posters/47.jpg"
+    },
+    {
+      "legacyId": "48",
+      "id": "film-fantastic-four-rise-of-the-silver-surfer",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "group": "Fantastic Four",
+      "poster": "posters/48.jpg"
+    },
+    {
+      "legacyId": "49",
+      "id": "film-fantastic-four-2015",
+      "title": "Fantastic Four (2015)",
+      "group": "Fantastic Four",
+      "poster": "posters/49.jpg"
+    },
+    {
+      "legacyId": "50",
+      "id": "film-ghost-rider",
+      "title": "Ghost Rider",
+      "group": "Ghost Rider",
+      "poster": "posters/50.jpg"
+    },
+    {
+      "legacyId": "51",
+      "id": "film-ghost-rider-spirit-of-vengeance",
+      "title": "Ghost Rider: Spirit of Vengeance",
+      "group": "Ghost Rider",
+      "poster": "posters/51.jpg"
+    },
+    {
+      "legacyId": "52",
+      "id": "film-the-amazing-spider-man",
+      "title": "The Amazing Spider-Man",
+      "group": "Spider-Man: Andrew Garfield",
+      "poster": "posters/52.jpg"
+    },
+    {
+      "legacyId": "53",
+      "id": "film-the-amazing-spider-man-2",
+      "title": "The Amazing Spider-Man 2",
+      "group": "Spider-Man: Andrew Garfield",
+      "poster": "posters/53.jpg"
+    },
+    {
+      "legacyId": "54",
+      "id": "film-deadpool",
+      "title": "Deadpool",
+      "group": "Deadpool",
+      "poster": "posters/54.jpg"
+    },
+    {
+      "legacyId": "55",
+      "id": "film-deadpool-2",
+      "title": "Deadpool 2",
+      "group": "Deadpool",
+      "poster": "posters/55.jpg"
+    },
+    {
+      "legacyId": "56",
+      "id": "film-venom",
+      "title": "Venom",
+      "group": "Venom",
+      "poster": "posters/56.jpg"
+    },
+    {
+      "legacyId": "57",
+      "id": "film-venom-let-there-be-carnage",
+      "title": "Venom: Let There Be Carnage",
+      "group": "Venom",
+      "poster": "posters/57.jpg"
+    },
+    {
+      "legacyId": "58",
+      "id": "film-venom-the-last-dance",
+      "title": "Venom: The Last Dance",
+      "group": "Venom",
+      "poster": "posters/58.jpg"
+    },
+    {
+      "legacyId": "59",
+      "id": "film-spider-man-into-the-spider-verse",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "group": "Spider-Verse",
+      "poster": "posters/59.jpg"
+    },
+    {
+      "legacyId": "60",
+      "id": "film-spider-man-across-the-spider-verse",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "group": "Spider-Verse",
+      "poster": "posters/60.jpg"
+    },
+    {
+      "legacyId": "61",
+      "id": "film-spider-man-beyond-the-spider-verse",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "group": "Spider-Verse",
+      "poster": "posters/61.jpg"
+    },
+    {
+      "legacyId": "62",
+      "id": "film-morbius",
+      "title": "Morbius",
+      "group": "Sony’s Spider-Man Universe",
+      "poster": "posters/62.jpg"
+    },
+    {
+      "legacyId": "63",
+      "id": "film-madame-web",
+      "title": "Madame Web",
+      "group": "Sony’s Spider-Man Universe",
+      "poster": "posters/63.jpg"
+    },
+    {
+      "legacyId": "64",
+      "id": "film-kraven-the-hunter",
+      "title": "Kraven the Hunter",
+      "group": "Sony’s Spider-Man Universe",
+      "poster": "posters/64.jpg"
+    },
+    {
+      "legacyId": "65",
+      "id": "film-man-thing",
+      "title": "Man-Thing",
+      "group": "Weitere Marvel-Verfilmungen",
+      "poster": "posters/65.jpg"
+    },
+    {
+      "legacyId": "66",
+      "id": "film-werewolf-by-night",
+      "title": "Werewolf by Night",
+      "group": "MCU · Special Presentation",
+      "poster": "posters/66.jpg"
+    },
+    {
+      "legacyId": "67",
+      "id": "film-the-guardians-of-the-galaxy-holiday-special",
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "group": "MCU · Special Presentation",
+      "poster": "posters/67.jpg"
+    },
+    {
+      "legacyId": "68",
+      "id": "film-iron-man",
+      "title": "Iron Man",
+      "group": "MCU · Phase 1 · Infinity Saga",
+      "poster": "posters/68.jpg"
+    },
+    {
+      "legacyId": "69",
+      "id": "film-der-unglaubliche-hulk",
+      "title": "Der unglaubliche Hulk",
+      "group": "MCU · Phase 1 · Infinity Saga",
+      "poster": "posters/69.jpg"
+    },
+    {
+      "legacyId": "70",
+      "id": "film-iron-man-2",
+      "title": "Iron Man 2",
+      "group": "MCU · Phase 1 · Infinity Saga",
+      "poster": "posters/70.jpg"
+    },
+    {
+      "legacyId": "71",
+      "id": "film-thor",
+      "title": "Thor",
+      "group": "MCU · Phase 1 · Infinity Saga",
+      "poster": "posters/71.jpg"
+    },
+    {
+      "legacyId": "72",
+      "id": "film-captain-america-the-first-avenger",
+      "title": "Captain America: The First Avenger",
+      "group": "MCU · Phase 1 · Infinity Saga",
+      "poster": "posters/72.jpg"
+    },
+    {
+      "legacyId": "73",
+      "id": "film-marvel-s-the-avengers",
+      "title": "Marvel’s The Avengers",
+      "group": "MCU · Phase 1 · Infinity Saga",
+      "poster": "posters/73.jpg"
+    },
+    {
+      "legacyId": "74",
+      "id": "film-iron-man-3",
+      "title": "Iron Man 3",
+      "group": "MCU · Phase 2 · Infinity Saga",
+      "poster": "posters/74.jpg"
+    },
+    {
+      "legacyId": "75",
+      "id": "film-thor-the-dark-world",
+      "title": "Thor: The Dark World",
+      "group": "MCU · Phase 2 · Infinity Saga",
+      "poster": "posters/75.jpg"
+    },
+    {
+      "legacyId": "76",
+      "id": "film-the-return-of-the-first-avenger",
+      "title": "The Return of the First Avenger",
+      "group": "MCU · Phase 2 · Infinity Saga",
+      "poster": "posters/76.jpg"
+    },
+    {
+      "legacyId": "77",
+      "id": "film-guardians-of-the-galaxy",
+      "title": "Guardians of the Galaxy",
+      "group": "MCU · Phase 2 · Infinity Saga",
+      "poster": "posters/77.jpg"
+    },
+    {
+      "legacyId": "78",
+      "id": "film-avengers-age-of-ultron",
+      "title": "Avengers: Age of Ultron",
+      "group": "MCU · Phase 2 · Infinity Saga",
+      "poster": "posters/78.jpg"
+    },
+    {
+      "legacyId": "79",
+      "id": "film-ant-man",
+      "title": "Ant-Man",
+      "group": "MCU · Phase 2 · Infinity Saga",
+      "poster": "posters/79.jpg"
+    },
+    {
+      "legacyId": "80",
+      "id": "film-the-first-avenger-civil-war",
+      "title": "The First Avenger: Civil War",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/80.jpg"
+    },
+    {
+      "legacyId": "81",
+      "id": "film-doctor-strange",
+      "title": "Doctor Strange",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/81.jpg"
+    },
+    {
+      "legacyId": "82",
+      "id": "film-guardians-of-the-galaxy-vol-2",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/82.jpg"
+    },
+    {
+      "legacyId": "83",
+      "id": "film-spider-man-homecoming",
+      "title": "Spider-Man: Homecoming",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/83.jpg"
+    },
+    {
+      "legacyId": "84",
+      "id": "film-thor-tag-der-entscheidung",
+      "title": "Thor: Tag der Entscheidung",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/84.jpg"
+    },
+    {
+      "legacyId": "85",
+      "id": "film-black-panther",
+      "title": "Black Panther",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/85.jpg"
+    },
+    {
+      "legacyId": "86",
+      "id": "film-avengers-infinity-war",
+      "title": "Avengers: Infinity War",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/86.jpg"
+    },
+    {
+      "legacyId": "87",
+      "id": "film-ant-man-and-the-wasp",
+      "title": "Ant-Man and the Wasp",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/87.jpg"
+    },
+    {
+      "legacyId": "88",
+      "id": "film-captain-marvel",
+      "title": "Captain Marvel",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/88.jpg"
+    },
+    {
+      "legacyId": "89",
+      "id": "film-avengers-endgame",
+      "title": "Avengers: Endgame",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/89.jpg"
+    },
+    {
+      "legacyId": "90",
+      "id": "film-spider-man-far-from-home",
+      "title": "Spider-Man: Far From Home",
+      "group": "MCU · Phase 3 · Infinity Saga",
+      "poster": "posters/90.jpg"
+    },
+    {
+      "legacyId": "91",
+      "id": "film-black-widow",
+      "title": "Black Widow",
+      "group": "MCU · Phase 4 · Multiverse Saga",
+      "poster": "posters/91.jpg"
+    },
+    {
+      "legacyId": "92",
+      "id": "film-shang-chi-and-the-legend-of-the-ten-rings",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "group": "MCU · Phase 4 · Multiverse Saga",
+      "poster": "posters/92.jpg"
+    },
+    {
+      "legacyId": "93",
+      "id": "film-eternals",
+      "title": "Eternals",
+      "group": "MCU · Phase 4 · Multiverse Saga",
+      "poster": "posters/93.jpg"
+    },
+    {
+      "legacyId": "94",
+      "id": "film-spider-man-no-way-home",
+      "title": "Spider-Man: No Way Home",
+      "group": "MCU · Phase 4 · Multiverse Saga",
+      "poster": "posters/94.jpg"
+    },
+    {
+      "legacyId": "95",
+      "id": "film-doctor-strange-in-the-multiverse-of-madness",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "group": "MCU · Phase 4 · Multiverse Saga",
+      "poster": "posters/95.jpg"
+    },
+    {
+      "legacyId": "96",
+      "id": "film-thor-love-and-thunder",
+      "title": "Thor: Love and Thunder",
+      "group": "MCU · Phase 4 · Multiverse Saga",
+      "poster": "posters/96.jpg"
+    },
+    {
+      "legacyId": "97",
+      "id": "film-black-panther-wakanda-forever",
+      "title": "Black Panther: Wakanda Forever",
+      "group": "MCU · Phase 4 · Multiverse Saga",
+      "poster": "posters/97.jpg"
+    },
+    {
+      "legacyId": "98",
+      "id": "film-ant-man-and-the-wasp-quantumania",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "group": "MCU · Phase 5 · Multiverse Saga",
+      "poster": "posters/98.jpg"
+    },
+    {
+      "legacyId": "99",
+      "id": "film-guardians-of-the-galaxy-vol-3",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "group": "MCU · Phase 5 · Multiverse Saga",
+      "poster": "posters/99.jpg"
+    },
+    {
+      "legacyId": "100",
+      "id": "film-the-marvels",
+      "title": "The Marvels",
+      "group": "MCU · Phase 5 · Multiverse Saga",
+      "poster": "posters/100.jpg"
+    },
+    {
+      "legacyId": "101",
+      "id": "film-deadpool-and-wolverine",
+      "title": "Deadpool & Wolverine",
+      "group": "MCU · Phase 5 · Multiverse Saga",
+      "poster": "posters/101.jpg"
+    },
+    {
+      "legacyId": "102",
+      "id": "film-captain-america-brave-new-world",
+      "title": "Captain America: Brave New World",
+      "group": "MCU · Phase 5 · Multiverse Saga",
+      "poster": "posters/102.jpg"
+    },
+    {
+      "legacyId": "103",
+      "id": "film-thunderbolts",
+      "title": "Thunderbolts*",
+      "group": "MCU · Phase 5 · Multiverse Saga",
+      "poster": "posters/103.jpg"
+    },
+    {
+      "legacyId": "104",
+      "id": "film-the-fantastic-four-first-steps",
+      "title": "The Fantastic Four: First Steps",
+      "group": "MCU · Phase 6 · Multiverse Saga",
+      "poster": "posters/104.jpg"
+    },
+    {
+      "legacyId": "105",
+      "id": "film-spider-man-brand-new-day",
+      "title": "Spider-Man: Brand New Day",
+      "group": "MCU · Phase 6 · Multiverse Saga",
+      "poster": "posters/105.jpg"
+    },
+    {
+      "legacyId": "106",
+      "id": "film-avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "group": "MCU · Phase 6 · Multiverse Saga",
+      "poster": "posters/106.jpg"
+    },
+    {
+      "legacyId": "107",
+      "id": "film-avengers-secret-wars",
+      "title": "Avengers: Secret Wars",
+      "group": "MCU · Phase 6 · Multiverse Saga",
+      "poster": "posters/107.jpg"
+    }
+  ]
+}
