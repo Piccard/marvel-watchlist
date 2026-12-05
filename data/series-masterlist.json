@@ -1396,6 +1396,17 @@
       "area": "Weitere Marvel-Serien"
     },
     {
+      "id": "series-today-in-marvel-history-2018",
+      "title": "Today in Marvel History",
+      "year": 2018,
+      "format": "Animated digital editorial shorts",
+      "seasons": 2,
+      "episodes": 34,
+      "notes": "24 Beiträge in Staffel 1 (2018–2019) und 10 Beiträge in Staffel 2 (2025).",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
+    },
+    {
       "id": "series-marvel-rising-battle-of-the-bands-2019",
       "title": "Marvel Rising: Battle of the Bands",
       "year": 2019,
@@ -1511,7 +1522,7 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Nicht als eigenständige Marvel-Serie zählen: sechs Folgen mit Moon Girl und Devil Dinosaur sind Marvel-Gastauftritte innerhalb einer Disney-weiten Anthologie."
+      "notes": "Keine eigenständige Marvel-Serie: sechs Folgen mit Moon Girl und Devil Dinosaur sind Gastauftritte in einer Disney-weiten Anthologie; Gesamtserie umfasst zahlreiche Nicht-Marvel-Kurzfolgen."
     },
     {
       "id": "series-helstrom-2020",
@@ -1589,8 +1600,10 @@
       "format": "Motion comic / animated shorts",
       "seasons": 3,
       "episodes": 68,
-      "notes": "Gesamtformat 2021–2023 mit mehreren Segmentreihen; Mech Files (5) ist nur ein Unterabschnitt.",
-      "verification": "2020er-Arbeitsbestand"
+      "notes": "68 Folgen insgesamt (2021–2023) über mehrere Segmentreihen; die fünf Mech Files sind nur ein Unterabschnitt.",
+      "verification": "2020er-Arbeitsbestand",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
     },
     {
       "id": "series-deadpool-and-korg-react-2021",
@@ -1655,10 +1668,11 @@
       "year": 2021,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": null,
+      "episodes": 8,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Acht Webepisoden als Tie-in zum Mobile Game."
     },
     {
       "id": "series-marvel-studios-assembled-2021",
@@ -1841,10 +1855,11 @@
       "year": 2022,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": null,
+      "episodes": 16,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Gesamtformat mit zwei Segmenten: Meet the Eternals und The Untold Tales of the Eternals; sechs Story-Kurzfolgen plus zehn Charakterporträts."
     },
     {
       "id": "series-avengers-click-2023",
@@ -1980,7 +1995,9 @@
       "seasons": null,
       "episodes": 3,
       "notes": "Drei animierte Kurzepisoden, produziert im Rahmen der Hot Wheels RacerVerse-Markenkooperation.",
-      "verification": "2020er-Arbeitsbestand"
+      "verification": "2020er-Arbeitsbestand",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
     },
     {
       "id": "series-marvel-presents-the-world-s-greatest-book-club-with-paul-scheer-2024",
@@ -2013,7 +2030,9 @@
       "seasons": null,
       "episodes": 8,
       "notes": "Acht Musik-Kurzepisoden, 2024; Spin-off-Kurzformat zu Moon Girl and Devil Dinosaur.",
-      "verification": "2020er-Arbeitsbestand"
+      "verification": "2020er-Arbeitsbestand",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
     },
     {
       "id": "series-play-doh-marvel-doh-ified-action-2024",
@@ -2023,7 +2042,9 @@
       "seasons": null,
       "episodes": 8,
       "notes": "Hasbro bestätigte acht narrative Episoden; Start 4. Oktober 2024.",
-      "verification": "2020er-Arbeitsbestand"
+      "verification": "2020er-Arbeitsbestand",
+      "area": "Weitere Marvel-Serien",
+      "continuityStatus": "Ungeklärt"
     },
     {
       "id": "series-x-men-97-2024",
@@ -2135,17 +2156,6 @@
       "area": "Weitere Marvel-Serien"
     },
     {
-      "id": "series-today-in-marvel-history-2025",
-      "title": "Today in Marvel History",
-      "year": 2025,
-      "format": "Digital editorial",
-      "seasons": null,
-      "episodes": 10,
-      "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
-      "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
-    },
-    {
       "id": "series-your-friendly-neighborhood-spider-man-2025",
       "title": "Your Friendly Neighborhood Spider-Man",
       "year": 2025,
@@ -2250,8 +2260,8 @@
     "provisionalDecade": "2020-2029",
     "counts": {
       "pre2010": 45,
-      "decade2010": 94,
-      "decade2020": 64
+      "decade2010": 95,
+      "decade2020": 63
     },
     "openItems": [
       "Continue checking 2020s episode counts and short-form boundaries.",
