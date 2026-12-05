@@ -477,7 +477,7 @@
       "format": "Web animation",
       "seasons": null,
       "episodes": 55,
-      "notes": "Start 2009; Fortsetzung bis 2017, nicht erneut als eigene Serie zählen.",
+      "notes": "Originalserie 2009–2017 (55 gezählte Beiträge); ab 2023 wieder neue Veröffentlichungen. Die Wiederaufnahme gehört zur selben Reihe und wird nicht als zweite Serie angelegt; spätere Episoden nicht in den 55er-Originalwert eingerechnet.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien"
     },
@@ -981,7 +981,7 @@
       "format": "Animated shorts",
       "seasons": null,
       "episodes": 16,
-      "notes": "16 regulaere Shorts 2016–2018; spaetere Zusatzveroeffentlichungen 2020, 2022, 2024 und 2025, genaue Zusatzanzahl noch offen.",
+      "notes": "16 reguläre Shorts 2016–2018; zusätzliche Veröffentlichungen 2020, 2022, 2024 und 2025 gehören zur selben Reihe. Exakte Zusatzanzahl noch offen.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien"
     },
@@ -1534,7 +1534,8 @@
       "canon": "Ungeklärt",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Ungeklärt",
-      "area": "MCU-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Marvel Television/Hulu-Serie, eigenständige Kontinuität; keine MCU-Kanon-Serie."
     },
     {
       "id": "series-lego-marvel-avengers-climate-conundrum-2020",
@@ -1715,7 +1716,7 @@
       "format": "Animation",
       "seasons": 5,
       "episodes": 114,
-      "notes": "Fünf Staffeln bis Dezember 2026: 25 + 29 + 30 + 19 + 11 reguläre 24-Minuten-Pakete = 114. Diese enthalten 228 einzelne Kurzsegmente. Specials separat; Halloween-Team-Up (2026) als Special, nicht als reguläre Episode.",
+      "notes": "Bis 5. Dezember 2026: 25 + 29 + 30 + 19 + 11 reguläre 24-Minuten-Pakete = 114. Diese enthalten 228 einzelne Kurzsegmente. DisneyNOW listet Staffel 5 bis Episode 11; Specials separat.",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien"
@@ -1877,13 +1878,13 @@
       "id": "series-avengers-click-2023",
       "title": "Avengers: Click!",
       "year": 2023,
-      "format": "Animated shorts",
+      "format": "Marvel HQ animated short series",
       "seasons": null,
       "episodes": null,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Marvel HQ-Webprojekt unter diesem Titel auffindbar, aber keine belastbare Episodenliste oder klare Abgrenzung von interaktiven Clips gefunden. Als offener Eintrag erhalten; nicht in die verifizierte Episodensumme einrechnen."
+      "notes": "Marvel-HQ-Kurzformat mit mehreren Veröffentlichungsphasen; 2024 sind drei kurze Spider-Man-/Miles-/Ghost-Spider-Clips nachweisbar. Die vollständige Gesamtzahl über alle Phasen ist nicht gesichert; nicht in verifizierte Summen einrechnen."
     },
     {
       "id": "series-avengers-stunt-squad-2023",
@@ -2332,8 +2333,10 @@
       "decade2020": 68
     },
     "openItems": [
-      "Avengers: Click!: verify whether it is a standalone episodic series or an interactive/promo format; no reliable episode list found.",
-      "Marvel HQ 2026 short formats (Superpower Hour and Marvel Challengers): exact episode/video totals remain open; retained as distinct formats without fabricated counts.",
+      "Avengers: Click!: complete count across all release phases is not verified; three 2024 shorts confirmed.",
+      "Marvel HQ 2026 short formats (Superpower Hour and Marvel Challengers): exact episode/video totals remain open; retained as channel formats without fabricated counts.",
+      "Marvel Funko Shorts: exact count of later 2020, 2022, 2024 and 2025 additions remains open.",
+      "Marvel Super Heroes: What The--?!: new revival episodes from 2023 onward are part of the original series; exact cumulative post-revival count remains open.",
       "Add the missing poster for The Punisher: One Last Kill.",
       "Create or assign poster files for the remaining series.",
       "Build and integrate the series view with independent progress storage after the content dataset is closed."
