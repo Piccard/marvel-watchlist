@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: series-poster-import
+  group: series-poster-import-final
   cancel-in-progress: true
 
 jobs:
