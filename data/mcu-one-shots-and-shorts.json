@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "title": "Marvel One-Shots & MCU-Kurzfilme",
+  "note": "Eigenständige Kurzfilme und One-Shots; getrennt von den MCU Special Presentations.",
+  "entries": [
+    {
+      "id": "short-the-consultant-2011",
+      "title": "The Consultant",
+      "year": 2011,
+      "format": "Marvel One-Shot",
+      "order": 1
+    },
+    {
+      "id": "short-a-funny-thing-2011",
+      "title": "A Funny Thing Happened on the Way to Thor’s Hammer",
+      "year": 2011,
+      "format": "Marvel One-Shot",
+      "order": 2
+    },
+    {
+      "id": "short-item-47-2012",
+      "title": "Item 47",
+      "year": 2012,
+      "format": "Marvel One-Shot",
+      "order": 3
+    },
+    {
+      "id": "short-agent-carter-2013",
+      "title": "Agent Carter",
+      "year": 2013,
+      "format": "Marvel One-Shot",
+      "order": 4,
+      "note": "Kurzfilm; nicht die gleichnamige Serie."
+    },
+    {
+      "id": "short-all-hail-the-king-2014",
+      "title": "All Hail the King",
+      "year": 2014,
+      "format": "Marvel One-Shot",
+      "order": 5
+    },
+    {
+      "id": "short-team-thor-2016",
+      "title": "Team Thor",
+      "year": 2016,
+      "format": "MCU-Kurzfilm",
+      "order": 6
+    },
+    {
+      "id": "short-team-thor-part-2-2017",
+      "title": "Team Thor: Part 2",
+      "year": 2017,
+      "format": "MCU-Kurzfilm",
+      "order": 7
+    },
+    {
+      "id": "short-team-darryl-2018",
+      "title": "Team Darryl",
+      "year": 2018,
+      "format": "MCU-Kurzfilm",
+      "order": 8
+    },
+    {
+      "id": "short-peters-to-do-list-2019",
+      "title": "Peter’s To-Do List",
+      "year": 2019,
+      "format": "MCU-Kurzfilm",
+      "order": 9
+    }
+  ]
+}
