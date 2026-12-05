@@ -785,9 +785,8 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   if(!dragging)return;
   const width=viewStage.getBoundingClientRect().width||window.innerWidth;
   const limited=Math.max(-width,Math.min(width,dx));
-  const sign=dragCurrent===filmView?-1:1;
   dragCurrent.style.transform="translateX("+limited+"px)";
-  dragNext.style.transform="translateX("+(sign*width+limited)+"px)";
+  dragNext.style.transform="translateX("+((dx<0?width:-width)+limited)+"px)";
  },{passive:true});
  const finishTouch=(e,cancelled=false)=>{
   if(!touchTarget)return;
@@ -800,8 +799,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
    viewStage.classList.remove("is-dragging");
    dragCurrent.style.transition="transform 220ms cubic-bezier(.22,.75,.25,1)";
    dragNext.style.transition="transform 220ms cubic-bezier(.22,.75,.25,1)";
-   const sign=dragCurrent===filmView?-1:1;
-   dragCurrent.style.transform="translateX("+(-sign*width)+"px)";
+   dragCurrent.style.transform="translateX("+(dx<0?-width:width)+"px)";
    dragNext.style.transform="translateX(0)";
    const next=dragNext===seriesView?"series":"films";
    setTimeout(()=>{resetDrag();switchView(next)},235);
