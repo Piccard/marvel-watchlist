@@ -746,6 +746,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  };
  const decade=e=>Math.floor(Number(e.year)/10)*10+"er";
  function switchView(which){
+  activeSeriesOverlay=null;document.body.classList.remove("series-overlay-open");
   activeView=which;const film=which==="films";
   filmView.hidden=!film;seriesView.hidden=film;
   filmTab.setAttribute("aria-selected",String(film));seriesTab.setAttribute("aria-selected",String(!film));
