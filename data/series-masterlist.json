@@ -1703,7 +1703,7 @@
       "format": "Animation",
       "seasons": 5,
       "episodes": null,
-      "notes": "Fünf Staffeln; Episodenzählung noch nicht abschließend harmonisiert (Segment- und Episoden-Zählweisen weichen voneinander ab).",
+      "notes": "Fünf Staffeln; Segment- und Episodenzählungen unterscheiden sich. Bis 2026 fortlaufend; finale reguläre Episodenzahl noch offen.",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien"
@@ -1870,7 +1870,8 @@
       "episodes": null,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Webformat/Interaktivitätsprojekt; Serienstatus und Umfang noch nicht gesichert."
     },
     {
       "id": "series-avengers-stunt-squad-2023",
@@ -1878,10 +1879,11 @@
       "year": 2023,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": null,
+      "episodes": 5,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "Fuenfteilige Motion-Comic-Miniserie; alle fuenf Episoden bestaetigt."
     },
     {
       "id": "series-it-s-jeff-the-avengers-2023",
@@ -1900,10 +1902,11 @@
       "year": 2023,
       "format": "Animated shorts",
       "seasons": null,
-      "episodes": null,
+      "episodes": 15,
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
-      "area": "Weitere Marvel-Serien"
+      "area": "Weitere Marvel-Serien",
+      "notes": "15 Webepisoden; Marvel HQ."
     },
     {
       "id": "series-moon-girl-and-devil-dinosaur-2023",
@@ -1985,7 +1988,9 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Fünfteiliger Unterabschnitt von Marvel Super Heroes Assemble; nicht zusätzlich zum Gesamtwert zählen."
+      "notes": "Fuenfteiliger Unterabschnitt der neun Folgen von Marvel Super Heroes Assemble; nicht zusaetzlich zaehlen.",
+      "countedSeparately": false,
+      "parentTitle": "Marvel Super Heroes Assemble"
     },
     {
       "id": "series-hot-wheels-marvel-racerverse-2024",
@@ -2020,7 +2025,8 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Neun Teile insgesamt in zwei Segmenten; Groot Suits Up as the Avengers! ist darin enthalten und wird nicht zusätzlich gezählt."
+      "notes": "Neun Teile insgesamt in zwei Segmenten; Groot Suits Up as the Avengers! ist darin enthalten.",
+      "countedSeparately": true
     },
     {
       "id": "series-moon-girl-s-lab-2024",
@@ -2117,7 +2123,7 @@
       "verification": "Arbeitsstand; 2020er-Bestand noch nicht final freigegeben.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Marvel HQ-Webformat; Episodenzahl noch nicht verlässlich abgegrenzt."
+      "notes": "Bracket-Webformat; mehrere Episoden und zusätzliche Kurzduelle/Compilations. Exakte Zählweise noch nicht gesichert."
     },
     {
       "id": "series-marvel-zombies-2025",
@@ -2138,11 +2144,11 @@
       "year": 2025,
       "format": "Animation",
       "seasons": null,
-      "episodes": null,
+      "episodes": 37,
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Ungeklärt",
       "area": "Weitere Marvel-Serien",
-      "notes": "Disney Junior-Serie; laufende Veröffentlichungen und Specials separat prüfen. 37 war ein vorläufiger Listenwert, nicht als gesichert übernehmen."
+      "notes": "Arbeitszählung: 37 reguläre Episoden bzw. 74 kürzere Segmente bis Ende November 2026. Zusätzlich zehn Einführungsshorts 2025; Crossover-Special separat prüfen."
     },
     {
       "id": "series-meet-the-fantastic-four-2025",
@@ -2264,10 +2270,13 @@
       "decade2020": 63
     },
     "openItems": [
-      "Continue checking 2020s episode counts and short-form boundaries.",
+      "Spidey and His Amazing Friends: episode-vs-segment counting through the current fifth season.",
+      "Marvel Super Heroes vs. Villains and Avengers: Click!: verify exact episode boundaries and series status.",
+      "Marvel's 2020s digital archive: identify any remaining web shorts and promotional formats worth tracking.",
+      "Meet Iron Man and His Awesome Friends: keep 37 full episodes / 74 segments distinct; verify crossover special treatment.",
       "Add the missing poster for The Punisher: One Last Kill.",
       "Create or assign poster files for the remaining series.",
-      "Integrate the series view and separate series progress only after master data reconciliation."
+      "Build and integrate the series view with independent progress storage after the content dataset is closed."
     ]
   }
 }
