@@ -27,6 +27,78 @@ const curated = [
     url: "https://lumiere-a.akamaihd.net/v1/images/what_if_s1_digital_keyart_vert_v3_lg_86382cbe.jpeg",
     source: "Disney Press official key art",
     rights: "Official promotional artwork; usage terms still require review"
+  },
+  {
+    title: "The Marvel Super Heroes", year: 1966,
+    url: "https://m.media-amazon.com/images/M/MV5BMzlmMDUyOTAtZmY4Yy00N2NhLTgxN2ItMzhiMjA0OTczMDY2XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+    source: "IMDb/ Amazon poster image",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Spidey Super Stories", year: 1974,
+    url: "https://images.justwatch.com/poster/257757853/s718/spidey-super-stories.jpg",
+    source: "JustWatch series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Spider-Man (Toei)", year: 1978,
+    url: "https://images.justwatch.com/poster/267043610/s718/japanese-spiderman.jpg",
+    source: "JustWatch Japanese Spider-Man poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Spider-Man: The Animated Series", year: 1994,
+    url: "https://artworks.thetvdb.com/banners/v4/series/73750/posters/64b9ae47002a5.jpg",
+    source: "TheTVDB series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Night Man", year: 1997,
+    url: "https://image.tmdb.org/t/p/original/d5rE9WSSsRTuvfjRb9dOpnIMAOJ.jpg",
+    source: "TMDB series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Spider-Man: The New Animated Series", year: 2003,
+    url: "https://image.tmdb.org/t/p/original/8jLRJnMcSwIZOm1lKBU4pV6zM2M.jpg",
+    source: "TMDB series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Marvel Anime: Iron Man", year: 2010,
+    url: "https://m.media-amazon.com/images/M/MV5BYjVjZTA1MDktN2UzYi00M2JjLWI4MGItYjFhYjFmNzI4MzAwXkEyXkFqcGc%40._V1_.jpg",
+    source: "IMDb / Amazon series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Marvel Anime: Blade", year: 2011,
+    url: "https://image.tmdb.org/t/p/original/xRowPbnDmzJnaqSolUpHUTlqhDx.jpg",
+    source: "TMDB series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Agents of S.H.I.E.L.D.", year: 2013,
+    url: "https://tvstock.net/sites/default/files/poster-agents-of-shield-season-1.jpg",
+    source: "TVstock series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Daredevil", year: 2015,
+    url: "https://1.bp.blogspot.com/-rjrfkxxn-zI/XSl5b5zXJjI/AAAAAAAAARU/R6Ko-NbakhcWmcahml1_6xy0caEg-ok0wCEwYBhgL/s1600/daredevil_lob_crd_02.jpg",
+    source: "Marvel/Netflix key art via image archive",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "Jessica Jones", year: 2015,
+    url: "https://imgix.bustle.com/rehost/2016/9/13/51dd0441-c4cd-4f6f-95bb-5b438e4369c1.jpg",
+    source: "Bustle series poster image",
+    rights: "Copyright/licence not confirmed; source retained for review"
+  },
+  {
+    title: "The Punisher", year: 2017,
+    url: "https://pics.filmaffinity.com/The_Punisher_TV_Series-657264989-large.jpg",
+    source: "FilmAffinity series poster",
+    rights: "Copyright/licence not confirmed; source retained for review"
   }
 ];
 
