@@ -43,7 +43,7 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-decade-subgroup>.series-group-content{margin-top:12px}
 .series-format-subgroup{background:#191b20;border:1px solid #34373e;border-left:3px solid #76505a;border-radius:10px;padding:10px;width:calc(100% + 12px);margin:12px -12px 0 0}
 .series-subgroup h3{font-size:15px}
-.series-season-posters-frame{width:calc(100% + 24px);margin-left:-12px;margin-right:-12px;background:transparent;border-radius:9px;overflow:visible;position:relative;z-index:4}.series-season-posters-frame:before,.series-season-posters-frame:after{content:"";position:absolute;top:1px;bottom:13px;pointer-events:none;z-index:8}.series-season-posters-frame:before{left:-34px;width:34px;background:linear-gradient(to right,var(--panel) 0%,var(--panel) 10%,rgba(26,28,33,.98) 24%,rgba(26,28,33,.94) 38%,rgba(26,28,33,.84) 52%,rgba(26,28,33,.65) 66%,rgba(26,28,33,.38) 80%,rgba(26,28,33,.14) 92%,transparent 100%)}.series-season-posters-frame:after{right:-34px;width:34px;background:linear-gradient(to left,var(--panel) 0%,rgba(26,28,33,.98) 10%,rgba(26,28,33,.94) 22%,rgba(26,28,33,.84) 36%,rgba(26,28,33,.65) 52%,rgba(26,28,33,.38) 70%,rgba(26,28,33,.14) 88%,transparent 100%)}.series-season-posters{display:flex;gap:10px;overflow-x:auto;overflow-y:visible;padding:3px 25px 12px;scroll-snap-type:x mandatory;scroll-padding-left:25px;position:relative;z-index:5;scrollbar-width:none}
+.series-season-posters-frame{width:calc(100% + 24px);margin-left:-12px;margin-right:-12px;background:transparent;border-radius:9px;overflow:visible;position:relative;z-index:4}.series-season-posters-frame:before,.series-season-posters-frame:after{content:"";position:absolute;top:1px;bottom:13px;pointer-events:none;z-index:8}.series-season-posters-frame:before{left:calc(-1 * var(--edge-left-gap, 0px));width:var(--edge-left-gap, 0px);background:linear-gradient(to right,var(--panel) 0%,var(--panel) 10%,rgba(26,28,33,.98) 24%,rgba(26,28,33,.94) 38%,rgba(26,28,33,.84) 52%,rgba(26,28,33,.65) 66%,rgba(26,28,33,.38) 80%,rgba(26,28,33,.14) 92%,transparent 100%)}.series-season-posters-frame:after{right:calc(-1 * var(--edge-right-gap, 0px));width:var(--edge-right-gap, 0px);background:linear-gradient(to left,var(--panel) 0%,rgba(26,28,33,.98) 10%,rgba(26,28,33,.94) 22%,rgba(26,28,33,.84) 36%,rgba(26,28,33,.65) 52%,rgba(26,28,33,.38) 70%,rgba(26,28,33,.14) 88%,transparent 100%)}.series-season-posters{display:flex;gap:10px;overflow-x:auto;overflow-y:visible;padding:3px 25px 12px;scroll-snap-type:x mandatory;scroll-padding-left:25px;position:relative;z-index:5;scrollbar-width:none}
 .view-stage{display:grid;min-width:0;overflow:visible;position:relative;touch-action:pan-y}.view-stage.is-dragging,.view-stage.is-settling{overflow:hidden}.view-stage>#app,.view-stage>#series-view{grid-area:1/1;min-width:0;width:100%;transform:translateX(0);will-change:transform}.view-stage>#app[hidden],.view-stage>#series-view[hidden]{display:none!important}.view-stage.is-dragging>*{transition:none!important;user-select:none;-webkit-user-select:none}.view-stage:not(.is-dragging)>#app,.view-stage:not(.is-dragging)>#series-view{transition:transform 240ms cubic-bezier(.22,.75,.25,1)}
 .series-season-posters::-webkit-scrollbar{display:none}
 .series-season-poster{flex:0 0 112px;width:112px;height:158px;min-height:158px;border-radius:9px;background:linear-gradient(155deg,#3b1a20,#17191e 70%);border:1px solid #454047;display:flex;align-items:end;padding:9px;scroll-snap-align:start;position:relative;overflow:hidden}
@@ -762,6 +762,22 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  }
  filmTab.addEventListener("click",()=>switchView("films"));
  seriesTab.addEventListener("click",()=>switchView("series"));
+ const syncPosterEdgeFades=()=>{
+  const viewportWidth=document.documentElement.clientWidth||window.innerWidth;
+  seriesView.querySelectorAll(".series-season-posters-frame").forEach(frame=>{
+   const rect=frame.getBoundingClientRect();
+   const leftGap=Math.max(0,Math.min(viewportWidth,rect.left));
+   const rightGap=Math.max(0,Math.min(viewportWidth,viewportWidth-rect.right));
+   frame.style.setProperty("--edge-left-gap",leftGap+"px");
+   frame.style.setProperty("--edge-right-gap",rightGap+"px");
+  });
+ };
+ const trackPosterEdgeFades=()=>{
+  if(!viewStage.classList.contains("is-settling"))return;
+  syncPosterEdgeFades();
+  requestAnimationFrame(trackPosterEdgeFades);
+ };
+ window.addEventListener("resize",syncPosterEdgeFades,{passive:true});
  const viewStage=document.getElementById("view-stage");
  let touchX=0,touchY=0,touchTarget=null,dragging=false,dragNext=null,dragCurrent=null;
  const haptic=ms=>{try{if(navigator.vibrate)navigator.vibrate(ms)}catch(e){}};
@@ -789,6 +805,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   const limited=Math.max(-travel,Math.min(travel,dx));
   dragCurrent.style.transform="translateX("+limited+"px)";
   dragNext.style.transform="translateX("+((dx<0?travel:-travel)+limited)+"px)";
+  syncPosterEdgeFades();
  },{passive:true});
  const finishTouch=(e,cancelled=false)=>{
   if(!touchTarget)return;
@@ -800,6 +817,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   if(!cancelled&&Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.15){
    haptic(5);
    viewStage.classList.remove("is-dragging");viewStage.classList.add("is-settling");
+   trackPosterEdgeFades();
    dragCurrent.style.transition="transform 220ms cubic-bezier(.22,.75,.25,1)";
    dragNext.style.transition="transform 220ms cubic-bezier(.22,.75,.25,1)";
    dragCurrent.style.transform="translateX("+(dx<0?-(width+14):(width+14))+"px)";
@@ -808,6 +826,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
    setTimeout(()=>{resetDrag();switchView(next)},235);
   }else{
    viewStage.classList.remove("is-dragging");viewStage.classList.add("is-settling");
+   trackPosterEdgeFades();
    dragCurrent.style.transition="transform 180ms ease-out";
    dragNext.style.transition="transform 180ms ease-out";
    dragCurrent.style.transform="translateX(0)";
@@ -891,6 +910,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   const oneShotEntries=shortData?shortData.entries.map(e=>({id:e.id})):[];
   out+=summaryHtml("Gesamtfortschritt",[{name:"MCU-Serien",entries:entries.filter(e=>e.area==="MCU-Serien")},{name:"Weitere Marvel-Serien",entries:entries.filter(e=>e.area==="Weitere Marvel-Serien")},{name:"One-Shots",entries:oneShotEntries}]);
   seriesView.innerHTML=out;
+  syncPosterEdgeFades();
   expanded.forEach(id=>{const panel=document.getElementById(id);if(panel){panel.hidden=false;const btn=seriesView.querySelector('[aria-controls="'+CSS.escape(id)+'"]');if(btn)btn.setAttribute("aria-expanded","true")}});
   seriesView.querySelectorAll("[data-area-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.areaToggle;areaCollapsed[key]=!areaCollapsed[key];render()}));
   seriesView.querySelectorAll("[data-group-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.groupToggle;groupCollapsed[key]=groupCollapsed[key]===false;render()}));
