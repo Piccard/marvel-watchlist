@@ -761,7 +761,9 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   const meta=[e.year,e.format,e.seasons>0?(e.seasons+" Staffeln"):null,hasEpisodes?(e.episodes+" Folgen"):null,e.continuityStatus].filter(Boolean).join(" · ");
   const artwork=e.poster||e.pilotPoster;
   const art=artwork?'<img src="'+esc(artwork)+'" alt="" loading="lazy">':'<span>'+esc(e.title.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase())+'</span>';
-  let note=e.notes||"";\n  if(e.posterStatus==="unverified")note+=(note?" ":"")+"Bildzuordnung nicht nachgewiesen – Motiv bitte als vorläufig betrachten.";\n  if(e.posterStatus==="placeholder")note+=(note?" ":"")+"Kein passendes Serienmotiv gefunden; bewusst markierter Text-Platzhalter.";
+  let note=e.notes||"";
+  if(e.posterStatus==="unverified")note+=(note?" ":"")+"Bildzuordnung nicht nachgewiesen – Motiv bitte als vorläufig betrachten.";
+  if(e.posterStatus==="placeholder")note+=(note?" ":"")+"Kein passendes Serienmotiv gefunden; bewusst markierter Text-Platzhalter.";
   if(hasEpisodes&&e.seasons>1&&!validBreakdown(e))note+=(note?" ":"")+"Die Datenbasis enthält die Gesamtzahl der Folgen, aber keine verifizierte Folgenverteilung je Staffel. Deshalb werden die Folgen neutral fortlaufend angezeigt und keiner Staffel zugeordnet.";
   if(e.seasons===0&&e.pilotFilm)note+=(note?" ":"")+"Pilotfilm – als Teil der Serienübersicht geführt.";
   let seasonPosters="",seasonRows="";
