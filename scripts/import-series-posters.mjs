@@ -243,7 +243,7 @@ const seasonCurated = [
     "https://image.tmdb.org/t/p/original/5xXLD7bR8RpXYAxlo9eIfC6VHSo.jpg"
   ] }
 ];
-async function saveSeasonImage(entry, seasonNo, imageSource) {
+async function saveSeasonImage(entry, seasonNo, imageSource, sourceLabel = null, rightsNote = null) {
   let url = imageSource.startsWith("http")
     ? imageSource
     : "https://marvelcinematicuniverse.fandom.com/wiki/Special:FilePath/" + encodeURIComponent(imageSource);
@@ -260,7 +260,7 @@ async function saveSeasonImage(entry, seasonNo, imageSource) {
   entry.seasonPosters[seasonNo - 1] = `posters/${filename}`;
   entry.seasonPosterStatus = "verified-by-source";
   const host = new URL(response.url || url).hostname;
-  sourceRows.push({ id: entry.id, title: entry.title, year: entry.year, file: entry.seasonPosters[seasonNo - 1], source: `Staffel ${seasonNo} – ${host}`, source_url: response.url || url, rights: "Staffelzuordnung anhand der ausgewiesenen Staffelposter-Seite geprüft; Nutzungsrechte nicht bestätigt" });
+  sourceRows.push({ id: entry.id, title: entry.title, year: entry.year, file: entry.seasonPosters[seasonNo - 1], source: sourceLabel || `Staffel ${seasonNo} – ${host}`, source_url: response.url || url, rights: rightsNote || "Staffelzuordnung anhand der ausgewiesenen Staffelposter-Seite geprüft; Nutzungsrechte nicht bestätigt" });
   added++;
 }
 for (const mapping of seasonCurated) {
@@ -283,7 +283,6 @@ async function saveImage(entry, url, source, rights) {
   const filename = `${entry.id}.${ext}`;
   await fs.writeFile(path.join(posterDir, filename), bytes);
   entry.poster = `posters/${filename}`;
-  delete entry.pilotPoster;
   if (source.startsWith("Wikipedia article image:")) entry.posterStatus = "unverified";
   else delete entry.posterStatus;
   replacedPosterIds.add(entry.id);
@@ -292,18 +291,73 @@ async function saveImage(entry, url, source, rights) {
 }
 
 for (const item of curated) {
-  const entry = data.entries.find(e => e.title === item.title && e.year === item.year && (!e.poster || isPlaceholder(e)) && !e.pilotPoster);
+  const entry = data.entries.find(e => e.title === item.title && e.year === item.year && (!e.poster || isPlaceholder(e)));
   if (!entry) continue;
   try {
     await saveImage(entry, item.url, item.source, item.rights);
   } catch (error) {
-    console.log(`CURATED FAIL ${item.title}: ${error.message}`);
+    console.log("CURATED FAIL " + item.title + ": " + error.message);
     failed++;
   }
 }
 
+// TVmaze provides show posters and, where available, separate portrait posters for each season.
+// Exact normalized title + premiere year are required to avoid confusing similarly named series.
 for (const entry of data.entries) {
-  if ((entry.poster && !isPlaceholder(entry)) || entry.pilotPoster) { skipped++; continue; }
+  const needsMainPoster = !entry.poster || isPlaceholder(entry);
+  const needsSeasonPosters = Number(entry.seasons) > 1 &&
+    Array.from({ length: Number(entry.seasons) }, (_, i) => !entry.seasonPosters?.[i]).some(Boolean);
+  if (!needsMainPoster && !needsSeasonPosters) continue;
+  try {
+    const searchUrl = "https://api.tvmaze.com/search/shows?q=" + encodeURIComponent(entry.title);
+    const searchResponse = await fetch(searchUrl, {
+      signal: AbortSignal.timeout(12000),
+      headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0 (TVmaze attribution: CC BY-SA)" }
+    });
+    if (!searchResponse.ok) throw new Error("TVmaze search HTTP " + searchResponse.status);
+    const results = await searchResponse.json();
+    const target = normalize(entry.title);
+    const exact = results.map(result => result.show).filter(show =>
+      normalize(show.name) === target &&
+      String(show.premiered || "").slice(0, 4) === String(entry.year)
+    ).sort((a, b) => (b.rating?.average || 0) - (a.rating?.average || 0));
+    const show = exact[0];
+    await sleep(600);
+    if (!show) {
+      console.log("TVMAZE NO MATCH " + entry.title + " (" + entry.year + ")");
+      continue;
+    }
+    if (needsMainPoster && show.image?.original) {
+      await saveImage(entry, show.image.original, "TVmaze show record: " + show.name, "TVmaze API data is CC BY-SA; rights to the underlying promotional image are not separately confirmed");
+    }
+    if (needsSeasonPosters) {
+      const seasonResponse = await fetch("https://api.tvmaze.com/shows/" + show.id + "/seasons", {
+        signal: AbortSignal.timeout(12000),
+        headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0 (TVmaze attribution: CC BY-SA)" }
+      });
+      if (!seasonResponse.ok) throw new Error("TVmaze seasons HTTP " + seasonResponse.status);
+      const seasons = await seasonResponse.json();
+      for (const season of seasons) {
+        const index = Number(season.number) - 1;
+        if (index < 0 || index >= Number(entry.seasons) || entry.seasonPosters?.[index] || !season.image?.original) continue;
+        await saveSeasonImage(
+          entry,
+          index + 1,
+          season.image.original,
+          "TVmaze – Staffel " + (index + 1),
+          "TVmaze API data is CC BY-SA; rights to the underlying promotional image are not separately confirmed"
+        );
+      }
+    }
+  } catch (error) {
+    console.log("TVMAZE FAIL " + entry.title + " (" + entry.year + "): " + error.message);
+    failed++;
+  }
+  await sleep(600);
+}
+
+for (const entry of data.entries) {
+  if (entry.poster && !isPlaceholder(entry)) { skipped++; continue; }
   try {
     const query = `"${entry.title}" ${entry.year} Marvel television series`;
     const wikiUrl = "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrnamespace=0&gsrlimit=6&prop=pageimages%7Cextracts&piprop=original&exintro=1&explaintext=1&exsentences=2&format=json&origin=*&gsrsearch=" + encodeURIComponent(query);
