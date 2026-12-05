@@ -199,7 +199,7 @@ const seasonCurated = [
   { id: "series-loki-2021", files: [
     "https://image.tmdb.org/t/p/original/27pIhwQb2fxQoPIGcrXv4rAbzQi.jpg",
     "https://image.tmdb.org/t/p/original/jzyWWon3D521R9zo6vyvKMp7NyT.jpg"
-  ] }
+  ] },
   { id: "series-luke-cage-2016", files: [
     "https://image.tmdb.org/t/p/original/27femnfLFMx9vxwJM7AjEvIRkto.jpg",
     "https://image.tmdb.org/t/p/original/oDOv1pW3YNqPRrGvVv8QDi5e75v.jpg"
