@@ -756,7 +756,12 @@
       "episodes": 127,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-avengers-assemble-2013.jpg"
+      "poster": "posters/series-avengers-assemble-2013.jpg",
+      "seasonPosters": [
+        "posters/series-avengers-assemble-2013-season-1.jpg",
+        "posters/series-avengers-assemble-2013-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-hulk-and-the-agents-of-s-m-a-s-h-2013",
@@ -767,7 +772,12 @@
       "episodes": 52,
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-hulk-and-the-agents-of-s-m-a-s-h-2013.jpg"
+      "poster": "posters/series-hulk-and-the-agents-of-s-m-a-s-h-2013.jpg",
+      "seasonPosters": [
+        "posters/series-hulk-and-the-agents-of-s-m-a-s-h-2013-season-1.jpg",
+        "posters/series-hulk-and-the-agents-of-s-m-a-s-h-2013-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-inhumans-2013",
@@ -1439,7 +1449,8 @@
       "poster": "posters/series-runaways-2017.jpg",
       "seasonPosters": [
         "posters/series-runaways-2017-season-1.jpg",
-        "posters/series-runaways-2017-season-2.jpg"
+        "posters/series-runaways-2017-season-2.jpg",
+        "posters/series-runaways-2017-season-3.jpg"
       ],
       "seasonPosterStatus": "verified-by-source"
     },
@@ -1913,7 +1924,12 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
       "area": "Weitere Marvel-Serien",
-      "poster": "posters/series-hit-monkey-2021.jpg"
+      "poster": "posters/series-hit-monkey-2021.jpg",
+      "seasonPosters": [
+        "posters/series-hit-monkey-2021-season-1.jpg",
+        "posters/series-hit-monkey-2021-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-loki-2021",
@@ -2282,7 +2298,8 @@
       "area": "Weitere Marvel-Serien",
       "poster": "posters/series-moon-girl-and-devil-dinosaur-2023.jpg",
       "seasonPosters": [
-        "posters/series-moon-girl-and-devil-dinosaur-2023-season-1.jpg"
+        "posters/series-moon-girl-and-devil-dinosaur-2023-season-1.jpg",
+        "posters/series-moon-girl-and-devil-dinosaur-2023-season-2.jpg"
       ],
       "seasonPosterStatus": "verified-by-source"
     },
