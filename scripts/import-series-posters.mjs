@@ -119,40 +119,44 @@ let skipped = 0;
 let failed = 0;
 
 const seasonCurated = [
-  { id: "series-agents-of-s-h-i-e-l-d-2013", files: [null, "Agents_of_S.H.I.E.L.D._Season_2_Poster.jpg", "Agents_of_SHIELD_Season_3_Poster.png", "Agents_of_S.H.I.E.L.D._Ghost_Rider.jpg", "Agents_of_SHIELD_Season_5_Poster.jpg", "Agents_of_S.H.I.E.L.D._-_Season_6_-_Poster.jpg", "Agents_of_SHIELD_Poster_S7.jpg"] },
-  { id: "series-loki-2021", files: ["Loki_Season_One_Poster.jpg", "Loki_Season_Two_Poster.jpg"] }
+  { id: "series-agents-of-s-h-i-e-l-d-2013", files: [
+    "https://image.tmdb.org/t/p/original/iVNu8dvnbbdIEgcZgOKqWMEC7NQ.jpg",
+    "https://image.tmdb.org/t/p/w500/p8Qy60OIf0OaJ29KPw6ld51MSP7.jpg",
+    "https://image.tmdb.org/t/p/original/d3BMQDcbcsbgzT65pjCZyREkHty.jpg",
+    "https://image.tmdb.org/t/p/original/mgyMzTTIFVdKoejD0gKIyaCgWOP.jpg",
+    "https://images.justwatch.com/poster/301564571/s718/season-5.jpg",
+    "https://image.tmdb.org/t/p/original/QU0NjcvDonZLKhjRuxRv6AVo5l.jpg",
+    "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p18205751_b_v12_ab.jpg"
+  ] },
+  { id: "series-loki-2021", files: [
+    "https://image.tmdb.org/t/p/original/27pIhwQb2fxQoPIGcrXv4rAbzQi.jpg",
+    "https://image.tmdb.org/t/p/original/jzyWWon3D521R9zo6vyvKMp7NyT.jpg"
+  ] }
 ];
-async function saveSeasonImage(entry, seasonNo, fileTitle) {
-  let url = "https://marvelcinematicuniverse.fandom.com/wiki/Special:FilePath/" + encodeURIComponent(fileTitle);
-  let response = await fetch(url, { redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
-  let type = (response.headers.get("content-type") || "").split(";")[0].toLowerCase();
-  if (!response.ok || !type.startsWith("image/")) {
-    const searchUrl = "https://marvelcinematicuniverse.fandom.com/api.php?action=query&list=search&srnamespace=6&srlimit=8&format=json&srsearch=" + encodeURIComponent(fileTitle.replace(/[_\.]/g, " ").replace(/\.jpg$|\.png$/i, ""));
-    const searchResponse = await fetch(searchUrl, { headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
-    const searchData = await searchResponse.json();
-    const match = (searchData.query?.search || []).find(item => /\.(jpg|jpeg|png|webp)$/i.test(item.title));
-    if (!match) throw new Error("Kein passender Fandom-Dateieintrag gefunden");
-    url = "https://marvelcinematicuniverse.fandom.com/wiki/Special:FilePath/" + encodeURIComponent(match.title.replace(/^File:/, ""));
-    response = await fetch(url, { redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
-    type = (response.headers.get("content-type") || "").split(";")[0].toLowerCase();
-  }
-  if (!response.ok || !type.startsWith("image/")) throw new Error(`Kein Bildinhalt (${type || "unbekannt"})`);
-  const ext = type.includes("png") ? "png" : type.includes("webp") ? "webp" : "jpg";
+async function saveSeasonImage(entry, seasonNo, imageSource) {
+  let url = imageSource.startsWith("http")
+    ? imageSource
+    : "https://marvelcinematicuniverse.fandom.com/wiki/Special:FilePath/" + encodeURIComponent(imageSource);
+  const response = await fetch(url, { redirect: "follow", headers: { "User-Agent": "MarvelWatchlistPosterImporter/1.0" } });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const type = (response.headers.get("content-type") || "").split(";")[0].toLowerCase();
+  if (!type.startsWith("image/")) throw new Error(`Kein Bildinhalt (${type || "unbekannt"})`);
+  const ext = type.includes("png") ? "png" : type.includes("webp") ? "webp" : type.includes("gif") ? "gif" : "jpg";
   const bytes = Buffer.from(await response.arrayBuffer());
   if (bytes.length < 5000) throw new Error("Bilddatei unerwartet klein");
   const filename = `${entry.id}-season-${seasonNo}.${ext}`;
   await fs.writeFile(path.join(posterDir, filename), bytes);
   entry.seasonPosters ||= [];
   entry.seasonPosters[seasonNo - 1] = `posters/${filename}`;
-  entry.seasonPosterStatus = "verified-by-fandom-page";
-  sourceRows.push({ id: entry.id, title: entry.title, year: entry.year, file: entry.seasonPosters[seasonNo - 1], source: `Fandom MCU Wiki – Staffel ${seasonNo}`, source_url: response.url || url, rights: "Staffelzuordnung auf Fandom-Serienseite ausgewiesen; Nutzungsrechte nicht bestätigt" });
+  entry.seasonPosterStatus = "verified-by-source";
+  const host = new URL(response.url || url).hostname;
+  sourceRows.push({ id: entry.id, title: entry.title, year: entry.year, file: entry.seasonPosters[seasonNo - 1], source: `Staffel ${seasonNo} – ${host}`, source_url: response.url || url, rights: "Staffelzuordnung anhand der ausgewiesenen Staffelposter-Seite geprüft; Nutzungsrechte nicht bestätigt" });
   added++;
 }
 for (const mapping of seasonCurated) {
   const entry = data.entries.find(e => e.id === mapping.id);
   if (!entry || !Array.isArray(entry.seasonBreakdown)) continue;
   for (let i = 0; i < Math.min(mapping.files.length, entry.seasonBreakdown.length); i++) {
-    if (!mapping.files[i]) continue;
     try { await saveSeasonImage(entry, i + 1, mapping.files[i]); }
     catch (error) { console.log(`SEASON FAIL ${entry.title} S${i+1}: ${error.message}`); }
   }
