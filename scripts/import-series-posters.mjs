@@ -405,10 +405,10 @@ const seasonCurated = [
     "https://3.bp.blogspot.com/-okpA_0uJs8U/Wy4E9un0ThI/AAAAAAAAJ2c/sXwmT3cS9h89KRPIEim9FkiRem-pkvcAwCLcBGAs/s1600/tumblr_p2u54khNfb1uu7duto2_r1_1280.jpg"
   ] },
   { id: "series-x-men-evolution-2000", files: [
-    null,
+    "https://m.media-amazon.com/images/S/pv-target-images/1319170ebe0aa456055c0f07eff0d8e1b1b3e9819141849b5c6e46a673fed766.jpg",
     "https://images.plex.tv/photo?scale=1&size=large-1280&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Fmz0hpKOIsCOyMlCHIkxQLFoiWxB.jpg",
-    null,
-    null
+    "https://artworks.thetvdb.com/banners/seasons/71168-3.jpg",
+    "https://images.justwatch.com/poster/307479468/s718/season-4.jpg"
   ] },
   { id: "series-spidey-and-his-amazing-friends-2021", files: [
     null,
