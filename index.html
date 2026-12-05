@@ -39,9 +39,9 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-area-content[hidden],.series-group-content[hidden]{display:none}
 .series-area-stat,.series-group-stat{font-size:12px;color:#aeb1b9}
 .series-subgroup{border-top:1px solid #34373e;padding-top:12px;margin-top:14px}
-.series-decade-subgroup{background:#202228;border:1px solid #3b3e46;border-radius:12px;padding:12px;margin:12px 0 0}
+.series-decade-subgroup{background:#202228;border:1px solid #3b3e46;border-radius:12px;padding:12px;margin:12px -12px 0 0}
 .series-decade-subgroup>.series-group-content{margin-top:12px}
-.series-format-subgroup{background:#191b20;border:1px solid #34373e;border-left:3px solid #76505a;border-radius:10px;padding:10px;margin:12px 0 0}
+.series-format-subgroup{background:#191b20;border:1px solid #34373e;border-left:3px solid #76505a;border-radius:10px;padding:10px;margin:12px -12px 0 0}
 .series-subgroup h3{font-size:15px}
 .series-season-posters{display:flex;gap:10px;overflow-x:auto;padding:3px 1px 12px;scroll-snap-type:x mandatory}
 .series-season-poster{flex:0 0 112px;width:112px;height:158px;min-height:158px;border-radius:9px;background:linear-gradient(155deg,#3b1a20,#17191e 70%);border:1px solid #454047;display:flex;align-items:end;padding:9px;scroll-snap-align:start;position:relative;overflow:hidden}
@@ -707,7 +707,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  const filmTab=document.getElementById("films-tab"),seriesTab=document.getElementById("series-tab");
  const filmView=document.getElementById("app"),seriesView=document.getElementById("series-view");
  let seriesDone={},seriesData=null,shortData=null,activeView="films";
- const areaCollapsed={"MCU-Serien":true,"Weitere Marvel-Serien":true};
+ const areaCollapsed={"MCU-Serien":true,"Weitere Marvel-Serien":true,"MCU · One-Shots und Kurzfilme":true};
  const groupCollapsed={};
  try{seriesDone=JSON.parse(localStorage.getItem(SERIES_KEY)||"{}")||{}}catch(e){seriesDone={}}
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -810,8 +810,9 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
    out+='<section class="series-area"><button class="series-area-toggle" type="button" aria-expanded="'+(!areaCollapsed[area])+'" aria-controls="'+areaId+'" data-area-toggle="'+esc(area)+'"><h2>'+esc(area)+'</h2>'+barHtml(areaProgress)+'<span class="series-area-stat">'+areaProgress.complete+' / '+areaProgress.total+' · '+percent(areaProgress)+'%</span></button><div class="series-area-content" id="'+areaId+'" '+(areaCollapsed[area]?"hidden":"")+'>'+inside+summaryHtml("Fortschritt · "+area,groupsForSummary)+'</div></section>';
   });
   if(shortData){
-   const shortEntries=shortData.entries;
-   out+='<section class="series-area"><h2>MCU · One-Shots und Kurzfilme</h2><p class="series-intro">Eigenständige Kurzfilme, getrennt von den Special Presentations.</p><div class="series-collection"><div class="series-collection-list">'+shortEntries.map(e=>'<div class="series-collection-item"><input class="series-check" type="checkbox" data-short="'+esc(e.id)+'" aria-label="'+esc(e.title)+' gesehen" '+(isDone(e.id)?"checked":"")+'><span>'+esc(e.title)+' <span class="series-meta">('+e.year+')</span></span></div>').join("")+'</div></div>'+summaryHtml("Fortschritt · One-Shots und Kurzfilme",[{name:"MCU · One-Shots und Kurzfilme",entries:shortEntries.map(e=>({id:e.id}))}])+'</section>';
+   const shortEntries=shortData.entries,shortArea="MCU · One-Shots und Kurzfilme";
+   const shortAreaId="area-mcu-one-shots-und-kurzfilme",shortProgress=entryProgress(shortEntries.map(e=>({id:e.id})));
+   out+='<section class="series-area"><button class="series-area-toggle" type="button" aria-expanded="'+(!areaCollapsed[shortArea])+'" aria-controls="'+shortAreaId+'" data-area-toggle="'+esc(shortArea)+'"><h2>'+esc(shortArea)+'</h2>'+barHtml(shortProgress)+'<span class="series-area-stat">'+shortProgress.complete+' / '+shortProgress.total+' · '+percent(shortProgress)+'%</span></button><div class="series-area-content" id="'+shortAreaId+'" '+(areaCollapsed[shortArea]?"hidden":"")+'><p class="series-intro">Eigenständige Kurzfilme, getrennt von den Special Presentations.</p><div class="series-collection"><div class="series-collection-list">'+shortEntries.map(e=>'<div class="series-collection-item"><input class="series-check" type="checkbox" data-short="'+esc(e.id)+'" aria-label="'+esc(e.title)+' gesehen" '+(isDone(e.id)?"checked":"")+'><span>'+esc(e.title)+' <span class="series-meta">('+e.year+')</span></span></div>').join("")+'</div></div>'+summaryHtml("Fortschritt · One-Shots und Kurzfilme",[{name:"MCU · One-Shots und Kurzfilme",entries:shortEntries.map(e=>({id:e.id}))}])+'</div></section>';
   }
   seriesView.innerHTML=out;
   expanded.forEach(id=>{const panel=document.getElementById(id);if(panel){panel.hidden=false;const btn=seriesView.querySelector('[aria-controls="'+CSS.escape(id)+'"]');if(btn)btn.setAttribute("aria-expanded","true")}});
