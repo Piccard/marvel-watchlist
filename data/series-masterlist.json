@@ -651,7 +651,16 @@
       "episodes": 136,
       "canon": "Ungeklärt",
       "continuityStatus": "Ungeklärt",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        13,
+        13
+      ]
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-declassified-2013",
@@ -793,7 +802,11 @@
       "episodes": 18,
       "canon": "Ungeklärt",
       "continuityStatus": "Ungeklärt",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        8,
+        10
+      ]
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-double-agent-2015",
@@ -814,7 +827,12 @@
       "episodes": 39,
       "canon": "MCU-Kanon",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        13,
+        13
+      ]
     },
     {
       "id": "series-jessica-jones-2015",
@@ -825,7 +843,12 @@
       "episodes": 39,
       "canon": "MCU-Kanon",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        13,
+        13
+      ]
     },
     {
       "id": "series-marvel-101-2015",
@@ -961,7 +984,11 @@
       "episodes": 26,
       "canon": "MCU-Kanon",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        13
+      ]
     },
     {
       "id": "series-marvel-becoming-2016",
@@ -1108,7 +1135,11 @@
       "episodes": 20,
       "canon": "Ungeklärt",
       "continuityStatus": "Ungeklärt",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        10,
+        10
+      ]
     },
     {
       "id": "series-cosplay-in-a-cab-2017",
@@ -1151,7 +1182,11 @@
       "episodes": 23,
       "canon": "MCU-Kanon",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        10
+      ]
     },
     {
       "id": "series-marvel-future-avengers-2017",
@@ -1224,7 +1259,12 @@
       "episodes": 33,
       "canon": "Ungeklärt",
       "continuityStatus": "Ungeklärt",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        10,
+        13,
+        10
+      ]
     },
     {
       "id": "series-the-defenders-2017",
@@ -1235,7 +1275,10 @@
       "episodes": 8,
       "canon": "MCU-Kanon",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        8
+      ]
     },
     {
       "id": "series-the-gifted-2017",
@@ -1257,7 +1300,11 @@
       "episodes": 26,
       "canon": "MCU-Kanon",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        13,
+        13
+      ]
     },
     {
       "id": "series-big-hero-6-the-shorts-2018",
@@ -1627,7 +1674,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
     },
     {
       "id": "series-hit-monkey-2021",
@@ -1650,7 +1700,11 @@
       "canon": "MCU-Multiversum",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "Marvel-Multiversum",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6,
+        6
+      ]
     },
     {
       "id": "series-m-o-d-o-k-2021",
@@ -1742,7 +1796,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
     },
     {
       "id": "series-wandavision-2021",
@@ -1754,7 +1811,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        9
+      ]
     },
     {
       "id": "series-what-if-2021",
@@ -1814,7 +1874,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
     },
     {
       "id": "series-ms-marvel-2022",
@@ -1826,7 +1889,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
     },
     {
       "id": "series-she-hulk-attorney-at-law-2022",
@@ -1838,7 +1904,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        9
+      ]
     },
     {
       "id": "series-the-daily-bugle-morbius-2022",
@@ -1967,7 +2036,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
     },
     {
       "id": "series-voices-rising-the-music-of-wakanda-forever-2023",
@@ -1990,7 +2062,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        9
+      ]
     },
     {
       "id": "series-echo-2024",
@@ -2002,7 +2077,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        5
+      ]
     },
     {
       "id": "series-groot-suits-up-as-the-avengers-2024",
@@ -2114,7 +2192,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        4
+      ]
     },
     {
       "id": "series-holiday-heroes-2025",
@@ -2137,7 +2218,10 @@
       "canon": "MCU-Kanon",
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "continuityStatus": "MCU-Kanon",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        6
+      ]
     },
     {
       "id": "series-lego-marvel-avengers-strange-tails-2025",
@@ -2174,7 +2258,10 @@
       "verification": "Arbeitsstand – finale Gesamtprüfung der 2020er noch offen.",
       "notes": "Staffel 1: 4 Episoden (2025); weitere angekündigte Fortsetzungen noch separat zu prüfen.",
       "continuityStatus": "Marvel-Multiversum",
-      "area": "MCU-Serien"
+      "area": "MCU-Serien",
+      "seasonBreakdown": [
+        4
+      ]
     },
     {
       "id": "series-meet-iron-man-and-his-awesome-friends-2025",
