@@ -45,7 +45,7 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-subgroup h3{font-size:15px}
 .series-season-posters{display:flex;gap:10px;overflow-x:auto;overflow-y:visible;padding:3px 1px 12px;scroll-snap-type:x mandatory;position:relative;z-index:5;scrollbar-width:none}
 .view-stage{display:grid;min-width:0;overflow:hidden;position:relative;touch-action:pan-y}.view-stage>#app,.view-stage>#series-view{grid-area:1/1;min-width:0;width:100%;transform:translateX(0);will-change:transform}.view-stage>#app[hidden],.view-stage>#series-view[hidden]{display:none!important}.view-stage.is-dragging>*{transition:none!important;user-select:none;-webkit-user-select:none}.view-stage:not(.is-dragging)>#app,.view-stage:not(.is-dragging)>#series-view{transition:transform 240ms cubic-bezier(.22,.75,.25,1)}
-.series-season-posters{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 7%,#000 93%,transparent 100%)} .series-season-posters::-webkit-scrollbar{display:none}
+.series-season-posters{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 18%,#000 82%,transparent 100%)} .series-season-posters::-webkit-scrollbar{display:none}
 .series-season-poster{flex:0 0 112px;width:112px;height:158px;min-height:158px;border-radius:9px;background:linear-gradient(155deg,#3b1a20,#17191e 70%);border:1px solid #454047;display:flex;align-items:end;padding:9px;scroll-snap-align:start;position:relative;overflow:hidden}
 .series-season-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .series-season-poster:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#000c)}
@@ -81,13 +81,13 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 
 .series-title{font-size:16px;font-weight:700;line-height:1.3}
 .series-main .series-meta{margin-top:5px}
-.series-card .series-season-posters{margin-left:0;margin-right:0;padding-left:13px;padding-right:12px;scroll-padding-left:13px}
+.series-card .series-season-posters{width:calc(100% + 24px);margin-left:-12px;margin-right:-12px;padding-left:25px;padding-right:24px;scroll-padding-left:25px}
 .series-card .series-season-list{padding:0 12px 12px}
 .series-card .series-note{padding:0 12px}
 .series-card .series-count-note{padding:0 12px 10px}
 .series-card .series-progress{height:7px}
 .series-area-toggle:focus-visible,.series-group-toggle:focus-visible,.series-season-row:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.series-group-content>.series-card{max-width:100%;width:100%;margin:9px 0 10px}
+.series-group-content>.series-card{max-width:none;width:calc(100% + 48px);margin:9px 0 10px -24px}
 .series-toggle{flex:1;text-align:left;border:1px solid #42454d;background:#22252b;color:#f5f5f6;border-radius:9px;padding:9px 11px;font:600 12px system-ui}
 .series-detail{border-top:1px solid #34373e;padding:12px}
 .series-note{font-size:12px;color:#c0c2c8;line-height:1.5;margin:0 0 10px}
@@ -769,7 +769,8 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  document.querySelector("main").addEventListener("touchstart",e=>{
   if(e.touches.length!==1)return;
   const target=e.target;
-  if(target.closest("button,input,label,a,.posters,.series-season-posters,.series-episode-list,.series-collection-list")){touchTarget=null;return}
+  const inSeriesView=seriesView.contains(target);
+  if(!inSeriesView&&target.closest("button,input,label,a,.posters,.series-season-posters,.series-episode-list,.series-collection-list")){touchTarget=null;return}
   touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;touchTarget=target;dragging=false;
  },{passive:true});
  document.querySelector("main").addEventListener("touchmove",e=>{
