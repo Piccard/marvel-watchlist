@@ -726,7 +726,17 @@
         13,
         13
       ],
-      "poster": "posters/series-agents-of-s-h-i-e-l-d-2013.jpg"
+      "poster": "posters/series-agents-of-s-h-i-e-l-d-2013.jpg",
+      "seasonPosters": [
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-1.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-2.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-3.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-4.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-5.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-6.jpg",
+        "posters/series-agents-of-s-h-i-e-l-d-2013-season-7.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-agents-of-s-h-i-e-l-d-declassified-2013",
@@ -1934,7 +1944,12 @@
         6,
         6
       ],
-      "poster": "posters/series-loki-2021.jpg"
+      "poster": "posters/series-loki-2021.jpg",
+      "seasonPosters": [
+        "posters/series-loki-2021-season-1.jpg",
+        "posters/series-loki-2021-season-2.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-m-o-d-o-k-2021",
