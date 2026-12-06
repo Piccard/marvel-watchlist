@@ -67,7 +67,7 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-summary-top{display:flex;justify-content:space-between;gap:8px;font-size:12px}
 .series-summary .series-progress{margin-top:5px}
 .series-card-head{display:block;padding:12px 12px 7px}
-.series-card{position:relative;border-color:transparent}.series-card:after{content:"";position:absolute;inset:0;border:1px solid #303238;border-radius:15px;pointer-events:none;z-index:0}.series-card-border-cutout{position:absolute;width:3px;background:var(--panel);pointer-events:none;z-index:3}.series-card-border-cutout.left{left:-1px}.series-card-border-cutout.right{right:-1px}
+.series-card{position:relative;border-color:transparent}.series-card:after{content:"";position:absolute;inset:0;border:1px solid #303238;border-radius:15px;pointer-events:none;z-index:0}.series-card-background-extension{position:absolute;background:var(--panel);pointer-events:none;z-index:1}.series-card-border-cutout{position:absolute;width:3px;background:var(--panel);pointer-events:none;z-index:3}.series-card-border-cutout.left{left:-1px}.series-card-border-cutout.right{right:-1px}
 .series-collapsed-toggle{width:100%;display:flex;align-items:center;gap:12px;padding:12px;text-align:left;border:0;background:transparent;color:inherit;cursor:pointer;font:inherit}
 .series-collapsed-toggle:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:12px}
 .series-collapsed-art{width:68px;height:92px;flex:0 0 68px;border-radius:8px;background:linear-gradient(145deg,#46212c,#20232b);display:flex;align-items:center;justify-content:center;color:#e9cbd1;font-size:23px;font-weight:700;position:relative;overflow:hidden}
@@ -865,7 +865,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
    seriesView.querySelectorAll(".series-season-posters").forEach(scroller=>{
     const card=scroller.closest(".series-card");
     if(!card)return;
-    card.querySelectorAll(".series-card-border-cutout").forEach(el=>el.remove());
+    card.querySelectorAll(".series-card-border-cutout,.series-card-background-extension").forEach(el=>el.remove());
     const cardRect=card.getBoundingClientRect(),scrollRect=scroller.getBoundingClientRect();
     if(!cardRect.width||!cardRect.height||!scrollRect.width||!scrollRect.height)return;
     scroller.querySelectorAll(".series-season-poster").forEach(poster=>{
@@ -874,10 +874,20 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
      const top=Math.max(r.top,scrollRect.top,cardRect.top),bottom=Math.min(r.bottom,scrollRect.bottom,cardRect.bottom);
      if(right<=left||bottom<=top)return;
      if(left<=cardRect.left+1&&right>=cardRect.left){
+      if(r.left<cardRect.left){
+       const extension=document.createElement("span");extension.className="series-card-background-extension";
+       extension.style.left=(r.left-cardRect.left)+"px";extension.style.width=(cardRect.left-r.left)+"px";
+       extension.style.top=(top-cardRect.top)+"px";extension.style.height=(bottom-top)+"px";card.appendChild(extension);
+      }
       const cut=document.createElement("span");cut.className="series-card-border-cutout left";
       cut.style.top=(top-cardRect.top)+"px";cut.style.height=(bottom-top)+"px";card.appendChild(cut);
      }
      if(left<=cardRect.right&&right>=cardRect.right-1){
+      if(r.right>cardRect.right){
+       const extension=document.createElement("span");extension.className="series-card-background-extension";
+       extension.style.left="100%";extension.style.width=(r.right-cardRect.right)+"px";
+       extension.style.top=(top-cardRect.top)+"px";extension.style.height=(bottom-top)+"px";card.appendChild(extension);
+      }
       const cut=document.createElement("span");cut.className="series-card-border-cutout right";
       cut.style.top=(top-cardRect.top)+"px";cut.style.height=(bottom-top)+"px";card.appendChild(cut);
      }
