@@ -652,30 +652,7 @@ const mcuCollapsed={
 };
 function progress(entries){let count=entries.filter(e=>done[e.id]).length;return [count,entries.length,Math.round(count/entries.length*100)]}
 function bar(label,entries){let [c,t,p]=progress(entries);return '<div class="sumrow"><div class="sumtop"><span>'+label+'</span><span>'+c+' / '+t+' · '+p+'%</span></div><div class="barline"><div class="bar" style="width:'+p+'%"></div></div></div>'}
-function syncPosterBorderCutouts(){
-   seriesView.querySelectorAll(".series-season-posters").forEach(scroller=>{
-    const card=scroller.closest(".series-card");
-    if(!card)return;
-    card.querySelectorAll(".series-card-border-cutout").forEach(el=>el.remove());
-    const cardRect=card.getBoundingClientRect(),scrollRect=scroller.getBoundingClientRect();
-    if(!cardRect.width||!cardRect.height||!scrollRect.width||!scrollRect.height)return;
-    scroller.querySelectorAll(".series-season-poster").forEach(poster=>{
-     const r=poster.getBoundingClientRect();
-     const left=Math.max(r.left,scrollRect.left),right=Math.min(r.right,scrollRect.right);
-     const top=Math.max(r.top,scrollRect.top,cardRect.top),bottom=Math.min(r.bottom,scrollRect.bottom,cardRect.bottom);
-     if(right<=left||bottom<=top)return;
-     if(left<=cardRect.left+1&&right>=cardRect.left){
-      const cut=document.createElement("span");cut.className="series-card-border-cutout left";
-      cut.style.top=(top-cardRect.top)+"px";cut.style.height=(bottom-top)+"px";card.appendChild(cut);
-     }
-     if(left<=cardRect.right&&right>=cardRect.right-1){
-      const cut=document.createElement("span");cut.className="series-card-border-cutout right";
-      cut.style.top=(top-cardRect.top)+"px";cut.style.height=(bottom-top)+"px";card.appendChild(cut);
-     }
-    });
-   });
-  }
- function render(){
+function render(){
 const root=document.getElementById("app");root.innerHTML="";
 const phase0Groups=groups.filter(g=>g.kind==="reference"||g.name==="MCU · Special Presentation");
 const phase0Entries=phase0Groups.flatMap(g=>g.entries);
@@ -884,6 +861,29 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  function summaryHtml(title,rows){
   return '<section class="series-summary"><h3>'+esc(title)+'</h3>'+rows.map(r=>{const p=entryProgress(r.entries);return '<div class="series-summary-row"><div class="series-summary-top"><span>'+esc(r.name)+'</span><span>'+p.complete+' / '+p.total+' · '+percent(p)+'%</span></div>'+barHtml(p)+'</div>'}).join("")+'</section>';
  }
+ function syncPosterBorderCutouts(){
+   seriesView.querySelectorAll(".series-season-posters").forEach(scroller=>{
+    const card=scroller.closest(".series-card");
+    if(!card)return;
+    card.querySelectorAll(".series-card-border-cutout").forEach(el=>el.remove());
+    const cardRect=card.getBoundingClientRect(),scrollRect=scroller.getBoundingClientRect();
+    if(!cardRect.width||!cardRect.height||!scrollRect.width||!scrollRect.height)return;
+    scroller.querySelectorAll(".series-season-poster").forEach(poster=>{
+     const r=poster.getBoundingClientRect();
+     const left=Math.max(r.left,scrollRect.left),right=Math.min(r.right,scrollRect.right);
+     const top=Math.max(r.top,scrollRect.top,cardRect.top),bottom=Math.min(r.bottom,scrollRect.bottom,cardRect.bottom);
+     if(right<=left||bottom<=top)return;
+     if(left<=cardRect.left+1&&right>=cardRect.left){
+      const cut=document.createElement("span");cut.className="series-card-border-cutout left";
+      cut.style.top=(top-cardRect.top)+"px";cut.style.height=(bottom-top)+"px";card.appendChild(cut);
+     }
+     if(left<=cardRect.right&&right>=cardRect.right-1){
+      const cut=document.createElement("span");cut.className="series-card-border-cutout right";
+      cut.style.top=(top-cardRect.top)+"px";cut.style.height=(bottom-top)+"px";card.appendChild(cut);
+     }
+    });
+   });
+  }
  function render(){
   const expanded=new Set([...seriesView.querySelectorAll(".series-season-panel:not([hidden])")].map(el=>el.id));
   const entries=seriesData.entries||[],areas=["MCU-Serien","Weitere Marvel-Serien"];
