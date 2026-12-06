@@ -67,7 +67,7 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}.block{margin:18px 0 28p
 .series-summary-top{display:flex;justify-content:space-between;gap:8px;font-size:12px}
 .series-summary .series-progress{margin-top:5px}
 .series-card-head{display:block;padding:12px 12px 7px}
-.series-card{position:relative;border-color:transparent}.series-card:after{content:"";position:absolute;inset:0;border:1px solid #303238;border-radius:15px;pointer-events:none;z-index:7}
+.series-card{position:relative;border-color:transparent}.series-card:after{content:"";position:absolute;inset:0;border:1px solid #303238;border-radius:15px;pointer-events:none;z-index:0}.series-card-border-cutout{position:absolute;width:3px;background:var(--panel);pointer-events:none;z-index:3}.series-card-border-cutout.left{left:-1px}.series-card-border-cutout.right{right:-1px}
 .series-collapsed-toggle{width:100%;display:flex;align-items:center;gap:12px;padding:12px;text-align:left;border:0;background:transparent;color:inherit;cursor:pointer;font:inherit}
 .series-collapsed-toggle:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:12px}
 .series-collapsed-art{width:68px;height:92px;flex:0 0 68px;border-radius:8px;background:linear-gradient(145deg,#46212c,#20232b);display:flex;align-items:center;justify-content:center;color:#e9cbd1;font-size:23px;font-weight:700;position:relative;overflow:hidden}
@@ -861,6 +861,29 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  function summaryHtml(title,rows){
   return '<section class="series-summary"><h3>'+esc(title)+'</h3>'+rows.map(r=>{const p=entryProgress(r.entries);return '<div class="series-summary-row"><div class="series-summary-top"><span>'+esc(r.name)+'</span><span>'+p.complete+' / '+p.total+' · '+percent(p)+'%</span></div>'+barHtml(p)+'</div>'}).join("")+'</section>';
  }
+ function syncPosterBorderCutouts(){
+   seriesView.querySelectorAll(".series-season-posters").forEach(scroller=>{
+    const card=scroller.closest(".series-card");
+    if(!card)return;
+    card.querySelectorAll(".series-card-border-cutout").forEach(el=>el.remove());
+    const cardRect=card.getBoundingClientRect(),scrollRect=scroller.getBoundingClientRect();
+    if(!cardRect.width||!cardRect.height||!scrollRect.width||!scrollRect.height)return;
+    scroller.querySelectorAll(".series-season-poster").forEach(poster=>{
+     const r=poster.getBoundingClientRect();
+     const left=Math.max(r.left,scrollRect.left),right=Math.min(r.right,scrollRect.right);
+     const top=Math.max(r.top,scrollRect.top,cardRect.top),bottom=Math.min(r.bottom,scrollRect.bottom,cardRect.bottom);
+     if(right<=left||bottom<=top)return;
+     if(left<=cardRect.left+1&&right>=cardRect.left){
+      const cut=document.createElement("span");cut.className="series-card-border-cutout left";
+      cut.style.top=(top-cardRect.top)+"px";cut.style.height=(bottom-top)+"px";card.appendChild(cut);
+     }
+     if(left<=cardRect.right&&right>=cardRect.right-1){
+      const cut=document.createElement("span");cut.className="series-card-border-cutout right";
+      cut.style.top=(top-cardRect.top)+"px";cut.style.height=(bottom-top)+"px";card.appendChild(cut);
+     }
+    });
+   });
+  }
  function render(){
   const expanded=new Set([...seriesView.querySelectorAll(".series-season-panel:not([hidden])")].map(el=>el.id));
   const entries=seriesData.entries||[],areas=["MCU-Serien","Weitere Marvel-Serien"];
@@ -900,7 +923,10 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   seriesView.querySelectorAll("[data-single]").forEach(el=>el.addEventListener("change",()=>{if(el.checked)seriesDone[el.dataset.single]=true;else delete seriesDone[el.dataset.single];save();render()}));
   seriesView.querySelectorAll("[data-episode]").forEach(el=>el.addEventListener("change",()=>{const id=episodeId(el.dataset.episode,Number(el.dataset.episodeNumber));if(el.checked)seriesDone[id]=true;else delete seriesDone[id];save();render()}));
   seriesView.querySelectorAll("[data-short]").forEach(el=>el.addEventListener("change",()=>{if(el.checked)seriesDone[el.dataset.short]=true;else delete seriesDone[el.dataset.short];save();render()}));
+  seriesView.querySelectorAll(".series-season-posters").forEach(el=>el.addEventListener("scroll",syncPosterBorderCutouts,{passive:true}));
+  syncPosterBorderCutouts();
  }
+ window.addEventListener("resize",syncPosterBorderCutouts,{passive:true});
  Promise.all([fetch("data/series-masterlist.json").then(r=>{if(!r.ok)throw Error("Seriendaten konnten nicht geladen werden");return r.json()}),fetch("data/mcu-one-shots-and-shorts.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([data,shorts])=>{seriesData=data;shortData=shorts;render()}).catch(err=>{seriesView.innerHTML='<p class="series-empty">Die Serien-Datenbasis konnte nicht geladen werden. Bitte prüfe die Verbindung und lade die Seite erneut.</p>';console.error(err)});
 })();
 </script></main></body></html>
