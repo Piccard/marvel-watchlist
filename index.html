@@ -874,18 +874,18 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
      const top=Math.max(r.top,scrollRect.top,cardRect.top),bottom=Math.min(r.bottom,scrollRect.bottom,cardRect.bottom);
      if(right<=left||bottom<=top)return;
      if(left<=cardRect.left+1&&right>=cardRect.left){
-      if(r.left<cardRect.left){
+      if(left<cardRect.left){
        const extension=document.createElement("span");extension.className="series-card-background-extension";
-       extension.style.left=(r.left-cardRect.left)+"px";extension.style.width=(cardRect.left-r.left)+"px";
+       extension.style.left=(left-cardRect.left)+"px";extension.style.width=(cardRect.left-left)+"px";
        extension.style.top=(top-cardRect.top)+"px";extension.style.height=(bottom-top)+"px";card.appendChild(extension);
       }
       const cut=document.createElement("span");cut.className="series-card-border-cutout left";
       cut.style.top=(top-cardRect.top)+"px";cut.style.height=(bottom-top)+"px";card.appendChild(cut);
      }
      if(left<=cardRect.right&&right>=cardRect.right-1){
-      if(r.right>cardRect.right){
+      if(right>cardRect.right){
        const extension=document.createElement("span");extension.className="series-card-background-extension";
-       extension.style.left="100%";extension.style.width=(r.right-cardRect.right)+"px";
+       extension.style.left="100%";extension.style.width=(right-cardRect.right)+"px";
        extension.style.top=(top-cardRect.top)+"px";extension.style.height=(bottom-top)+"px";card.appendChild(extension);
       }
       const cut=document.createElement("span");cut.className="series-card-border-cutout right";
