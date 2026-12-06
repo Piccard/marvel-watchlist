@@ -877,6 +877,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
       if(left<cardRect.left){
        const extension=document.createElement("span");extension.className="series-card-background-extension";
        extension.style.left=(left-cardRect.left)+"px";extension.style.width=(cardRect.left-left)+"px";
+       extension.style.background="linear-gradient(to right,var(--bg),var(--panel))";
        extension.style.top=(top-cardRect.top)+"px";extension.style.height=(bottom-top)+"px";card.appendChild(extension);
       }
       const cut=document.createElement("span");cut.className="series-card-border-cutout left";
@@ -886,6 +887,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
       if(right>cardRect.right){
        const extension=document.createElement("span");extension.className="series-card-background-extension";
        extension.style.left="100%";extension.style.width=(right-cardRect.right)+"px";
+       extension.style.background="linear-gradient(to right,var(--panel),var(--bg))";
        extension.style.top=(top-cardRect.top)+"px";extension.style.height=(bottom-top)+"px";card.appendChild(extension);
       }
       const cut=document.createElement("span");cut.className="series-card-border-cutout right";
