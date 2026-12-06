@@ -727,6 +727,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  const areaCollapsed={"MCU-Serien":true,"Weitere Marvel-Serien":true,"MCU · One-Shots und Kurzfilme":true};
  const groupCollapsed={};
  const seriesExpanded={};
+ let animateGroupKey=null;
  try{seriesDone=JSON.parse(localStorage.getItem(SERIES_KEY)||"{}")||{}}catch(e){seriesDone={}}
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const isDone=id=>!!seriesDone[id];
@@ -928,9 +929,10 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   const oneShotEntries=shortData?shortData.entries.map(e=>({id:e.id})):[];
   out+=summaryHtml("Gesamtfortschritt",[{name:"MCU-Serien",entries:entries.filter(e=>e.area==="MCU-Serien")},{name:"Weitere Marvel-Serien",entries:entries.filter(e=>e.area==="Weitere Marvel-Serien")},{name:"One-Shots",entries:oneShotEntries}]);
   seriesView.innerHTML=out;
+  if(animateGroupKey!==null){const toggle=[...seriesView.querySelectorAll("[data-group-toggle]")].find(el=>el.dataset.groupToggle===animateGroupKey);const content=toggle&&document.getElementById(toggle.getAttribute("aria-controls"));if(content)content.querySelectorAll(":scope > .series-card").forEach((el,index)=>{el.classList.add("series-card-stagger");el.style.setProperty("--series-stagger-delay",(index*.25)+"s")});animateGroupKey=null}
   expanded.forEach(id=>{const panel=document.getElementById(id);if(panel){panel.hidden=false;const btn=seriesView.querySelector('[aria-controls="'+CSS.escape(id)+'"]');if(btn)btn.setAttribute("aria-expanded","true")}});
   seriesView.querySelectorAll("[data-area-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.areaToggle;areaCollapsed[key]=!areaCollapsed[key];render()}));
-  seriesView.querySelectorAll("[data-group-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.groupToggle;groupCollapsed[key]=groupCollapsed[key]===false;render()}));
+  seriesView.querySelectorAll("[data-group-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.groupToggle,opening=groupCollapsed[key]!==false;if(opening&&btn.closest(".series-format-subgroup"))animateGroupKey=key;groupCollapsed[key]=!opening;render()}));
   seriesView.querySelectorAll("[data-series-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.seriesToggle;seriesExpanded[key]=!seriesExpanded[key];render()}));
   seriesView.querySelectorAll("[data-season-open]").forEach(btn=>btn.addEventListener("click",()=>{const id=btn.getAttribute("aria-controls"),panel=document.getElementById(id),open=panel.hidden;panel.hidden=!open;btn.setAttribute("aria-expanded",String(open))}));
   seriesView.querySelectorAll("[data-single]").forEach(el=>el.addEventListener("change",()=>{if(el.checked)seriesDone[el.dataset.single]=true;else delete seriesDone[el.dataset.single];save();render()}));
