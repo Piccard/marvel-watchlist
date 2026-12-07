@@ -91,8 +91,10 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}#app{background:transpar
 .series-area-toggle:focus-visible,.series-group-toggle:focus-visible,.series-season-row:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 .series-group-content>.series-card{max-width:none;width:100%;box-sizing:border-box;margin:9px 0 10px;position:relative;left:auto;transform:none}
 .series-card-stagger{animation:series-card-reveal .3s ease both;animation-delay:var(--series-stagger-delay,0s)}
+ .series-submenu-stagger{animation:series-submenu-reveal .32s ease both;animation-delay:var(--series-submenu-delay,0s)}
+ @keyframes series-submenu-reveal{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
 @keyframes series-card-reveal{from{opacity:0}to{opacity:1}}
-@media(prefers-reduced-motion:reduce){.series-card-stagger{animation:none}}
+@media(prefers-reduced-motion:reduce){.series-card-stagger,.series-submenu-stagger{animation:none}}
 .series-format-subgroup>.series-group-content{position:relative;isolation:isolate;margin-top:12px}.series-format-subgroup>.series-group-content>.series-card{z-index:1}
 .series-toggle{flex:1;text-align:left;border:1px solid #42454d;background:#22252b;color:#f5f5f6;border-radius:9px;padding:9px 11px;font:600 12px system-ui}
 .series-detail{border-top:1px solid #34373e;padding:12px}
@@ -796,6 +798,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
  const groupCollapsed={};
  const seriesExpanded={};
  let animateGroupKey=null;
+ let animateAreaKey=null;
  try{seriesDone=JSON.parse(localStorage.getItem(SERIES_KEY)||"{}")||{}}catch(e){seriesDone={}}
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const isDone=id=>!!seriesDone[id];
@@ -991,9 +994,10 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   const oneShotEntries=shortData?shortData.entries.map(e=>({id:e.id})):[];
   out+=summaryHtml("Gesamtfortschritt",[{name:"MCU-Serien",entries:entries.filter(e=>e.area==="MCU-Serien")},{name:"Weitere Marvel-Serien",entries:entries.filter(e=>e.area==="Weitere Marvel-Serien")},{name:"One-Shots",entries:oneShotEntries}]);
   seriesView.innerHTML=out;
+  if(animateAreaKey!==null){const toggle=[...seriesView.querySelectorAll("[data-area-toggle]")].find(el=>el.dataset.areaToggle===animateAreaKey);const content=toggle&&document.getElementById(toggle.getAttribute("aria-controls"));if(content)content.querySelectorAll(":scope > .series-format-subgroup").forEach((el,index)=>{el.classList.add("series-submenu-stagger");el.style.setProperty("--series-submenu-delay",(index*.16)+"s")});animateAreaKey=null}
   if(animateGroupKey!==null){const toggle=[...seriesView.querySelectorAll("[data-group-toggle]")].find(el=>el.dataset.groupToggle===animateGroupKey);const content=toggle&&document.getElementById(toggle.getAttribute("aria-controls"));if(content)content.querySelectorAll(":scope > .series-card").forEach((el,index)=>{el.classList.add("series-card-stagger");el.style.setProperty("--series-stagger-delay",(index*.15)+"s")});animateGroupKey=null}
   expanded.forEach(id=>{const panel=document.getElementById(id);if(panel){panel.hidden=false;const btn=seriesView.querySelector('[aria-controls="'+CSS.escape(id)+'"]');if(btn)btn.setAttribute("aria-expanded","true")}});
-  seriesView.querySelectorAll("[data-area-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.areaToggle;areaCollapsed[key]=!areaCollapsed[key];render()}));
+  seriesView.querySelectorAll("[data-area-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.areaToggle,opening=areaCollapsed[key];if(opening&&(key==="MCU-Serien"||key==="Weitere Marvel-Serien"))animateAreaKey=key;areaCollapsed[key]=!opening;render()}));
   seriesView.querySelectorAll("[data-group-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.groupToggle,opening=groupCollapsed[key]!==false;if(opening&&btn.closest(".series-format-subgroup"))animateGroupKey=key;groupCollapsed[key]=!opening;render()}));
   seriesView.querySelectorAll("[data-series-toggle]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.seriesToggle;seriesExpanded[key]=!seriesExpanded[key];render()}));
   seriesView.querySelectorAll("[data-season-open]").forEach(btn=>btn.addEventListener("click",()=>{const id=btn.getAttribute("aria-controls"),panel=document.getElementById(id),open=panel.hidden;panel.hidden=!open;btn.setAttribute("aria-expanded",String(open))}));
