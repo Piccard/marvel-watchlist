@@ -709,8 +709,9 @@ phase0Toggle.addEventListener("click",flipPhase0);
 phase0Toggle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flipPhase0()}});
 groups.forEach(g=>{
 if(g.kind==="reference"||g.name==="MCU · Special Presentation")return;
-const sec=buildGroupSection(g);
-root.appendChild(sec);
+const built=buildGroupSection(g);
+if(built&&built.section){root.appendChild(built.section);root.appendChild(built.content)}
+else root.appendChild(built);
 });
 phase0Groups.forEach(g=>{const submenu=buildGroupSection(g,true);submenu.classList.add("film-submenu");phase0Content.appendChild(submenu)});
 root.insertBefore(phase0,root.children[1]||null);
@@ -741,9 +742,21 @@ toggle.setAttribute("role","button");toggle.setAttribute("tabindex","0");
 toggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");
 toggle.setAttribute("aria-expanded",String(!collapsed));
 heading.setAttribute("aria-expanded",String(!collapsed));
+let content=null;
+if(!filmSubmenu&&(isMcuPhase||g.kind==="classics")){
+ content=document.createElement("div");
+ content.className="phase0-content";
+ content.hidden=collapsed;
+ const contentCard=document.createElement("section");
+ contentCard.className="block film-submenu";
+ const posters=sec.querySelector(".posters"),items=sec.querySelector(".items");
+ contentCard.appendChild(posters);
+ contentCard.appendChild(items);
+ content.appendChild(contentCard);
+ const preview=sec.querySelector(".film-preview-toggle");
+ if(preview)preview.remove();
+}
 const previewToggle=sec.querySelector(".film-preview-toggle");
-
-
 if(previewToggle){previewToggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");}
 const flip=()=>{
  collapsed=!collapsed;
@@ -751,19 +764,18 @@ const flip=()=>{
  else if(g.kind==="classics")classicsCollapsed=collapsed;
  else if(isMcuPhase)mcuCollapsed[g.name]=collapsed;
  sec.classList.toggle("collapsed",collapsed);
+ if(content)content.hidden=collapsed;
  toggle.setAttribute("aria-expanded",String(!collapsed));
  heading.setAttribute("aria-expanded",String(!collapsed));
  if(previewToggle)previewToggle.setAttribute("aria-expanded",String(!collapsed));
-
- if(!collapsed)revealFilmContent(sec);
+ if(!collapsed)revealFilmContent(content||sec);
 };
 if(previewToggle)previewToggle.addEventListener("click",flip);
-
 heading.addEventListener("click",flip);
 heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
 toggle.addEventListener("click",flip);
 toggle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
-return sec;
+return content?{section:sec,content}:sec;
 }
 render();if("serviceWorker" in navigator)window.addEventListener("load",async()=>{try{const reg=await navigator.serviceWorker.register("sw.js",{updateViaCache:"none"});await reg.update()}catch(e){console.warn("Service Worker update failed",e)}});
 
