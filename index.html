@@ -107,6 +107,34 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}#app{background:transpar
 .series-empty{color:#b9bbc1;font-size:13px}
 
 @media(min-width:650px){.series-card{max-width:760px}.series-collection{max-width:760px}}
+
+/* Filmblöcke: kompakte Vorschau analog zu den Serienkarten */
+.block.collapsed>.film-preview-toggle{display:flex}
+.block:not(.collapsed)>.film-preview-toggle{display:none}
+.film-preview-toggle{display:flex;width:100%;min-height:0;align-items:center;gap:12px;padding:0;text-align:left;border:0;background:transparent;color:inherit;cursor:pointer;font:inherit}
+.film-preview-art{width:68px;height:92px;flex:0 0 68px}
+.film-preview-main{min-width:0;flex:1}
+.film-preview-title{font-size:16px;font-weight:700;line-height:1.3}
+.film-preview-progress{display:block;width:100%;height:7px;background:#35383f;border-radius:9px;overflow:hidden;margin-top:8px}
+.film-preview-progress>span{display:block;height:100%;background:linear-gradient(90deg,#159b46,#54ed83)}
+.film-preview-meta{font-size:11px;color:#aeb1b9;margin-top:5px;line-height:1.4}
+.film-preview-info{flex:0 0 112px;display:grid;gap:9px;padding-left:10px;border-left:1px solid #34373e;text-align:right}
+.film-preview-info>span{display:block}
+.film-preview-info small{display:block;color:#aeb1b9;font-size:9px;line-height:1.25}
+.film-preview-info strong{display:block;font-size:13px;line-height:1.3;margin-top:2px;font-weight:700}
+.film-submenu{background:#191b20;border-color:#34373e;border-left:3px solid #76505a}
+.phase0-content>.film-submenu{background:#191b20;border-color:#34373e;border-left:3px solid #76505a;margin:12px 0}
+.block.collapsed:not(.phase0-block){padding:10px 12px}
+.block.collapsed>.film-preview-toggle{padding:0}
+.block.collapsed:not(.phase0-block)>h2,.block.collapsed:not(.phase0-block)>.barline,.block.collapsed:not(.phase0-block)>.stat{display:none}
+.summary{width:calc(100vw - 26px);max-width:874px;margin:22px auto 0;left:50%;transform:translateX(-50%);background:#1a1c21;border-color:#303238;padding:12px}
+@media(max-width:430px){
+ .film-preview-info{flex-basis:94px;padding-left:8px;gap:7px}
+ .film-preview-info small{font-size:8px}
+ .film-preview-info strong{font-size:12px}
+ .film-preview-art{width:60px;height:82px;flex-basis:60px}
+ .film-preview-toggle{gap:9px}
+}
 </style></head>
 <body><header><h1>MARVEL WATCHLIST</h1><p>Deine filmische Reise durch das Marvel-Universum</p></header><main><nav class="view-tabs" aria-label="Ansicht wechseln"><button class="view-tab" id="films-tab" aria-selected="true" type="button">Filme</button><button class="view-tab" id="series-tab" aria-selected="false" type="button">Serien</button></nav><div class="view-stage" id="view-stage"><div id="app"></div><div id="series-view" hidden></div></div></main>
 <script>
@@ -697,7 +725,8 @@ sec.className="block"+(g.kind==="classics"?" classics-block":"")+(isMcuPhase?" m
 const all=g.entries;let [c,t,p]=progress(all);
 const first=all[0],poster=first&&first.poster;
 const previewArt=poster?'<img src="'+poster+'?v=24" alt="" loading="lazy" onerror="this.remove()">':'<span>'+g.name.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase()+'</span>';
-const preview=filmSubmenu?'<button class="film-preview-toggle" type="button" aria-expanded="false"><span class="film-preview-art">'+previewArt+'</span><span class="film-preview-main"><span class="film-preview-title">'+g.name+'</span><span class="film-preview-meta">'+c+' von '+t+' Filmen gesehen · '+p+'%</span><span class="film-preview-progress"><span style="width:'+p+'%"></span></span></span></button>':"";
+const firstReleaseYear=({"Marvel Classics":1944,"Blade-Trilogie":1998,"X-Men und Wolverine":2000,"Spider-Man: Tobey Maguire":2002,"Daredevil und Elektra":2003,"Hulk":2003,"The Punisher":1989,"Fantastic Four":2005,"Ghost Rider":2007,"Spider-Man: Andrew Garfield":2012,"Deadpool":2016,"Venom":2018,"Spider-Verse":2018,"Sony’s Spider-Man Universe":2022,"Weitere Marvel-Verfilmungen":2005,"MCU · Special Presentation":2022,"MCU · Phase 1 · Infinity Saga":2008,"MCU · Phase 2 · Infinity Saga":2013,"MCU · Phase 3 · Infinity Saga":2016,"MCU · Phase 4 · Multiverse Saga":2021,"MCU · Phase 5 · Multiverse Saga":2023,"MCU · Phase 6 · Multiverse Saga":2025})[g.name]||Number((all[0]?.title||"").match(/\((\d{4})\)/)?.[1])||"—";
+const preview='<button class="film-preview-toggle" type="button" aria-expanded="false"><span class="film-preview-art">'+previewArt+'</span><span class="film-preview-main"><span class="film-preview-title">'+g.name+'</span><span class="film-preview-progress"><span style="width:'+p+'%"></span></span><span class="film-preview-meta">'+c+' von '+t+' Filmen gesehen · '+p+'%</span></span><span class="film-preview-info"><span><small>Erstveröffentlichung</small><strong>'+firstReleaseYear+'</strong></span><span><small>Anzahl Filme</small><strong>'+t+'</strong></span></span></button>';
 sec.innerHTML=preview+'<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src=e.poster+'?v=24','<img src="'+e.poster+'?v=24" alt="" onerror="this.remove()">')+'</div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
 const toggle=sec.querySelector(".barline");
 const heading=sec.querySelector("h2");
