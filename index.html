@@ -124,9 +124,9 @@ main{max-width:900px;margin:auto;padding:14px 14px 40px}#app{background:transpar
 .film-preview-info strong{display:block;font-size:13px;line-height:1.3;margin-top:2px;font-weight:700}
 .film-submenu{background:#191b20;border-color:#34373e;border-left:3px solid #76505a}
 .phase0-content>.film-submenu{background:#191b20;border-color:#34373e;border-left:3px solid #76505a;margin:12px 0}
-.block.collapsed{padding:10px 12px}
+.block.collapsed:not(.phase0-block){padding:10px 12px}
 .block.collapsed>.film-preview-toggle{padding:0}
-.block.collapsed>h2,.block.collapsed>.barline,.block.collapsed>.stat{display:none}
+.block.collapsed:not(.phase0-block)>h2,.block.collapsed:not(.phase0-block)>.barline,.block.collapsed:not(.phase0-block)>.stat{display:none}
 .summary{width:calc(100vw - 26px);max-width:874px;margin:22px auto 0;left:50%;transform:translateX(-50%);background:#1a1c21;border-color:#303238;padding:12px}
 @media(max-width:430px){
  .film-preview-info{flex-basis:94px;padding-left:8px;gap:7px}
