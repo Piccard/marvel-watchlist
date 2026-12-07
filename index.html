@@ -695,7 +695,7 @@ const sec=document.createElement("section");const isMcuPhase=g.kind==="mcu"&&/^M
 sec.className="block"+(g.kind==="classics"?" classics-block":"")+(isMcuPhase?" mcu-block":"")+(filmSubmenu?" film-submenu":"");
 const all=g.entries;let [c,t,p]=progress(all);
 const first=all[0],poster=first&&first.poster;
-const previewArt=poster?'<img src="'+poster+'?v=24" alt="" loading="lazy" onerror="this.remove()">':'<span>'+g.name.split(/\\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase()+'</span>';
+const previewArt=poster?'<img src="'+poster+'?v=24" alt="" loading="lazy" onerror="this.remove()">':'<span>'+g.name.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase()+'</span>';
 const preview=filmSubmenu?'<button class="film-preview-toggle" type="button" aria-expanded="false"><span class="film-preview-art">'+previewArt+'</span><span class="film-preview-main"><span class="film-preview-title">'+g.name+'</span><span class="film-preview-meta">'+c+' von '+t+' Filmen gesehen · '+p+'%</span><span class="film-preview-progress"><span style="width:'+p+'%"></span></span></span></button>':"";
 sec.innerHTML=preview+'<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src=e.poster+'?v=24','<img src="'+e.poster+'?v=24" alt="" onerror="this.remove()">')+'</div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
 const toggle=sec.querySelector(".barline");
