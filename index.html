@@ -838,7 +838,7 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   const inSeriesView=seriesView.contains(target);
   const blockedTarget=target.closest("input,label,a,.posters,.series-episode-list,.series-collection-list");
   const blockedButton=target.closest("button");
-  if(target.closest(".series-season-posters")||blockedTarget||(blockedButton&&!blockedButton.classList.contains("film-preview-toggle"))){touchTarget=null;return}
+  if(target.closest(".series-season-posters")||blockedTarget||(blockedButton&&!blockedButton.classList.contains("film-preview-toggle")&&!blockedButton.classList.contains("series-area-toggle"))){touchTarget=null;return}
   touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;touchTarget=target;dragging=false;
  },{passive:true});
  document.querySelector("main").addEventListener("touchmove",e=>{
