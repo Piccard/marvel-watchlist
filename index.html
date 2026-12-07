@@ -708,7 +708,7 @@ toggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");
 toggle.setAttribute("aria-expanded",String(!collapsed));
 heading.setAttribute("aria-expanded",String(!collapsed));
 const previewToggle=sec.querySelector(".film-preview-toggle");
-if(previewToggle){previewToggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");previewToggle.setAttribute("aria-controls","film-details-"+(first?first.id:"submenu"));previewToggle.addEventListener("click",flip);}
+if(previewToggle){previewToggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");}
 const flip=()=>{
  collapsed=!collapsed;
  if(g.kind==="classics")classicsCollapsed=collapsed;
@@ -719,6 +719,7 @@ const flip=()=>{
  if(previewToggle)previewToggle.setAttribute("aria-expanded",String(!collapsed));
  if(!collapsed)revealFilmContent(sec);
 };
+if(previewToggle)previewToggle.addEventListener("click",flip);
 heading.addEventListener("click",flip);
 heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
 toggle.addEventListener("click",flip);
