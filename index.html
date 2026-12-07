@@ -773,6 +773,7 @@ const flip=()=>{
  toggle.setAttribute("aria-expanded",String(!collapsed));
  heading.setAttribute("aria-expanded",String(!collapsed));
  if(previewToggle)previewToggle.setAttribute("aria-expanded",String(!collapsed));
+ if(collapsed&&previewToggle){previewToggle.classList.remove("phase0-preview-stagger");previewToggle.style.removeProperty("--phase0-preview-delay")}
  if(!collapsed)revealFilmContent(content||sec);
 };
 if(previewToggle)previewToggle.addEventListener("click",flip);
