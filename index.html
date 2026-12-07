@@ -730,7 +730,7 @@ const preview='<button class="film-preview-toggle" type="button" aria-expanded="
 const textToggle=(isMcuPhase||g.kind==="classics")?'<button class="top-level-text-toggle" type="button" aria-expanded="false"><span class="top-level-text-toggle-title">'+g.name+'</span><span class="barline"><span class="bar" style="width:'+p+'%"></span></span><span class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</span></button>':"";
 const phaseDescription="";
 sec.innerHTML=textToggle+preview+'<h2>'+g.name+'</h2>'+phaseDescription+'<div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src=e.poster+'?v=24','<img src="'+e.poster+'?v=24" alt="" onerror="this.remove()">')+'</div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
-const toggle=sec.querySelector(".barline");
+const toggle=sec.querySelector(":scope > .barline");
 const heading=sec.querySelector("h2");
 let collapsed=filmSubmenu?(filmSubmenuCollapsed[g.name]!==false):(g.kind==="classics"?classicsCollapsed:(isMcuPhase?!!mcuCollapsed[g.name]:false));
 if(collapsed)sec.classList.add("collapsed");
@@ -741,7 +741,7 @@ toggle.setAttribute("aria-expanded",String(!collapsed));
 heading.setAttribute("aria-expanded",String(!collapsed));
 const previewToggle=sec.querySelector(".film-preview-toggle");
 const textToggleButton=sec.querySelector(".top-level-text-toggle");
-if(textToggleButton){textToggleButton.setAttribute("aria-label",g.name+" ein- oder ausklappen");textToggleButton.setAttribute("aria-expanded",String(!collapsed));textToggleButton.addEventListener("click",flip);}
+if(textToggleButton){textToggleButton.setAttribute("aria-label",g.name+" ein- oder ausklappen");textToggleButton.setAttribute("aria-expanded",String(!collapsed));}
 if(previewToggle){previewToggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");}
 const flip=()=>{
  collapsed=!collapsed;
@@ -756,6 +756,7 @@ const flip=()=>{
  if(!collapsed)revealFilmContent(sec);
 };
 if(previewToggle)previewToggle.addEventListener("click",flip);
+if(textToggleButton)textToggleButton.addEventListener("click",flip);
 heading.addEventListener("click",flip);
 heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
 toggle.addEventListener("click",flip);
