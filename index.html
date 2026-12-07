@@ -700,6 +700,7 @@ if(phase0Collapsed)phase0.classList.add("collapsed");
 const phase0Toggle=phase0.querySelector(".barline");
 const phase0Heading=phase0.querySelector("h2");
 phase0Heading.style.cursor="pointer";phase0Heading.setAttribute("role","button");phase0Heading.setAttribute("tabindex","0");
+phase0.addEventListener("click",event=>{if(event.target.closest("button,a,input,label,select,textarea,[role='button']"))return;flipPhase0()});
 phase0Heading.addEventListener("click",()=>{flipPhase0()});
 phase0Heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flipPhase0()}});
 phase0Toggle.setAttribute("role","button");phase0Toggle.setAttribute("tabindex","0");
@@ -774,6 +775,7 @@ const flip=()=>{
  if(!collapsed)revealFilmContent(content||sec);
 };
 if(previewToggle)previewToggle.addEventListener("click",flip);
+sec.addEventListener("click",event=>{if(event.target.closest("button,a,input,label,select,textarea,[role='button']"))return;flip()});
 heading.addEventListener("click",flip);
 heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
 toggle.addEventListener("click",flip);
