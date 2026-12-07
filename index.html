@@ -650,6 +650,7 @@ try{
 }catch(e){done={}}
 let classicsCollapsed=true;
 let phase0Collapsed=true;
+const filmSubmenuCollapsed={};
 const mcuCollapsed={
  "MCU · Phase 1 · Infinity Saga":true,"MCU · Phase 2 · Infinity Saga":true,"MCU · Phase 3 · Infinity Saga":true,
  "MCU · Phase 4 · Multiverse Saga":true,"MCU · Phase 5 · Multiverse Saga":true,"MCU · Phase 6 · Multiverse Saga":true
@@ -700,7 +701,7 @@ const preview=filmSubmenu?'<button class="film-preview-toggle" type="button" ari
 sec.innerHTML=preview+'<h2>'+g.name+'</h2><div class="barline"><div class="bar" style="width:'+p+'%"></div></div><div class="stat">'+c+' von '+t+' Filmen gesehen · '+p+'%</div><div class="posters">'+all.map(e=>'<div class="poster">'+(new Image().src=e.poster+'?v=24','<img src="'+e.poster+'?v=24" alt="" onerror="this.remove()">')+'</div>').join("")+'</div><ul class="items">'+all.map(e=>'<li class="item"><input class="check" type="checkbox" aria-label="Gesehen: '+e.title+'" data-id="'+e.id+'" '+(done[e.id]?'checked':'')+'><span class="name">'+e.title+(e.tag?'<span class="tag">'+e.tag+'</span>':'')+'</span></li>').join("")+'</ul>';
 const toggle=sec.querySelector(".barline");
 const heading=sec.querySelector("h2");
-let collapsed=filmSubmenu?true:(g.kind==="classics"?classicsCollapsed:(isMcuPhase?!!mcuCollapsed[g.name]:false));
+let collapsed=filmSubmenu?(filmSubmenuCollapsed[g.name]!==false):(g.kind==="classics"?classicsCollapsed:(isMcuPhase?!!mcuCollapsed[g.name]:false));
 if(collapsed)sec.classList.add("collapsed");
 heading.setAttribute("role","button");heading.setAttribute("tabindex","0");
 toggle.setAttribute("role","button");toggle.setAttribute("tabindex","0");
@@ -711,7 +712,8 @@ const previewToggle=sec.querySelector(".film-preview-toggle");
 if(previewToggle){previewToggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");}
 const flip=()=>{
  collapsed=!collapsed;
- if(g.kind==="classics")classicsCollapsed=collapsed;
+ if(filmSubmenu)filmSubmenuCollapsed[g.name]=collapsed;
+ else if(g.kind==="classics")classicsCollapsed=collapsed;
  else if(isMcuPhase)mcuCollapsed[g.name]=collapsed;
  sec.classList.toggle("collapsed",collapsed);
  toggle.setAttribute("aria-expanded",String(!collapsed));
