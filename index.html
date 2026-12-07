@@ -794,8 +794,8 @@ if(!filmSubmenu&&(isMcuPhase||g.kind==="classics")){
  content.hidden=collapsed;
  const contentCard=document.createElement("section");
  contentCard.className="block film-submenu";
- const posters=sec.querySelector(".posters"),items=sec.querySelector(".items");
- contentCard.appendChild(posters);
+ const posterFrame=sec.querySelector(".film-posters-frame"),posters=sec.querySelector(".posters"),items=sec.querySelector(".items");
+ contentCard.appendChild(posterFrame||posters);
  contentCard.appendChild(items);
  content.appendChild(contentCard);
  const preview=sec.querySelector(".film-preview-toggle");
