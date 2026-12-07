@@ -714,7 +714,9 @@ if(built&&built.section){root.appendChild(built.section);root.appendChild(built.
 else root.appendChild(built);
 });
 phase0Groups.forEach(g=>{const submenu=buildGroupSection(g,true);submenu.classList.add("film-submenu");phase0Content.appendChild(submenu)});
-root.insertBefore(phase0,root.children[1]||null);
+const firstGroupContent=root.children[1]?.classList.contains("phase0-content")?root.children[1]:null;
+const phase0InsertPoint=firstGroupContent?firstGroupContent.nextSibling:(root.children[1]||null);
+root.insertBefore(phase0,phase0InsertPoint);
 root.insertBefore(phase0Content,phase0.nextSibling);
 const classics=groups.filter(g=>g.kind==="classics").flatMap(g=>g.entries), ref=phase0Entries, mcu=groups.filter(g=>g.kind==="mcu"&&g.name!=="MCU · Special Presentation").flatMap(g=>g.entries), all=groups.flatMap(g=>g.entries);
 const summary=document.createElement("section");summary.className="summary";summary.innerHTML='<h2>Gesamtfortschritt</h2>'+bar("Marvel Classics",classics)+bar("Referenzfilme",ref)+bar("Marvel Cinematic Universe",mcu)+bar("Alle Filme",all);root.appendChild(summary);
