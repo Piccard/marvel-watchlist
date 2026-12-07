@@ -710,8 +710,8 @@ phase0Toggle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.ke
 groups.forEach(g=>{
 if(g.kind==="reference"||g.name==="MCU · Special Presentation")return;
 const built=buildGroupSection(g);
-root.appendChild(built.section);
-root.appendChild(built.content);
+if(built&&built.section){root.appendChild(built.section);root.appendChild(built.content)}
+else root.appendChild(built);
 });
 phase0Groups.forEach(g=>{const submenu=buildGroupSection(g,true);submenu.classList.add("film-submenu");phase0Content.appendChild(submenu)});
 root.insertBefore(phase0,root.children[1]||null);
@@ -743,13 +743,16 @@ toggle.setAttribute("aria-label",g.name+" ein- oder ausklappen");
 toggle.setAttribute("aria-expanded",String(!collapsed));
 heading.setAttribute("aria-expanded",String(!collapsed));
 let content=null;
-if(!filmSubmenu){
- content=document.createElement("section");
- content.className="block film-submenu";
+if(!filmSubmenu&&(isMcuPhase||g.kind==="classics")){
+ content=document.createElement("div");
+ content.className="phase0-content";
  content.hidden=collapsed;
+ const contentCard=document.createElement("section");
+ contentCard.className="block film-submenu";
  const posters=sec.querySelector(".posters"),items=sec.querySelector(".items");
- content.appendChild(posters);
- content.appendChild(items);
+ contentCard.appendChild(posters);
+ contentCard.appendChild(items);
+ content.appendChild(contentCard);
  const preview=sec.querySelector(".film-preview-toggle");
  if(preview)preview.remove();
 }
@@ -772,7 +775,7 @@ heading.addEventListener("click",flip);
 heading.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
 toggle.addEventListener("click",flip);
 toggle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();flip()}});
-return filmSubmenu?sec:{section:sec,content};
+return content?{section:sec,content}:sec;
 }
 render();if("serviceWorker" in navigator)window.addEventListener("load",async()=>{try{const reg=await navigator.serviceWorker.register("sw.js",{updateViaCache:"none"});await reg.update()}catch(e){console.warn("Service Worker update failed",e)}});
 
