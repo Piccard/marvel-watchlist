@@ -974,19 +974,12 @@ render();if("serviceWorker" in navigator)window.addEventListener("load",async()=
   let out='<p class="series-intro">Deine Serienübersicht mit eigenständigem Fortschritt. Der Serienfortschritt wird getrennt von den Filmen gespeichert. Wo nur Gesamtfolgenzahlen vorliegen, bleiben Folgen neutral nummeriert; unbekannte Staffelverteilungen und offene Zählungen werden nicht ergänzt.</p>';
   areas.forEach(area=>{
    const list=entries.filter(e=>e.area===area),areaId="area-"+area.replace(/[^a-z0-9]/gi,"-"),areaProgress=entryProgress(list);
-   const decades=[...new Set(list.map(decade))].sort((a,b)=>Number(a.slice(0,4))-Number(b.slice(0,4)));
    let inside="";
-   decades.forEach(dec=>{
-    const decadeList=list.filter(e=>decade(e)===dec);
-    const types=[...new Set(decadeList.map(formatGroup))].sort((a,b)=>["Animationsserien","Realserien","Motion Comics","Webserien und Kurzproduktionen","Dokumentationen und Begleitformate","LEGO-Produktionen"].indexOf(a)-["Animationsserien","Realserien","Motion Comics","Webserien und Kurzproduktionen","Dokumentationen und Begleitformate","LEGO-Produktionen"].indexOf(b));
-    let decInside="";
-    types.forEach(type=>{
-     const subset=decadeList.filter(e=>formatGroup(e)===type),key=area+"|"+dec+"|"+type,id="grp-"+btoa(unescape(encodeURIComponent(key))).replace(/=+$/,"");
-     const gp=entryProgress(subset);
-     decInside+='<section class="series-subgroup series-format-subgroup"><button class="series-group-toggle" type="button" aria-expanded="'+(groupCollapsed[key]===false)+'" aria-controls="'+id+'" data-group-toggle="'+esc(key)+'"><h3>'+esc(type)+'</h3>'+barHtml(gp)+'<span class="series-group-stat">'+gp.complete+' / '+gp.total+' · '+percent(gp)+'%</span></button><div class="series-group-content" id="'+id+'" '+(groupCollapsed[key]!==false?"hidden":"")+'>'+subset.map(card).join("")+'</div></section>';
-    });
-    const dk=area+"|"+dec,dp=entryProgress(decadeList);
-    inside+='<section class="series-subgroup series-decade-subgroup"><button class="series-group-toggle" type="button" aria-expanded="'+(groupCollapsed[dk]===false)+'" aria-controls="dec-'+areaId+'-'+dec+'" data-group-toggle="'+esc(dk)+'"><h3>'+dec+'</h3>'+barHtml(dp)+'<span class="series-group-stat">'+dp.complete+' / '+dp.total+' · '+percent(dp)+'%</span></button><div class="series-group-content" id="dec-'+areaId+'-'+dec+'" '+(groupCollapsed[dk]!==false?"hidden":"")+'>'+decInside+'</div></section>';
+   const types=[...new Set(list.map(formatGroup))].sort((a,b)=>["Animationsserien","Realserien","Motion Comics","Webserien und Kurzproduktionen","Dokumentationen und Begleitformate","LEGO-Produktionen"].indexOf(a)-["Animationsserien","Realserien","Motion Comics","Webserien und Kurzproduktionen","Dokumentationen und Begleitformate","LEGO-Produktionen"].indexOf(b));
+   types.forEach(type=>{
+    const subset=list.filter(e=>formatGroup(e)===type),key=area+"|"+type,id="grp-"+btoa(unescape(encodeURIComponent(key))).replace(/=+$/,"");
+    const gp=entryProgress(subset);
+    inside+='<section class="series-subgroup series-format-subgroup"><button class="series-group-toggle" type="button" aria-expanded="'+(groupCollapsed[key]===false)+'" aria-controls="'+id+'" data-group-toggle="'+esc(key)+'"><h3>'+esc(type)+'</h3>'+barHtml(gp)+'<span class="series-group-stat">'+gp.complete+' / '+gp.total+' · '+percent(gp)+'%</span></button><div class="series-group-content" id="'+id+'" '+(groupCollapsed[key]!==false?"hidden":"")+'>'+subset.map(card).join("")+'</div></section>';
    });
    out+='<section class="series-area"><button class="series-area-toggle" type="button" aria-expanded="'+(!areaCollapsed[area])+'" aria-controls="'+areaId+'" data-area-toggle="'+esc(area)+'"><h2>'+esc(area)+'</h2>'+barHtml(areaProgress)+'<span class="series-area-stat">'+areaProgress.complete+' / '+areaProgress.total+' · '+percent(areaProgress)+'%</span></button><div class="series-area-content" id="'+areaId+'" '+(areaCollapsed[area]?"hidden":"")+'>'+inside+'</div></section>';
   });
