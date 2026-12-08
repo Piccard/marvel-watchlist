@@ -1,0 +1,29 @@
+name: Lokale Poster fuer angekuendigte Filme
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+      - name: Poster herunterladen und pruefen
+        run: python3 scripts/download_upcoming_posters.py
+      - name: Aenderungen als Pull Request bereitstellen
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/local-upcoming-posters
+          delete-branch: true
+          commit-message: "Add local posters for announced Marvel films"
+          title: "Lokale Poster fuer angekuendigte Marvel-Filme"
+          body: |
+            Die fuenf Poster wurden vom GitHub Actions Runner heruntergeladen,
+            auf gueltige Bilddateien geprueft und in den Filmkarten auf lokale
+            Repository-Dateien umgestellt.
+          add-paths: |
+            index.html
+            posters/upcoming/
