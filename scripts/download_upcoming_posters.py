@@ -37,7 +37,7 @@ for item in manifest:
     poster_start = html.index("const POSTER_FILES={")
     poster_end = html.index(";", poster_start)
     poster_map = html[poster_start:poster_end]
-    old = re.search(r'("' + re.escape(title) + r'"\\s*:\\s*")([^"]+)(")', poster_map)
+    old = re.search(r'("' + re.escape(title) + r'"\s*:\s*")([^"]+)(")', poster_map)
     if not old:
         raise RuntimeError(f"{title}: Eintrag in POSTER_FILES nicht gefunden")
     html = html[:old.start(2)] + relative + html[old.end(2):]
