@@ -2634,7 +2634,14 @@
         0,
         0
       ],
-      "poster": "posters/series-marvel-zombies-2025.jpg"
+      "poster": "posters/series-marvel-zombies-2025.jpg",
+      "seasonPosters": [
+        "posters/series-marvel-zombies-2025.jpg",
+        "https://www.vitalthrills.com/wp-content/uploads/2026/10/marvelnycc2.jpg",
+        "https://www.vitalthrills.com/wp-content/uploads/2026/10/marvelnycc3.jpg",
+        "https://www.vitalthrills.com/wp-content/uploads/2026/10/marvelnycc4.jpg"
+      ],
+      "seasonPosterStatus": "verified-by-source"
     },
     {
       "id": "series-meet-iron-man-and-his-awesome-friends-2025",
