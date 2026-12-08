@@ -2774,6 +2774,19 @@
       "continuityStatus": "MCU-Kanon",
       "area": "MCU-Serien",
       "poster": "posters/series-wonder-man-2026.jpg"
+    },
+    {
+      "id": "series-zodiac-2028",
+      "title": "Zodiac",
+      "year": 2028,
+      "format": "Live action",
+      "seasons": null,
+      "episodes": null,
+      "verification": "Angekündigt",
+      "notes": "Offiziell angekündigte Marvel-Television-Serie; geplante Veröffentlichung 2028. Noch keine Staffel- oder Episodenzahl bestätigt.",
+      "continuityStatus": "Ungeklärt",
+      "area": "Weitere Marvel-Serien",
+      "poster": "https://cdn.mos.cms.futurecdn.net/ArXvyop2oj5dJ2imjXFLGF.jpg"
     }
   ],
   "collections": [
