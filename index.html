@@ -844,7 +844,7 @@ toggle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" 
 return content?{section:sec,content}:sec;
 }
 
-render();if("serviceWorker" in navigator)window.addEventListener("load",async()=>{try{const reg=await navigator.serviceWorker.register("sw.js",{updateViaCache:"none"});await reg.update()}catch(e){console.warn("Service Worker update failed",e)}});
+render();if("serviceWorker" in navigator){navigator.serviceWorker.addEventListener("controllerchange",()=>window.location.reload(),{once:true});window.addEventListener("load",async()=>{try{const reg=await navigator.serviceWorker.register("sw.js",{updateViaCache:"none"});await reg.update()}catch(e){console.warn("Service Worker update failed",e)}})};
 
 /* Serienansicht Version 3.1 – strukturierte Bereiche und einheitliches Layout */
 (()=>{
