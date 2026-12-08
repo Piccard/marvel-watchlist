@@ -441,17 +441,6 @@ const groups=[
   ]
  },
  {
-  "kind": "announced",
-  "name": "Angekündigte Filme",
-  "items": [
-   ["Ghost Rider (MCU)", "angekündigt"],
-   ["Black Panther 3", "angekündigt"],
-   ["X-Men (MCU)", "angekündigt"],
-   ["Armor Wars", "angekündigt"],
-   ["Shang-Chi 2", "angekündigt"]
-  ]
- },
- {
   "kind": "mcu",
   "name": "MCU · Special Presentation",
   "items": [
@@ -625,6 +614,17 @@ const groups=[
     "Avengers: Secret Wars"
    ]
   ]
+ },
+{
+  "kind": "mcu",
+  "name": "MCU · Phase 7",
+  "items": [
+   ["Ghost Rider (MCU)", "angekündigt"],
+   ["Black Panther 3", "angekündigt"],
+   ["X-Men (MCU)", "angekündigt"],
+   ["Armor Wars", "angekündigt"],
+   ["Shang-Chi 2", "angekündigt"]
+  ]
  }
 ];let done={};
 let loadedStable=false;
@@ -695,7 +695,7 @@ let phase0Collapsed=true;
 const filmSubmenuCollapsed={};
 const mcuCollapsed={
  "MCU · Phase 1 · Infinity Saga":true,"MCU · Phase 2 · Infinity Saga":true,"MCU · Phase 3 · Infinity Saga":true,
- "MCU · Phase 4 · Multiverse Saga":true,"MCU · Phase 5 · Multiverse Saga":true,"MCU · Phase 6 · Multiverse Saga":true
+ "MCU · Phase 4 · Multiverse Saga":true,"MCU · Phase 5 · Multiverse Saga":true,"MCU · Phase 6 · Multiverse Saga":true,"MCU · Phase 7":true
 };
 function progress(entries){const trackable=entries.filter(e=>e.tag!=="angekündigt");let count=trackable.filter(e=>done[e.id]).length;return [count,trackable.length,trackable.length?Math.round(count/trackable.length*100):0]}
 function revealFilmContent(container){if(!container)return;container.querySelectorAll(".posters").forEach(list=>{list.querySelectorAll(":scope > .poster").forEach(el=>{el.classList.remove("film-stagger");el.style.removeProperty("--film-stagger-delay")})});container.querySelectorAll(".items").forEach(list=>{list.querySelectorAll(":scope > .item").forEach((el,index)=>{el.classList.remove("film-stagger");el.style.setProperty("--film-stagger-delay",(index*.15)+"s");void el.offsetWidth;el.classList.add("film-stagger")})})}
@@ -785,12 +785,12 @@ scheduleFilmPosterBorderSync();
 }
 window.addEventListener("resize",scheduleFilmPosterBorderSync,{passive:true});
 function buildGroupSection(g,filmSubmenu=false){
-const sec=document.createElement("section");const isMcuPhase=g.kind==="mcu"&&/^MCU · Phase [1-6] · (Infinity|Multiverse) Saga$/.test(g.name);
+const sec=document.createElement("section");const isMcuPhase=g.kind==="mcu"&&/^MCU · Phase [1-7](?: · (?:Infinity|Multiverse) Saga)?$/.test(g.name);
 sec.className="block"+(g.kind==="classics"?" classics-block":"")+(isMcuPhase?" mcu-block":"")+(filmSubmenu?" film-submenu":"");
-const all=g.entries;let [c,t,p]=progress(all);if(g.kind==="announced")t=all.length;const progressMeta=g.kind==="announced"?all.length+" angekündigt · nicht im Fortschritt":c+" von "+t+" Filmen gesehen · "+p+"%";
+const all=g.entries;let [c,t,p]=progress(all);if(g.kind==="announced")t=all.length;const progressMeta=(g.kind==="announced"||g.name==="MCU · Phase 7")?all.length+" angekündigt · nicht im Fortschritt":c+" von "+t+" Filmen gesehen · "+p+"%";
 const first=all[0],poster=first&&first.poster;
 const previewArt=poster?'<img src="'+(poster.startsWith('http')?poster:poster+'?v=24')+'" alt="" loading="lazy" decoding="async" fetchpriority="low" onerror="this.remove()">':'<span>'+g.name.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase()+'</span>';
-const firstReleaseYear=({"Marvel Classics":1944,"Blade-Trilogie":1998,"X-Men und Wolverine":2000,"Spider-Man: Tobey Maguire":2002,"Daredevil und Elektra":2003,"Hulk":2003,"The Punisher":1989,"Fantastic Four":2005,"Ghost Rider":2007,"Spider-Man: Andrew Garfield":2012,"Deadpool":2016,"Venom":2018,"Spider-Verse":2018,"Sony’s Spider-Man Universe":2022,"Weitere Marvel-Verfilmungen":2005,"MCU · Special Presentation":2022,"MCU · Phase 1 · Infinity Saga":2008,"MCU · Phase 2 · Infinity Saga":2013,"MCU · Phase 3 · Infinity Saga":2016,"MCU · Phase 4 · Multiverse Saga":2021,"MCU · Phase 5 · Multiverse Saga":2023,"MCU · Phase 6 · Multiverse Saga":2025})[g.name]||Number((all[0]?.title||"").match(/\((\d{4})\)/)?.[1])||"—";
+const firstReleaseYear=({"Marvel Classics":1944,"Blade-Trilogie":1998,"X-Men und Wolverine":2000,"Spider-Man: Tobey Maguire":2002,"Daredevil und Elektra":2003,"Hulk":2003,"The Punisher":1989,"Fantastic Four":2005,"Ghost Rider":2007,"Spider-Man: Andrew Garfield":2012,"Deadpool":2016,"Venom":2018,"Spider-Verse":2018,"Sony’s Spider-Man Universe":2022,"Weitere Marvel-Verfilmungen":2005,"MCU · Special Presentation":2022,"MCU · Phase 1 · Infinity Saga":2008,"MCU · Phase 2 · Infinity Saga":2013,"MCU · Phase 3 · Infinity Saga":2016,"MCU · Phase 4 · Multiverse Saga":2021,"MCU · Phase 5 · Multiverse Saga":2023,"MCU · Phase 6 · Multiverse Saga":2025,"MCU · Phase 7":2028})[g.name]||Number((all[0]?.title||"").match(/\((\d{4})\)/)?.[1])||"—";
 const preview='<button class="film-preview-toggle" type="button" aria-expanded="false"><span class="film-preview-art">'+previewArt+'</span><span class="film-preview-main"><span class="film-preview-title">'+g.name+'</span><span class="film-preview-info"><span><small>Erstveröffentlichung</small><strong>'+firstReleaseYear+'</strong></span><span><small>Anzahl Filme</small><strong>'+t+'</strong></span></span><span class="film-preview-progress"><span style="width:'+p+'%"></span></span><span class="film-preview-meta">'+progressMeta+'</span></span></button>';
 
 const phaseDescription="";
