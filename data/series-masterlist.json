@@ -2629,7 +2629,10 @@
       "continuityStatus": "Marvel-Multiversum",
       "area": "MCU-Serien",
       "seasonBreakdown": [
-        4
+        4,
+        0,
+        0,
+        0
       ],
       "poster": "posters/series-marvel-zombies-2025.jpg"
     },
